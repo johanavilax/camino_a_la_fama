@@ -20,6 +20,7 @@ func _ready() -> void:
 	_test_romance()
 	_test_person_art()
 	_test_minigames()
+	_test_location_scenes()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -79,6 +80,17 @@ func _test_rank_up_refills_energy() -> void:
 	var gained := GameState.fame.add_rewards(0, Db.ranks[GameState.fame.rank + 1].fans)
 	check(gained >= 1, "sube de rango")
 	check(GameState.energy.current == Energy.MAX, "subir de rango llena la energía")
+
+
+func _test_location_scenes() -> void:
+	check(ResourceLoader.exists("res://art/bg/cafe_1.png"), "existe la primera escena del café")
+	check(ResourceLoader.exists("res://art/bg/cafe_2.png"), "existe la segunda escena del café")
+	check(ResourceLoader.exists("res://art/bg/cafe_3.png"), "existe la tercera escena del café")
+	for location in ["estudio", "playa", "club"]:
+		for scene in range(1, 4):
+			check(FileAccess.file_exists("res://art/bg/%s_%d.png" % [location, scene]),
+				"existe la escena %d de %s" % [scene, location])
+	check(FileAccess.file_exists("res://tools/make_locations.py"), "existe el generador de escenas")
 
 
 func _test_save_round_trip() -> void:

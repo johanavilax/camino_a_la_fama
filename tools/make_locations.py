@@ -19,6 +19,21 @@ PROMPTS = {
         "2d fashion game illustration, glamorous original cafe interior, cozy tables and chairs, velvet seats, star lamps, city window, warm daylight, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
         "2d fashion game illustration, glamorous original cafe terrace, outdoor tables, umbrellas, flowers, elegant sunset, city street, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
     ],
+    "estudio": [
+        "2d fashion game illustration, glamorous original photo studio, pink cyclorama and gold cameras, professional softboxes, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original portrait studio, velvet backdrop, vanity mirror, star lights, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original fashion set, large white backdrop, racks of costumes, neon stars, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+    ],
+    "playa": [
+        "2d fashion game illustration, glamorous original tropical beach, golden sand, turquoise sea, pink umbrellas, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original beach photoshoot set, palm trees, pink sand, cameras and flower arch, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original beach volleyball court, nets, palms, sunset, turquoise sea, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+    ],
+    "club": [
+        "2d fashion game illustration, glamorous original nightclub, pink and gold stage, star neon lights, disco ball, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original club VIP lounge, velvet sofas, gold tables, pink neon, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original club dance floor, glowing tiles, lasers, glitter ceiling, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+    ],
 }
 
 

@@ -26,7 +26,7 @@ Lo ya hecho está al final.
    Plan: con SDXL-Turbo, dibujar 2 o 3 escenas por lugar (por ejemplo, Café Luna: la barra, las
    mesas y la terraza) en `art/bg/<lugar>_<n>.png`, y que cada zona y cada trabajo use su escena.
    Son 22 lugares, unos 45 a 60 minutos de CPU.
-   - Estado parcial: **el sistema ya acepta escenas numeradas; Café Luna está en generación/revisión**.
+   - Estado parcial: **el sistema acepta escenas numeradas; Café Luna, Estudio, Playa y Club están listos para revisar**.
 6. **Más mascotas con arte IA.** Ya están Zeus, Panelita, Madrigal y Sara. Falta volver a dibujar
    con IA las 5 viejas (Nube, Algodón, Canela, Mango y Rosi) para que todas tengan el mismo estilo.
    Sus descripciones están en `/tmp/sd/pets.json` del contenedor; hay que copiarlas a una herramienta
@@ -51,6 +51,7 @@ Lo ya hecho está al final.
 
 ## Ya hecho en esta sesión
 
+- Tres escenas ilustradas nuevas para Estudio, Playa y Club, además del Café Luna.
 - Las tres vistas IA del Café Luna y el soporte para fondos numerados por zona.
 - Tutorial corto después de crear la partida, recordado en ajustes.
 - Muebles arrastrables en la casa, con posición guardada y restaurada.
@@ -74,3 +75,9 @@ Lo ya hecho está al final.
 <!-- CHECKPOINT id="ckpt_mxrd9uuu_nk8krp" time="2026-12-17T09:38:28.854Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
 
 <!-- CHECKPOINT id="ckpt_mxrdzkt6_cc196l" time="2026-12-17T09:58:28.890Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
+
+<!-- CHECKPOINT id="ckpt_mxrepari_k7z6pv" time="2026-12-17T10:18:28.926Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
+
+<!-- CHECKPOINT id="ckpt_mxrg4qm0_ro4uu7" time="2026-12-17T10:58:28.920Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
+
+<!-- CHECKPOINT id="ckpt_mxrghlm5_dzqcpw" time="2026-12-17T11:08:28.974Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
