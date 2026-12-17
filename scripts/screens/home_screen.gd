@@ -29,7 +29,7 @@ func build() -> void:
 	var frame := PanelContainer.new()
 	frame.add_theme_stylebox_override("panel", UI.card_box(Color(0.22, 0.08, 0.3, 0.75), 30, 10))
 	frame.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
-	frame.add_child(RoomView.create(h, GameState.home.placed, GameState.look(), GameState.pets.pet(), ROOM_W, ROOM_H))
+	frame.add_child(RoomView.create(h, GameState.home.placed, GameState.home.placed_pos, GameState.look(), GameState.pets.pet(), ROOM_W, ROOM_H))
 	row.add_child(frame)
 
 	var side := UI.vbox(row, 16)

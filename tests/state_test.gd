@@ -84,12 +84,14 @@ func _test_rank_up_refills_energy() -> void:
 func _test_save_round_trip() -> void:
 	GameState.set_player_name("Prueba")
 	GameState.relationships.add("mateo", 30)
+	GameState.home.set_placed_pos("sofa", [0.25, 0.80, 0.30])
 	var saved := GameState.to_save()
 	GameState.reset_game()
 	check(GameState.player_name == "Laura", "reiniciar borra el nombre")
 	GameState.from_save(saved)
 	check(GameState.player_name == "Prueba", "carga el nombre")
 	check(GameState.relationships.of("mateo") == 30, "carga el afecto")
+	check(GameState.home.position_for("sofa", [0.3, 0.86, 0.3]) == [0.25, 0.80, 0.30], "carga la posición de los muebles")
 	check(GameState.relationships.partner == "johan" and GameState.home.current == "home_loft" and GameState.pets.active == "pet_cat", "carga pareja, casa y mascota")
 	var again := GameState.to_save()
 	again.erase("saved_at")
@@ -144,6 +146,8 @@ func _test_home_and_pets() -> void:
 	GameState.buy_decor("sofa_teal")
 	check(GameState.home.placed.get("sofa") == "sofa_teal", "otro sofá reemplaza al primero")
 	check(GameState.home.comfort() == Db.decor_item("sofa_teal").comfort, "la comodidad cuenta lo puesto")
+	GameState.home.set_placed_pos("sofa", [0.42, 0.75, 0.30])
+	check(GameState.home.position_for("sofa", [0.3, 0.86, 0.3]) == [0.42, 0.75, 0.30], "guardar posición personalizada del mueble")
 	GameState.energy.current = 10
 	var got := GameState.rest_at_home()
 	check(got > 0 and GameState.rest_at_home() == 0, "descansar una vez y esperar")

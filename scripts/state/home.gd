@@ -9,6 +9,7 @@ var homes: Array[String] = []     ## casas compradas
 var current := START_HOME
 var decor: Array[String] = []     ## muebles comprados
 var placed := {}                  ## hueco -> id de mueble ("" = vacío)
+var placed_pos := {}              ## hueco -> [x, y del piso, alto] en fracciones
 var last_rest := 0
 
 
@@ -17,6 +18,7 @@ func reset() -> void:
 	current = START_HOME
 	decor.clear()
 	placed = {}
+	placed_pos = {}
 	last_rest = 0
 
 
@@ -64,6 +66,24 @@ func place(id: String) -> void:
 	changed.emit()
 
 
+## Guarda una posición personalizada para un mueble colocado.
+func set_placed_pos(slot: String, pos: Array) -> void:
+	if pos.size() != 3:
+		return
+	var x: float = clampf(float(pos[0]), 0.0, 1.0)
+	var y: float = clampf(float(pos[1]), 0.0, 1.0)
+	var height: float = clampf(float(pos[2]), 0.05, 1.0)
+	placed_pos[slot] = [x, y, height]
+	changed.emit()
+
+
+func position_for(slot: String, default_pos: Array) -> Array:
+	var pos: Array = placed_pos.get(slot, default_pos)
+	if pos.size() != 3:
+		return default_pos
+	return pos
+
+
 ## Comodidad total: la de la casa más la de cada mueble puesto.
 func comfort() -> int:
 	var total := home().comfort if home() else 0
@@ -97,6 +117,7 @@ func save_into(d: Dictionary) -> void:
 	d["home"] = current
 	d["decor"] = decor.duplicate()
 	d["placed"] = placed.duplicate()
+	d["placed_pos"] = placed_pos.duplicate()
 	d["last_rest"] = last_rest
 
 
@@ -114,4 +135,9 @@ func load_from(d: Dictionary) -> void:
 	for slot in saved:
 		if decor.has(str(saved[slot])):
 			placed[slot] = str(saved[slot])
+	var saved_pos: Dictionary = d.get("placed_pos", {})
+	for slot in saved_pos:
+		var pos: Array = saved_pos[slot]
+		if pos.size() == 3:
+			set_placed_pos(str(slot), pos)
 	last_rest = int(d.get("last_rest", 0))
