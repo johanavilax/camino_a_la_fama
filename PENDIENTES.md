@@ -30,6 +30,7 @@ Lo ya hecho está al final.
    con IA las 5 viejas (Nube, Algodón, Canela, Mango y Rosi) para que todas tengan el mismo estilo.
    Sus descripciones están en `/tmp/sd/pets.json` del contenedor; hay que copiarlas a una herramienta
    `tools/make_pets.py`.
+   - Estado: **listo para revisar** (Nube, Algodón, Canela, Mango y Rosi ya tienen arte IA local).
 7. **Cómo son de verdad Johan y las amigas.** Los dibujos son una suposición. Si Johan describe
    pelo, piel y estilo de cada una, se redibujan con `tools/make_people.py <id>`.
 8. **Minijuegos:** a Johan le gustaron. Se pueden agregar más (pasarela con poses, maquillaje
