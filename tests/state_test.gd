@@ -265,6 +265,11 @@ func _test_minigames() -> void:
 			check(k in MiniGame.KINDS and k == MiniGame.kind_for(t), "cada tarea tiene siempre el mismo minijuego")
 			kinds[k] = true
 	check(kinds.size() == MiniGame.KINDS.size(), "se usan todos los minijuegos")
+	for d in Db.dates:
+		for t in d.tasks:
+			var romantic_kind := MiniGame.kind_for(t, true)
+			check(romantic_kind in MiniGame.ROMANTIC_KINDS, "las citas usan minijuegos románticos")
+			check(romantic_kind == MiniGame.kind_for(t, true), "cada tarea de cita conserva su minijuego")
 	for k in MiniGame.KINDS:
 		var g := MiniGame.create(k)
 		check(g is MiniGame and TranslationServer.translate(MiniGame.title_key(k)) != MiniGame.title_key(k), "minijuego " + k)

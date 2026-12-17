@@ -79,7 +79,7 @@ func _on_play(index: int) -> void:
 
 
 func open_game(index: int) -> MiniGame:
-	var kind := MiniGame.kind_for(job.tasks[index])
+	var kind := MiniGame.kind_for(job.tasks[index], job.is_date())
 	var game := MiniGame.create(kind)
 	Sound.music(MiniGame.track(kind))
 	app.overlays.custom(func(dim: ColorRect) -> void:

@@ -9,6 +9,7 @@ signal finished(score: int)
 const SIZE := Vector2(860, 440)
 const MAX_SCORE := 2
 const KINDS := ["timing", "stars", "memory", "rhythm", "hearts", "quiz"]
+const ROMANTIC_KINDS := ["timing", "stars", "memory", "hearts", "quiz"]
 ## Cada minijuego tiene su música (audio/music/mini_<kind>.ogg) y su ritmo en pulsos por minuto:
 ## los juegos de ritmo y tiempo se mueven al compás de su pista.
 const BPM := {"timing": 104.0, "stars": 128.0, "memory": 92.0, "rhythm": 120.0, "hearts": 84.0, "quiz": 110.0}
@@ -17,8 +18,9 @@ var _done := false
 
 
 ## Qué minijuego tiene una tarea: siempre el mismo para la misma tarea.
-static func kind_for(task: JobTask) -> String:
-	return KINDS[absi(hash(task.name_key)) % KINDS.size()]
+static func kind_for(task: JobTask, romantic: bool = false) -> String:
+	var kinds := ROMANTIC_KINDS if romantic else KINDS
+	return kinds[absi(hash(task.name_key)) % kinds.size()]
 
 
 static func create(kind: String) -> MiniGame:

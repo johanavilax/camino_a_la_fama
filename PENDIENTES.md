@@ -21,6 +21,7 @@ Lo ya hecho está al final.
    guardado en `relationships`. Después, lo mismo para citas especiales.
 4. **Mover los muebles de la casa.** En HomeScreen, poder arrastrar cada mueble. La posición se
    guardaría en `Home.placed_pos` (fracciones del cuarto) en lugar del `spot` fijo de `life.json`.
+   - Estado: **listo para revisar** (implementado en la rama `feature/tutorial-corto`).
 5. **Fondos más ligados a cada lugar.** Hoy cada zona de un lugar es un recorte del mismo fondo.
    Plan: con SDXL-Turbo, dibujar 2 o 3 escenas por lugar (por ejemplo, Café Luna: la barra, las
    mesas y la terraza) en `art/bg/<lugar>_<n>.png`, y que cada zona y cada trabajo use su escena.
@@ -33,11 +34,13 @@ Lo ya hecho está al final.
    pelo, piel y estilo de cada una, se redibujan con `tools/make_people.py <id>`.
 8. **Minijuegos:** a Johan le gustaron. Se pueden agregar más (pasarela con poses, maquillaje
    rápido, foto con encuadre) y hacer que las citas usen siempre los minijuegos románticos.
+   - Estado parcial: **las citas ya usan tipos románticos; listo para revisar**.
 
 ## Sugerencias anteriores que siguen pendientes
 
 - Instalarlo en el iPhone de ella (los pasos ya están en el hilo; con cuenta gratis la app dura 7 días).
 - Un tutorial corto al empezar.
+  - Estado: **listo para revisar**.
 - Avisos en el teléfono cuando la energía está llena.
 - Animaciones: que los personajes respiren o parpadeen.
 - Ajustar el balance: dinero, fans y tiempos.
@@ -45,6 +48,9 @@ Lo ya hecho está al final.
 
 ## Ya hecho en esta sesión
 
+- Tutorial corto después de crear la partida, recordado en ajustes.
+- Muebles arrastrables en la casa, con posición guardada y restaurada.
+- Citas configuradas para usar exclusivamente minijuegos románticos.
 - Arte IA (SDXL-Turbo) para 29 personajes, 19 clientes y Laura en 6 estilos.
 - Johan es el novio final: solo con él hay noviazgo, compromiso y boda.
 - Las amigas Mafe (mejor amiga), Isabela, Andrea, Alejandra, Alejandra S. y Valentina, y Sam,
