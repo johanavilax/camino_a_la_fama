@@ -43,6 +43,7 @@ Lo ya hecho está al final.
   - Estado: **listo para revisar**.
 - Avisos en el teléfono cuando la energía está llena.
 - Animaciones: que los personajes respiren o parpadeen.
+  - Estado parcial: **respiración suave implementada para ilustraciones y muñecas; listo para revisar**.
 - Ajustar el balance: dinero, fans y tiempos.
 - Una dedicatoria de Johan para ella.
 
@@ -64,3 +65,5 @@ Lo ya hecho está al final.
 <!-- CHECKPOINT id="ckpt_mxr6zjgy_k9w13z" time="2026-12-17T06:42:29.842Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
 
 <!-- CHECKPOINT id="ckpt_mxr824dx_ubvdms" time="2026-12-17T07:12:29.877Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
+
+<!-- CHECKPOINT id="ckpt_mxrcwzx3_nqksle" time="2026-12-17T09:28:28.887Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->

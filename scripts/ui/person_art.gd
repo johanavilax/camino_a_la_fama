@@ -48,6 +48,7 @@ static func full(id: String, look: Look, w: float, h: float, spotlight := false)
 		shadow.position = Vector2((bs.x - shadow.size.x) / 2, bs.y - 16)
 	box.resized.connect(place)
 	place.call()
+	_breathe(r)
 	return box
 
 
@@ -68,6 +69,16 @@ static func portrait(id: String, look: Look, w: float, h: float) -> Control:
 	r.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	r.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	return r
+
+
+static func _breathe(r: TextureRect) -> void:
+	r.resized.connect(func() -> void:
+		r.pivot_offset = Vector2(r.size.x / 2.0, r.size.y))
+	r.pivot_offset = Vector2(r.size.x / 2.0, r.size.y)
+	var tw := r.create_tween().set_loops()
+	tw.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	tw.tween_property(r, "scale:y", 1.012, 1.4)
+	tw.tween_property(r, "scale:y", 0.995, 1.4)
 
 
 ## Un cliente de trabajo: uno de los dibujos client_<estilo>_<a|b|c>, siempre el mismo para el mismo trabajo.

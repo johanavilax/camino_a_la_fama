@@ -7,6 +7,23 @@ extends Control
 var look: Look = Look.new()
 var spotlight := true
 var portrait := false   ## solo la cara y los hombros
+var _breathe_tween: Tween
+
+
+func _ready() -> void:
+	if portrait:
+		return
+	pivot_offset = size / 2.0
+	pivot_offset.y = size.y
+	resized.connect(_set_breath_pivot)
+	_breathe_tween = create_tween().set_loops()
+	_breathe_tween.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	_breathe_tween.tween_property(self, "scale:y", 1.012, 1.5)
+	_breathe_tween.tween_property(self, "scale:y", 0.995, 1.5)
+
+
+func _set_breath_pivot() -> void:
+	pivot_offset = Vector2(size.x / 2.0, size.y)
 
 
 func set_look(l: Look) -> void:
