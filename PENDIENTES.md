@@ -72,3 +72,5 @@ Lo ya hecho está al final.
 <!-- CHECKPOINT id="ckpt_mxrcwzx3_nqksle" time="2026-12-17T09:28:28.887Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
 
 <!-- CHECKPOINT id="ckpt_mxrd9uuu_nk8krp" time="2026-12-17T09:38:28.854Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->
+
+<!-- CHECKPOINT id="ckpt_mxrdzkt6_cc196l" time="2026-12-17T09:58:28.890Z" note="auto" fixes=0 questions=0 highlights=0 sections="" -->

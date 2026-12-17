@@ -15,9 +15,9 @@ OUT = os.path.join(ROOT, "art", "bg")
 
 PROMPTS = {
     "cafe": [
-        "glamorous original cafe interior, long coffee counter, espresso machine, pink and gold decor, warm daylight, wide cinematic view, no people, no text",
-        "glamorous original cafe interior, cozy tables and chairs, velvet seats, star lamps, city window, warm daylight, wide cinematic view, no people, no text",
-        "glamorous original cafe terrace, outdoor tables, umbrellas, flowers, elegant sunset, city street, wide cinematic view, no people, no text",
+        "2d fashion game illustration, glamorous original cafe interior, long coffee counter, espresso machine, pink and gold decor, warm daylight, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original cafe interior, cozy tables and chairs, velvet seats, star lamps, city window, warm daylight, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, glamorous original cafe terrace, outdoor tables, umbrellas, flowers, elegant sunset, city street, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
     ],
 }
 
