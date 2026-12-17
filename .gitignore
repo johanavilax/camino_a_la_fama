@@ -2,3 +2,4 @@
 .godot/
 *.import
 *.translation
+__pycache__/
