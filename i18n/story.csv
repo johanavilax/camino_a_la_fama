@@ -1,0 +1,564 @@
+keys,es
+CHAR_MARCO_LINE_1,"Me llamo Marco. Si alguna vez quieres probar el postre secreto, solo pídelo."
+CHAR_MARCO_LINE_2,"Oye, {name}, guardé la última rebanada de pastel para ti."
+CHAR_MARCO_LINE_3,¿Sabes? Cocino mejor cuando tú estás en la barra.
+CHAR_MARCO_LINE_4,Cerré el café temprano solo para cenar contigo. No se lo digas a nadie.
+CHAR_MARCO_LINE_5,"{name}, ¿quieres ser mi novia? Prometo postre todos los días."
+CHAR_LEO_LINE_1,"Soy Leo. Tienes buena luz... digo, buen ángulo... digo, hola."
+CHAR_LEO_LINE_2,Te tomé una foto el otro día. Es mi favorita de todo el verano.
+CHAR_LEO_LINE_3,Mañana hay olas grandes. ¿Te enseño a surfear?
+CHAR_LEO_LINE_4,Contigo cada atardecer parece una portada.
+CHAR_LEO_LINE_5,"{name}, ¿quieres que seamos algo más que una sesión de fotos?"
+CHAR_NICO_LINE_1,"¡Hey! Soy Nico. Si te gusta la música, quédate cerca de la cabina."
+CHAR_NICO_LINE_2,Hice una mezcla nueva y le puse tu nombre.
+CHAR_NICO_LINE_3,"Cuando bailas, todo el club te mira. Yo incluido."
+CHAR_NICO_LINE_4,Esta noche la última canción es solo para ti.
+CHAR_NICO_LINE_5,"{name}, ¿quieres ser la dueña de mi playlist... y de mi corazón?"
+CHAR_ADRIAN_LINE_1,"Adrián, mucho gusto. Te he visto en la tele. Tienes algo especial."
+CHAR_ADRIAN_LINE_2,Me ofrecieron una película. Les dije que solo la hago si tú sales en ella.
+CHAR_ADRIAN_LINE_3,¿Una cena en la terraza? Las estrellas se ven mejor desde aquí.
+CHAR_ADRIAN_LINE_4,Contigo no tengo que actuar.
+CHAR_ADRIAN_LINE_5,"{name}, ¿caminarías conmigo la próxima alfombra roja... como mi pareja?"
+CHAR_MATEO_LINE_1,"Bienvenida a bordo. Soy Mateo, el capitán. ¿Primera vez en Costa Esmeralda?"
+CHAR_MATEO_LINE_2,Te guardé el mejor lugar de la cubierta para ver el atardecer.
+CHAR_MATEO_LINE_3,"Si quieres, mañana te llevo a una isla que no sale en los mapas."
+CHAR_MATEO_LINE_4,Contigo el mar se ve todavía más bonito.
+CHAR_MATEO_LINE_5,"{name}, ¿navegarías conmigo para siempre?"
+CHAR_RAFAEL_LINE_1,"Hola, soy Rafael. Toco esta noche en el festival... ¿vienes a verme?"
+CHAR_RAFAEL_LINE_2,Escribí una canción nueva. Creo que habla de alguien como tú.
+CHAR_RAFAEL_LINE_3,¿Me acompañas al escenario en la última canción?
+CHAR_RAFAEL_LINE_4,Ya no puedo escribir canciones que no sean sobre ti.
+CHAR_RAFAEL_LINE_5,"{name}, esta canción se llama como tú. ¿Quieres ser mi novia?"
+CHAR_ETHAN_LINE_1,"Hola... soy Ethan. Perdón, no suelo hablar con famosas."
+CHAR_ETHAN_LINE_2,Programé una app que te avisa cuando sale el atardecer. Pensé en ti.
+CHAR_ETHAN_LINE_3,¿Cenamos? Conozco el restaurante más alto de la ciudad.
+CHAR_ETHAN_LINE_4,"Eres lo mejor que me ha pasado, y eso que vendí mi empresa."
+CHAR_ETHAN_LINE_5,"{name}, ¿quieres construir un futuro conmigo?"
+CHAR_DANTE_LINE_1,¡Hey! Soy Dante. ¿Vienes al partido del domingo?
+CHAR_DANTE_LINE_2,Metí un gol y lo dediqué a ti. ¿Lo viste?
+CHAR_DANTE_LINE_3,¿Me enseñas a bailar? Yo te enseño a patear un penal.
+CHAR_DANTE_LINE_4,Contigo siento que ya gané la final.
+CHAR_DANTE_LINE_5,"{name}, ¿quieres ser mi pareja dentro y fuera de la cancha?"
+CHAR_JULIEN_LINE_1,Enchanté. Soy Julien. Tu estilo me inspiró una colección entera.
+CHAR_JULIEN_LINE_2,Diseñé un vestido solo para ti. Nadie más lo tendrá.
+CHAR_JULIEN_LINE_3,¿Paseamos por la isla? Te muestro mis lugares secretos.
+CHAR_JULIEN_LINE_4,"Eres mi musa, {name}. Y algo más."
+CHAR_JULIEN_LINE_5,"{name}, ¿me dejas diseñar nuestra vida juntos?"
+CHAR_LUCA_LINE_1,Buenas noches. Soy Luca. Bienvenida al castillo de mi familia.
+CHAR_LUCA_LINE_2,Mi abuela dice que nunca me había visto sonreír tanto.
+CHAR_LUCA_LINE_3,¿Un baile en el salón de los espejos?
+CHAR_LUCA_LINE_4,Daría todo el castillo por una tarde más contigo.
+CHAR_LUCA_LINE_5,"{name}, ¿aceptarías ser parte de mi familia... como mi pareja?"
+CHAPTER_1_TITLE,Nueva en la ciudad
+CHAPTER_2_TITLE,La chica del momento
+CHAPTER_3_TITLE,La rival
+CHAPTER_4_TITLE,Alfombra roja
+CHAPTER_5_TITLE,La número 1
+CHAPTER_6_TITLE,Rumbo al paraíso
+CHAPTER_7_TITLE,Ritmo de verano
+CHAPTER_8_TITLE,Corazón en la costa
+CHAPTER_9_TITLE,La gran ciudad
+CHAPTER_10_TITLE,"Luces, cámara, acción"
+CHAPTER_11_TITLE,La reina de Aurora
+CHAPTER_12_TITLE,Isla Lumière
+CHAPTER_13_TITLE,Alta costura
+CHAPTER_14_TITLE,La gala real
+CHAPTER_15_TITLE,La número 1 del mundo
+MISSION_M1_TITLE,Tu primera sesión
+MISSION_M1_DESC,Completa un trabajo en Estudio Brillo.
+SPEAKER_DEX,Dex
+MISSION_M1_START_1,"Primera misión, {name}: el Estudio Brillo te espera. ¡Sonríe como si ya fueras famosa!"
+SPEAKER_VALENTINA_ROUX,Vivienne Roux
+MISSION_M1_END_1,Vi las fotos. Tienes algo que no se enseña. Sigue así.
+MISSION_M2_TITLE,Agarrando ritmo
+MISSION_M2_DESC,Completa 3 trabajos en cualquier lugar.
+MISSION_M2_START_1,Una sesión no hace una carrera. Necesito verte trabajar sin parar.
+MISSION_M2_END_1,¡Así se hace! Ya hay gente preguntando por ti.
+MISSION_M3_TITLE,Un look propio
+MISSION_M3_DESC,Compra una prenda nueva en la Tienda.
+MISSION_M3_START_1,Una estrella necesita su propio estilo. Ve a la Tienda y elige algo que diga {name}.
+MISSION_M3_END_1,Mucho mejor. La ropa habla antes que tú.
+MISSION_M4_TITLE,El chef del café
+MISSION_M4_DESC,Ten una cita con Marco en el Café Luna.
+MISSION_M4_START_1,Oye... ¿te gustaría cenar algo cuando cierre el café? Invito yo.
+MISSION_M4_END_1,Qué noche tan bonita. Creo que me va a gustar esta ciudad.
+MISSION_M5_TITLE,Ya te conocen
+MISSION_M5_DESC,Llega al rango Local.
+MISSION_M5_START_1,Cuando llegues a 500 fans vas a ser oficialmente conocida en Brillo Bay.
+MISSION_M5_END_1,¡Rango Local! Te tengo una sorpresa: los Duelos de Estilo.
+MISSION_M6_TITLE,Primer Duelo de Estilo
+MISSION_M6_DESC,Gana un Duelo de Estilo.
+MISSION_M6_START_1,En los Duelos de Estilo tres jueces califican tu look según el tema. Vístete para el tema y gana.
+MISSION_M6_END_1,"Los jueces te adoraron. Yo también, pero no se lo digas a nadie."
+MISSION_M7_TITLE,Sol y cámaras
+MISSION_M7_DESC,Completa 2 trabajos en Playa Dorada.
+MISSION_M7_START_1,"Las marcas de verano te quieren. Playa Dorada, ¡ya!"
+MISSION_M7_END_1,"Oye, tú eres la de los comerciales. Te tomé una foto sin querer... bueno, queriendo."
+MISSION_M8_TITLE,Lista para la fiesta
+MISSION_M8_DESC,Ponte 3 prendas de estilo Fiesta (un vestido cuenta doble).
+MISSION_M8_START_1,"¿Vienes al Club Neón esta noche? Ah, y aquí todos se arreglan en serio."
+MISSION_M8_END_1,Lista. Que empiece la noche.
+MISSION_M9_TITLE,La gran fiesta
+MISSION_M9_DESC,Completa el trabajo Fiesta de lanzamiento.
+MISSION_M9_START_1,El Club Neón lanza su nueva temporada y te quieren como anfitriona.
+MISSION_M9_END_1,La pista nunca había estado tan llena. ¿Será por ti?
+MISSION_M10_TITLE,Una promesa
+MISSION_M10_DESC,Llega al rango Promesa.
+MISSION_M10_START_1,"Con 2,500 fans serás una Promesa. Las revistas ya preguntan."
+MISSION_M10_END_1,Promesa. Ahora viene lo difícil: hay gente que no quiere verte subir.
+MISSION_M11_TITLE,El reto de Sienna
+MISSION_M11_DESC,Gana 2 Duelos de Estilo.
+SPEAKER_SIENNA_VALE,Sienna Vale
+MISSION_M11_START_1,"¿Tú, una Promesa? Por favor. Te reto a los Duelos de Estilo. Vamos a ver quién tiene estilo de verdad."
+MISSION_M11_END_1,Suerte de principiante. No te acostumbres.
+MISSION_M12_TITLE,Limpiar tu nombre
+MISSION_M12_DESC,Da la entrevista en Buenos Días Brillo.
+MISSION_M12_START_1,Alguien publicó un chisme horrible sobre ti. Ya sé quién fue... Ve a la tele y cuenta tu versión.
+MISSION_M12_END_1,¡La gente está de tu lado! El chisme se le regresó a Sienna.
+MISSION_M13_TITLE,Clóset de lujo
+MISSION_M13_DESC,Compra 2 prendas de estilo Elegante.
+MISSION_M13_START_1,Casa Seda está buscando caras nuevas. Vas a necesitar ropa elegante de verdad.
+MISSION_M13_END_1,Perfecto. Ya pareces de la casa.
+MISSION_M14_TITLE,Pasarela
+MISSION_M14_DESC,Completa el Desfile de temporada.
+MISSION_M14_START_1,Mañana desfilas para Casa Seda. Camina como si la pasarela fuera tuya.
+MISSION_M14_END_1,"...Está bien, caminas bien. Pero no eres la única."
+MISSION_M15_TITLE,Corazón ocupado
+MISSION_M15_DESC,Ten 2 citas con quien tú quieras.
+MISSION_M15_START_1,"Tanto trabajo... ¿Y el corazón cuándo? Sal con alguien, te lo mereces."
+MISSION_M15_END_1,No todo es trabajo. Me la pasé increíble.
+MISSION_M16_TITLE,Famosa
+MISSION_M16_DESC,Llega al rango Famosa.
+MISSION_M16_START_1,"10,000 fans y eres oficialmente Famosa. ¡Ya casi!"
+MISSION_M16_END_1,Así que tú eres {name}. He oído mucho de ti.
+MISSION_M17_TITLE,Gala benéfica
+MISSION_M17_DESC,Completa la Gala benéfica en el Hotel Mirador.
+MISSION_M17_START_1,La Fundación Mar Azul te invitó a su gala. Ser famosa también es ayudar.
+MISSION_M17_END_1,Recaudaste más que nadie este año. Estoy orgullosa de ti.
+MISSION_M18_TITLE,La alfombra roja
+MISSION_M18_DESC,Camina la Alfombra roja del Festival de Cine.
+MISSION_M18_START_1,¡El Festival de Cine! Todos los flashes van a estar sobre ti.
+MISSION_M18_END_1,Saliste en todas las portadas. Yo en ninguna. ¿Contenta?
+MISSION_M19_TITLE,Algo especial
+MISSION_M19_DESC,Llega a 'Saliendo' con alguien (75 de afecto).
+MISSION_M19_START_1,"Te noto distraída, {name}. ¿Hay alguien especial?"
+MISSION_M19_END_1,Creo que sí... y me gusta mucho.
+MISSION_M20_TITLE,Reina del estilo
+MISSION_M20_DESC,Gana 3 Duelos de Estilo más.
+MISSION_M20_START_1,"Último reto. El Duelo de gala. Si me ganas, admito que eres la mejor."
+MISSION_M20_END_1,Está bien... eres buena. Muy buena. ¿Amigas?
+MISSION_M21_TITLE,Estrella
+MISSION_M21_DESC,Llega al rango Estrella.
+MISSION_M21_START_1,"50,000 fans y serás una Estrella. Esto ya es otro nivel."
+MISSION_M21_END_1,¡ESTRELLA! Te llegaron dos propuestas enormes.
+MISSION_M22_TITLE,Tu propia marca
+MISSION_M22_DESC,Lanza tu propia marca de ropa.
+MISSION_M22_START_1,Casa Seda quiere que diseñes tu propia colección. Con tu nombre.
+MISSION_M22_END_1,"Se agotó en una hora. Ya no eres mi alumna, {name}. Eres mi colega."
+MISSION_M23_TITLE,Los Premios Brillo
+MISSION_M23_DESC,Presenta los Premios Brillo.
+MISSION_M23_START_1,Los Premios Brillo quieren que tú los presentes. En vivo. Para todo el país.
+MISSION_M23_END_1,Récord de audiencia. ¡RÉCORD!
+MISSION_M24_TITLE,Amor de película
+MISSION_M24_DESC,Llega a 'Pareja' con alguien (100 de afecto).
+MISSION_M24_START_1,Tengo todo lo que soñé... pero quiero compartirlo con alguien.
+MISSION_M24_END_1,No sabía que podía ser tan feliz.
+MISSION_M25_TITLE,Top 10
+MISSION_M25_DESC,Entra al top 10 del ranking.
+MISSION_M25_START_1,Solo queda una cosa: ser la número 1 de Brillo Bay.
+MISSION_M25_END_1,"Top 10. Brillo Bay se te quedó chica, {name}."
+MISSION_M25_END_2,Te tengo noticias: el mundo te está llamando.
+MISSION_M26_TITLE,Maletas listas
+MISSION_M26_DESC,Viaja a Costa Esmeralda desde el mapa.
+MISSION_M26_START_1,¿Ya hiciste maletas? Costa Esmeralda te está esperando. Ve a Viajar en el mapa.
+MISSION_M26_END_1,"¡Qué calor, qué mar, qué lugar! Podría vivir aquí."
+MISSION_M27_TITLE,Bienvenida a bordo
+MISSION_M27_DESC,Completa un trabajo en el Yate Marea Alta.
+MISSION_M27_START_1,El Club Náutico organiza una fiesta en altamar y quieren a la nueva estrella.
+MISSION_M27_END_1,Nunca había visto a alguien bailar así en mi cubierta.
+MISSION_M28_TITLE,Look tropical
+MISSION_M28_DESC,Compra 2 prendas de estilo Playa.
+MISSION_M28_START_1,En la costa se viste ligero pero con estilo. Renueva tu maleta.
+MISSION_M28_END_1,Así se ve una estrella de verano.
+MISSION_M29_TITLE,El capitán
+MISSION_M29_DESC,Ten una cita con Mateo.
+MISSION_M29_START_1,¿Te gustaría ver el atardecer desde el mar? Conozco el lugar perfecto.
+MISSION_M29_END_1,No sé si fue el mar o él... pero qué tarde tan bonita.
+MISSION_M30_TITLE,Estrella de la costa
+MISSION_M30_DESC,Completa 4 trabajos en Costa Esmeralda.
+MISSION_M30_START_1,"Si quieres que la costa sea tuya, tienes que estar en todos lados."
+MISSION_M30_END_1,Ya no hay revista de playa sin tu cara en la portada.
+MISSION_M31_TITLE,Ola Sonora
+MISSION_M31_DESC,Presenta el escenario principal del festival.
+MISSION_M31_START_1,¡El festival Ola Sonora quiere que presentes el escenario principal!
+MISSION_M31_END_1,Me presentaste como si fuera la estrella... la estrella eras tú.
+MISSION_M32_TITLE,La canción
+MISSION_M32_DESC,Ten una cita con Rafael.
+MISSION_M32_START_1,Toco una canción nueva esta noche. ¿Puedo dedicártela?
+MISSION_M32_END_1,Todavía tengo esa canción en la cabeza.
+MISSION_M33_TITLE,Reina del verano
+MISSION_M33_DESC,Gana 3 Duelos de Estilo.
+MISSION_M33_START_1,¿Creías que solo tú viajabas? Te reto en los Duelos de Estilo de la costa.
+MISSION_M33_END_1,Bueno... la costa también es tuya. Ya me estoy acostumbrando.
+MISSION_M34_TITLE,Perfume de mar
+MISSION_M34_DESC,Completa la Campaña de perfume al atardecer.
+MISSION_M34_START_1,Brisa Eterna te quiere para su perfume. Es la campaña más vista del año.
+MISSION_M34_END_1,Tu cara en cada aeropuerto del país. Eso es poder.
+MISSION_M35_TITLE,Celebridad
+MISSION_M35_DESC,Llega al rango Celebridad.
+MISSION_M35_START_1,"Con 150,000 fans serás Celebridad. Y con eso... Ciudad Aurora."
+MISSION_M35_END_1,¡Celebridad! Ya puedes viajar a Ciudad Aurora.
+MISSION_M36_TITLE,Video musical
+MISSION_M36_DESC,Graba el Video musical romántico en el faro.
+MISSION_M36_START_1,Quiero que seas la protagonista de mi video. Nadie más.
+MISSION_M36_END_1,Ya tiene diez millones de vistas. Y todos preguntan por ti.
+MISSION_M37_TITLE,Corazón dividido
+MISSION_M37_DESC,Llega a 'Saliendo' con Mateo o Rafael.
+MISSION_M37_START_1,Te veo sonreír mucho últimamente. ¿Mateo o Rafael?
+MISSION_M37_END_1,Creo que ya sé lo que siente mi corazón.
+MISSION_M38_TITLE,Backstage
+MISSION_M38_DESC,Completa 2 veces Contenido detrás de cámaras.
+MISSION_M38_START_1,Los fans quieren ver lo que pasa detrás del escenario.
+MISSION_M38_END_1,Tus videos del backstage son lo más visto del festival.
+MISSION_M39_TITLE,Colección costera
+MISSION_M39_DESC,Completa la Colección con artesanos.
+MISSION_M39_START_1,Los artesanos del puerto quieren crear una colección contigo.
+MISSION_M39_END_1,Se agotó en un día. Y los artesanos ahora venden en todo el país.
+MISSION_M40_TITLE,"Adiós, costa"
+MISSION_M40_DESC,Ponte 4 puntos de estilo Elegante para la despedida.
+MISSION_M40_START_1,Hay una cena de despedida en el resort. Ve elegante: mañana vuelas a Ciudad Aurora.
+MISSION_M40_END_1,"Gracias, Costa Esmeralda. Volveré."
+MISSION_M41_TITLE,Aterrizaje
+MISSION_M41_DESC,Viaja a Ciudad Aurora.
+MISSION_M41_START_1,Ciudad Aurora. Aquí se hacen o se rompen las carreras. ¿Lista?
+MISSION_M41_END_1,Tantas luces... y ninguna me conoce todavía.
+MISSION_M42_TITLE,Autógrafos
+MISSION_M42_DESC,Completa la Firma de autógrafos en Plaza Aurora.
+MISSION_M42_START_1,Una tienda en Plaza Aurora organizó una firma de autógrafos. Veremos si alguien viene...
+MISSION_M42_END_1,¡Había fila de tres cuadras! Ciudad Aurora ya te conoce.
+MISSION_M43_TITLE,El genio tímido
+MISSION_M43_DESC,Ten una cita con Ethan.
+MISSION_M43_START_1,Hola... ¿cenarías conmigo? Prometo no hablar solo de programación.
+MISSION_M43_END_1,Habló de programación toda la noche. Y me encantó.
+MISSION_M44_TITLE,Pantallas gigantes
+MISSION_M44_DESC,Aparece en el Anuncio en las pantallas gigantes.
+MISSION_M44_START_1,Glow Cosmetics quiere tu cara en todas las pantallas de Plaza Aurora.
+MISSION_M44_END_1,Te vi desde el taxi. Treinta metros de {name}. Qué emoción.
+MISSION_M45_TITLE,Clóset de ciudad
+MISSION_M45_DESC,Compra 3 prendas de estilo Elegante.
+MISSION_M45_START_1,En Aurora las galas son cada noche. Necesitas un clóset a la altura.
+MISSION_M45_END_1,Ahora sí. Lista para cualquier alfombra.
+MISSION_M46_TITLE,El casting
+MISSION_M46_DESC,Completa el Casting para una película.
+MISSION_M46_START_1,"¡Estudios Horizonte te llamó para un casting! Película de verdad, {name}."
+MISSION_M46_END_1,Me dijeron que hiciste el mejor casting del año. ¿Sabías que yo también estoy en la película?
+MISSION_M47_TITLE,En el set
+MISSION_M47_DESC,Completa el Rodaje de tu primera película.
+MISSION_M47_START_1,"Primer día de rodaje. Llega temprano, aprende las líneas y... disfruta."
+MISSION_M47_END_1,¡Terminaste tu primera película! El estreno será en grande.
+MISSION_M48_TITLE,Gala del museo
+MISSION_M48_DESC,Asiste a la Gala del Museo.
+MISSION_M48_START_1,¿Vas a la gala del museo? Yo también. Esta vez no vengo a competir... creo.
+MISSION_M48_END_1,Te ves increíble. Lo digo en serio. ¿Nos tomamos una foto juntas?
+MISSION_M49_TITLE,Ícono
+MISSION_M49_DESC,Llega al rango Ícono.
+MISSION_M49_START_1,"400,000 fans y serás un Ícono. Ya casi."
+MISSION_M49_END_1,Ícono. Las chicas ahora se visten como tú.
+MISSION_M50_TITLE,Duelo internacional
+MISSION_M50_DESC,Gana 2 Duelos de Estilo.
+MISSION_M50_START_1,Los Duelos internacionales son otro nivel. Las mejores del mundo compiten ahí.
+MISSION_M50_END_1,Les ganaste a las mejores del mundo. Ya ni sé qué enseñarte.
+MISSION_M51_TITLE,Medio tiempo
+MISSION_M51_DESC,Haz el Show del medio tiempo en el Estadio Aurora.
+MISSION_M51_START_1,¡LA FINAL! Quieren que hagas el show del medio tiempo. Ochenta mil personas.
+MISSION_M51_END_1,Jugué la final y lo único de lo que habla la gente es tu show.
+MISSION_M52_TITLE,El goleador
+MISSION_M52_DESC,Ten 2 citas con Dante.
+MISSION_M52_START_1,"Oye, estrella. ¿Un picnic en el estadio vacío? Solo tú y yo."
+MISSION_M52_END_1,Me enseñó a patear un penal. Lo fallé. Igual fue perfecto.
+MISSION_M53_TITLE,Año nuevo
+MISSION_M53_DESC,Celebra la Fiesta de año nuevo en las alturas.
+MISSION_M53_START_1,La fiesta de año nuevo más exclusiva de Aurora. Y tú eres la invitada de honor.
+MISSION_M53_END_1,"Feliz año nuevo, Ciudad Aurora. Este va a ser mi año."
+MISSION_M54_TITLE,Amor en la ciudad
+MISSION_M54_DESC,Llega a 'Pareja' con alguien de Aurora (Ethan o Dante).
+MISSION_M54_START_1,"La ciudad es enorme, pero hay alguien que la hace pequeña, ¿verdad?"
+MISSION_M54_END_1,No sabía que el amor se sentía así de bonito.
+MISSION_M55_TITLE,Superestrella
+MISSION_M55_DESC,Llega al rango Superestrella.
+MISSION_M55_START_1,"Un millón de fans. Si llegas, te espera Isla Lumière: la capital de la moda."
+MISSION_M55_END_1,¡¡UN MILLÓN!! Isla Lumière te está esperando.
+MISSION_M56_TITLE,"Bonjour, Lumière"
+MISSION_M56_DESC,Viaja a Isla Lumière.
+MISSION_M56_START_1,Isla Lumière. Yo empecé mi carrera ahí. Ahora te toca a ti.
+MISSION_M56_END_1,"Esto parece un sueño. Calles de piedra, flores y moda en cada esquina."
+MISSION_M57_TITLE,Café des Artistes
+MISSION_M57_DESC,Da la Entrevista para revista internacional.
+MISSION_M57_START_1,La revista más importante del mundo quiere entrevistarte. En el Café des Artistes.
+MISSION_M57_END_1,"Te dieron doce páginas. A mí me dieron media, hace treinta años."
+MISSION_M58_TITLE,El diseñador
+MISSION_M58_DESC,Ten una cita con Julien.
+MISSION_M58_START_1,Diseñé un vestido pensando en ti. ¿Vienes a mi atelier a probártelo?
+MISSION_M58_END_1,Me quedó perfecto. Como si me conociera desde siempre.
+MISSION_M59_TITLE,Primera pasarela
+MISSION_M59_DESC,Abre el desfile principal de la Semana de la Moda.
+MISSION_M59_START_1,Maison Céleste quiere que abras su desfile. Camina como te enseñé el primer día.
+MISSION_M59_END_1,"Lo hiciste. Abriste la Semana de la Moda. Estoy llorando, {name}."
+MISSION_M60_TITLE,Look de alta costura
+MISSION_M60_DESC,Ponte 5 puntos de estilo Elegante.
+MISSION_M60_START_1,"En Lumière, la elegancia es una forma de vida. Muéstrales."
+MISSION_M60_END_1,Parfait. Eres la elegancia hecha persona.
+MISSION_M61_TITLE,Tu libro
+MISSION_M61_DESC,Presenta tu libro de estilo en el Café des Artistes.
+MISSION_M61_START_1,"Te pidieron un libro de estilo. Tus consejos, tus looks, tu historia."
+MISSION_M61_END_1,Número 1 en ventas en catorce países. ¡Catorce!
+MISSION_M62_TITLE,Diamantes
+MISSION_M62_DESC,Sé Embajadora de alta joyería.
+MISSION_M62_START_1,Royale Joyas nunca ha tenido embajadora. Quieren que la primera seas tú.
+MISSION_M62_END_1,Dicen que el collar vale más que el castillo. Y te queda mejor que a nadie.
+MISSION_M63_TITLE,Reina de las reinas
+MISSION_M63_DESC,Gana 3 Duelos de Estilo.
+MISSION_M63_START_1,Me invitaron al Duelo de leyendas. Y te invitaron a ti. Que gane la mejor... amiga.
+MISSION_M63_END_1,"Sabía que ganarías. Te lo mereces, de verdad."
+MISSION_M64_TITLE,Clóset de leyenda
+MISSION_M64_DESC,Compra 4 prendas nuevas.
+MISSION_M64_START_1,Una leyenda necesita un clóset de leyenda.
+MISSION_M64_END_1,Ahora sí tienes un clóset digno de la isla.
+MISSION_M65_TITLE,Leyenda
+MISSION_M65_DESC,Llega al rango Leyenda.
+MISSION_M65_START_1,Tres millones de fans. Leyenda. ¿Te imaginas?
+MISSION_M65_END_1,Leyenda. Hace tanto tiempo eras la chica del café...
+MISSION_M66_TITLE,El castillo
+MISSION_M66_DESC,Asiste a la Gala real en el castillo.
+MISSION_M66_START_1,La familia Lumière te invitó a su gala. Es la invitación más difícil del mundo.
+MISSION_M66_END_1,"Mi familia no habla de otra cosa. Yo tampoco, si te soy sincero."
+MISSION_M67_TITLE,El heredero
+MISSION_M67_DESC,Ten 2 citas con Luca.
+MISSION_M67_START_1,¿Me concedes un baile en el salón de los espejos?
+MISSION_M67_END_1,Bailamos hasta que salió el sol.
+MISSION_M68_TITLE,Cuento de hadas
+MISSION_M68_DESC,Completa la Sesión de cuento de hadas.
+MISSION_M68_START_1,Revista Corona quiere una portada de cuento de hadas en los jardines del castillo.
+MISSION_M68_END_1,La portada más bonita que he visto en mi vida.
+MISSION_M69_TITLE,Alfombra internacional
+MISSION_M69_DESC,Camina la Alfombra roja internacional.
+MISSION_M69_START_1,¡Tu película compite en el Festival de Cine del Mar!
+MISSION_M69_END_1,Te nominaron a Mejor Actriz. ¡NOMINADA!
+MISSION_M70_TITLE,Gran cierre
+MISSION_M70_DESC,Cierra el desfile con vestido de novia.
+MISSION_M70_START_1,"El cierre del desfile es el momento más importante. Y quiero que seas tú, con mi vestido de novia."
+MISSION_M70_END_1,"Estoy en primera fila llorando como loca. Eres increíble, amiga."
+MISSION_M71_TITLE,Mejor Actriz
+MISSION_M71_DESC,Recibe el premio a Mejor Actriz.
+MISSION_M71_START_1,"Esta noche anuncian a la Mejor Actriz. Pase lo que pase, estoy orgulloso de ti."
+MISSION_M71_END_1,Gracias a todos los que creyeron en mí... sobre todo a la chica del café que nunca se rindió.
+MISSION_M72_TITLE,Tu propia casa de moda
+MISSION_M72_DESC,Presenta Tu colección de alta costura.
+MISSION_M72_START_1,"Ya es hora, {name}. Tu propia casa de moda. Tu nombre en la puerta."
+MISSION_M72_END_1,Siempre supe que llegarías aquí. Desde el primer latte.
+MISSION_M73_TITLE,Amor de leyenda
+MISSION_M73_DESC,Llega a 'Pareja' con alguien de Lumière (Julien o Luca).
+MISSION_M73_START_1,Lo tengo todo... y quiero compartirlo con alguien especial.
+MISSION_M73_END_1,"Si esto es un sueño, que nadie me despierte."
+MISSION_M74_TITLE,Mito
+MISSION_M74_DESC,Llega al rango Mito.
+MISSION_M74_START_1,Diez millones de fans. Solo una persona en la historia lo ha logrado... todavía.
+MISSION_M74_END_1,"MITO. No tengo palabras. Yo, Dex, sin palabras."
+MISSION_M75_TITLE,La número 1 del mundo
+MISSION_M75_DESC,Llega al puesto #1 del ranking.
+MISSION_M75_START_1,Solo queda Aria Monteval. La número 1 del mundo. Ve por ella.
+MISSION_M75_END_1,{name}... eres la número 1 del mundo.
+MISSION_M75_END_2,"¡Lo lograste, amiga!"
+MISSION_M75_END_3,De servir lattes a la cima del mundo. Qué historia.
+MISSION_M75_END_4,Y esto apenas comienza...
+INTRO_1,{name} acaba de llegar a Brillo Bay con una maleta y un sueño enorme.
+INTRO_2,Primer día en la ciudad y ya estoy sirviendo cafés. ¡Todo empieza en algún lado!
+INTRO_3,Disculpa... ¿alguien te ha dicho que tienes cara de portada? Soy Vivienne. Antes diseñaba para las pasarelas más grandes.
+INTRO_4,¿En serio? Yo solo vine a servir lattes...
+INTRO_5,"Mi amigo Dex es representante. Te va a conseguir tu primera sesión en Estudio Brillo. Gana fans, sube en el ranking y nos vemos en la cima."
+INTRO_6,"¡Hola, futura superestrella! Te dejo trabajos en el mapa. Cada toque usa energía, pero se recarga rápido. ¡A brillar!"
+RANK_EVENT_1_1,¡Ya te reconocen en la calle! Se abrieron Playa Dorada y Club Neón.
+RANK_EVENT_2_1,"Así que tú eres la nueva... Disfruta mientras dure, cariño."
+RANK_EVENT_2_2,Pues que vaya haciendo espacio.
+RANK_EVENT_2_3,¡Te llamaron de Boutique Seda y de Canal 9!
+RANK_EVENT_3_1,"Te vi en la tele, {name}. Ya puedes viajar a Costa Esmeralda desde el mapa."
+RANK_EVENT_4_1,¡Estrella! Los yates y los festivales de Costa Esmeralda te esperan.
+RANK_EVENT_5_1,¡Celebridad! Ciudad Aurora te abre sus puertas. Ve a Viajar en el mapa.
+RANK_EVENT_6_1,"Ícono. Ya no sigues tendencias, {name}: las creas."
+RANK_EVENT_7_1,"¡SUPERESTRELLA! Isla Lumière, la capital de la moda, te está esperando."
+RANK_EVENT_8_1,Leyenda. Hace no tanto servías lattes en el Café Luna...
+RANK_EVENT_9_1,{name} es un mito. Su nombre ya es parte de la historia.
+SIDE_CAKE_TITLE,El pastel perdido
+SIDE_CAKE_DESC,Doña Rosa encargó un pastel para el cumpleaños de Vera y desapareció.
+SIDE_CAKE_1_1,"¡Ay, {name}, qué desastre! El pastel de cumpleaños de Vera no llegó."
+SIDE_CAKE_1_2,¿No llegó? ¿Y quién lo traía?
+SIDE_CAKE_1_3,"El repartidor dijo que lo dejó en el estudio de Dex. Ve a preguntarle, por favor."
+SIDE_CAKE_2_1,"¿Un pastel? Sí, llegó uno enorme... y Marco se lo llevó al café hace un rato."
+SIDE_CAKE_2_2,¿Marco? ¡Pero si es para Vera!
+SIDE_CAKE_2_3,Dice que le faltaba la decoración. Ese chico es un artista.
+SIDE_CAKE_3_1,"Lo estoy terminando: fresas, crema y su nombre en chocolate."
+SIDE_CAKE_3_2,"Pero no le digas nada a Vera. Vístete casual, como siempre, para que no sospeche."
+SIDE_CAKE_3_3,Trato hecho. Yo la distraigo.
+SIDE_CAKE_4_1,"Vera, cierra los ojos..."
+SIDE_CAKE_4_2,¿Qué? ¿Un pastel? ¿Con mi nombre? ¡Los quiero a todos!
+SIDE_CAKE_4_3,"Doña Rosa, Marco, Dex... ¿y todo lo organizaste tú? Eres la mejor, {name}."
+SIDE_RIVAL_TITLE,Brillo contra brillo
+SIDE_RIVAL_DESC,Sienna se burló de tu look delante de todos. Es hora de responder con estilo.
+SIDE_RIVAL_1_1,"Ay, mira quién llegó. ¿Ese look es de la colección ""me vestí a oscuras""?"
+SIDE_RIVAL_1_2,"Buenos días a ti también, Sienna."
+SIDE_RIVAL_1_3,"Esta noche hay fiesta en el Club Neón. Ah, no, perdón: solo invitados con estilo."
+SIDE_RIVAL_2_1,"Vera, Sienna dijo que no tengo estilo."
+SIDE_RIVAL_2_2,¿Sienna? Esa se pone lo que le manda su patrocinador.
+SIDE_RIVAL_2_3,"Escúchame: look de fiesta completo, brillo de pies a cabeza. Y la buscas."
+SIDE_RIVAL_3_1,...
+SIDE_RIVAL_3_2,¿Dónde conseguiste eso? Digo... no está mal.
+SIDE_RIVAL_3_3,Gracias. Vera me ayudó. Deberías conocerla.
+SIDE_RIVAL_4_1,Lo vi todo. Sienna Vale sin palabras: eso es noticia.
+SIDE_RIVAL_4_2,¿Me das una entrevista exclusiva para Canal Brillo?
+SIDE_RIVAL_4_3,Solo si hablamos de moda y no de peleas.
+SIDE_SUNSET_TITLE,Luz de atardecer
+SIDE_SUNSET_DESC,"Leo quiere la foto perfecta del atardecer, pero le falta todo."
+SIDE_SUNSET_1_1,Hay una luz increíble a esta hora. Me falta una modelo... y música.
+SIDE_SUNSET_1_2,¿Música para una foto?
+SIDE_SUNSET_1_3,"Si la modelo baila, la foto respira. Nico tiene los mejores ritmos."
+SIDE_SUNSET_2_1,¿Leo quiere música para una foto? Ese chico está loco. Me encanta.
+SIDE_SUNSET_2_2,"Te presto mi bocina, pero dile a Lupe que no la anuncie. La última vez llegaron doscientas personas."
+SIDE_SUNSET_3_1,"¡¿Una sesión secreta en la playa?! No le diré a nadie. A nadie. Bueno, a mi mamá."
+SIDE_SUNSET_3_2,Lupe...
+SIDE_SUNSET_3_3,"¡Prometido! Pero vas a necesitar un look de playa, eso sí te lo digo como fan."
+SIDE_SUNSET_4_1,"Perfecto. No te muevas... ¡ahora sí, baila!"
+SIDE_SUNSET_4_2,"Esta es la foto de mi vida, {name}. Y la tuya."
+SIDE_SONG_TITLE,La canción de Iris
+SIDE_SONG_DESC,"Iris tiene una canción preciosa, pero le da miedo cantarla en público."
+SIDE_SONG_1_1,Escribí una canción... sobre empezar de cero en una ciudad nueva.
+SIDE_SONG_1_2,Pero cada vez que pienso en el escenario me tiemblan las piernas.
+SIDE_SONG_1_3,¿Y si no estás sola? Conozco a alguien que hace magia con la música.
+SIDE_SONG_2_1,¿Iris Moon? ¡Me sé su disco de memoria! Claro que la ayudo con el ritmo.
+SIDE_SONG_2_2,"Pero si va a salir a escena, que la peine Coco. Él sabe cómo calmar a una artista."
+SIDE_SONG_3_1,Una cantante nerviosa necesita un peinado valiente. Son cuatrocientos por la cita urgente.
+SIDE_SONG_3_2,Hecho. Que se sienta una estrella.
+SIDE_SONG_3_3,"Dile que venga. Cuando se mire al espejo, ya no va a temblar."
+SIDE_SONG_4_1,"Si tú subes conmigo, canto. Pero tienes que brillar tanto como yo."
+SIDE_SONG_4_2,...¡Lo hicimos! ¿Escuchaste cómo aplaudían?
+SIDE_SONG_4_3,"Esta canción ahora también es tuya, {name}."
+SIDE_DINNER_TITLE,Cena con secreto
+SIDE_DINNER_DESC,"Adrián te invita a cenar, pero la prensa los sigue a todas partes."
+SIDE_DINNER_1_1,"Quiero invitarte a cenar. Sin cámaras, sin rumores. ¿Se puede?"
+SIDE_DINNER_1_2,"En esta ciudad, nada es sin cámaras."
+SIDE_DINNER_1_3,Por eso necesito tu ayuda. Tú conoces a todo el mundo.
+SIDE_DINNER_2_1,"¿Una cena secreta con Adrián? Si se sabe, es portada. Si no se sabe... también."
+SIDE_DINNER_2_2,"Habla con Sofía. Si ella promete no publicar nada, nadie más se atreve."
+SIDE_DINNER_3_1,"¿Que no publique nada? Me pides mucho, {name}."
+SIDE_DINNER_3_2,"Está bien. Pero el día que lo hagan oficial, la exclusiva es mía."
+SIDE_DINNER_4_1,Estás... increíble.
+SIDE_DINNER_4_2,"Nadie nos siguió. Por primera vez en meses, solo soy yo."
+SIDE_DINNER_4_3,Y yo solo soy yo. Qué raro y qué bonito.
+SIDE_CHEF_TITLE,El chef y la crítica
+SIDE_CHEF_DESC,Una crítica famosa visitará Esmeralda y el restaurante de Marco no está listo.
+SIDE_CHEF_1_1,La crítica gastronómica más temida viene a Esmeralda. ¡Quiere probar mi cocina!
+SIDE_CHEF_1_2,Pero no tengo restaurante allá. Ni mesa. Ni idea.
+SIDE_CHEF_1_3,Calma. Mateo tiene un yate. ¿Qué tal una cena en el mar?
+SIDE_CHEF_2_1,¿Una cena para una crítica en mi yate? Hecho. Pero el mar no espera: necesito ingredientes frescos.
+SIDE_CHEF_2_2,Doña Rosa sabe dónde está el mejor pescado. Siempre lo sabe.
+SIDE_CHEF_3_1,¿Marco cocinando para una crítica? Ese niño entró a mi café sin saber hacer un huevo.
+SIDE_CHEF_3_2,Toma: mi receta de salsa secreta. Y dile que la pruebe tres veces antes de servir.
+SIDE_CHEF_4_1,"Todo listo a bordo. Tú recibes a la crítica, Marco cocina, yo manejo."
+SIDE_CHEF_4_2,Dijo... que es la mejor salsa que ha probado. ¡La de Doña Rosa!
+SIDE_CHEF_4_3,"Gracias, {name}. Esto no lo olvido nunca."
+SIDE_FESTIVAL_TITLE,Noche de festival
+SIDE_FESTIVAL_DESC,"Rafael cierra el festival, pero alguien cambió el orden de los artistas."
+SIDE_FESTIVAL_1_1,Me quitaron del cierre del festival. Dicen que una influencer pidió mi lugar.
+SIDE_FESTIVAL_1_2,"Déjame adivinar. ¿Rubia, gafas rosas?"
+SIDE_FESTIVAL_2_1,Lo confirmé: Sienna llamó a los organizadores. Quiere transmitir en vivo el cierre.
+SIDE_FESTIVAL_2_2,"Si la convences, Rafael recupera su lugar. Y yo tengo la historia del año."
+SIDE_FESTIVAL_3_1,¿Vienes a pedirme algo? Qué raro verte tan... bien vestida.
+SIDE_FESTIVAL_3_2,Rafael merece cerrar. Tú puedes presentarlo en vivo. Ganan los dos.
+SIDE_FESTIVAL_3_3,...Presentarlo yo. Mi cara en el escenario. Me gusta. Trato hecho.
+SIDE_FESTIVAL_4_1,¡Volví al cierre! Y Sienna me presentó como si fuéramos amigos de toda la vida.
+SIDE_FESTIVAL_4_2,"Esta última canción es para ti, {name}."
+SIDE_STADIUM_TITLE,Récord en el estadio
+SIDE_STADIUM_DESC,Nina quiere que corras la carrera benéfica del estadio de Aurora.
+SIDE_STADIUM_1_1,Carrera benéfica en el estadio. Corren las estrellas y el dinero va a los niños.
+SIDE_STADIUM_1_2,Dante ya se apuntó. ¿Le vas a dejar ganar?
+SIDE_STADIUM_2_1,¿Tú también corres? Te advierto que nunca pierdo.
+SIDE_STADIUM_2_2,Yo tampoco. Esto se pone interesante.
+SIDE_STADIUM_3_1,Hice una aplicación para que la gente done mientras ustedes corren.
+SIDE_STADIUM_3_2,"Cada vuelta suma. Si ganas, la donación se duplica. Sin presión."
+SIDE_STADIUM_4_1,¡Look deportivo de campeona! A tu lugar...
+SIDE_STADIUM_4_2,¡Me ganaste por un segundo! La revancha es mía.
+SIDE_STADIUM_4_3,"Récord de donaciones, {name}. Los niños te mandan un abrazo."
+SIDE_MOVIE_TITLE,Prueba de cámara
+SIDE_MOVIE_DESC,Olivia busca protagonista para su película. Sienna también quiere el papel.
+SIDE_MOVIE_1_1,"Estoy buscando a la protagonista de ""Bahía de luces"". Tienes la mirada que busco."
+SIDE_MOVIE_1_2,Pero mañana también hace la prueba Sienna Vale. Prepárate.
+SIDE_MOVIE_2_1,"Actuar es como desfilar, querida: todo está en cómo entras y en cómo te vas."
+SIDE_MOVIE_2_2,Practica con Adrián. Él sabe de cámaras más que nadie.
+SIDE_MOVIE_3_1,"Mírame a mí, no a la cámara. Respira. Ahora di tu línea."
+SIDE_MOVIE_3_2,"""Esta ciudad no me va a cambiar. Yo la voy a cambiar a ella."""
+SIDE_MOVIE_3_3,"Eso. Así, exactamente así."
+SIDE_MOVIE_4_1,Acción...
+SIDE_MOVIE_4_2,"...Corten. Es tuyo, {name}. El papel es tuyo."
+SIDE_MOVIE_4_3,Felicidades. De verdad. ...No le digas a nadie que dije eso.
+SIDE_COLLECTION_TITLE,Colección Lumière
+SIDE_COLLECTION_DESC,Julien prepara su colección más importante y quiere que seas su musa.
+SIDE_COLLECTION_1_1,"Mi nueva colección se llama ""Bahía"". Está inspirada en ti."
+SIDE_COLLECTION_1_2,Pero me falta el toque final. Coco me dijo que tiene una idea.
+SIDE_COLLECTION_2_1,¿La colección de Julien? ¡Llevo semanas soñando con ese peinado!
+SIDE_COLLECTION_2_2,"Pero sin la bendición de Vivienne Roux, ninguna musa pisa la pasarela de Lumière."
+SIDE_COLLECTION_3_1,Gírate. Camina. Detente.
+SIDE_COLLECTION_3_2,Hace treinta años yo caminé esa pasarela. Hoy es tu turno.
+SIDE_COLLECTION_3_3,"Tienes mi bendición, querida. Y mi orgullo."
+SIDE_COLLECTION_4_1,"Cuando saliste, el público se puso de pie."
+SIDE_COLLECTION_4_2,"""Bahía"" es un éxito. Pero el éxito eres tú, {name}."
+SIDE_PEACE_TITLE,Las paces
+SIDE_PEACE_DESC,Sienna no aparece en ninguna red desde hace días. Algo le pasa.
+SIDE_PEACE_1_1,¿Viste? Sienna desapareció de las redes. Dicen que la dejó su patrocinador.
+SIDE_PEACE_1_2,Siempre fue dura conmigo... pero eso no se le desea a nadie.
+SIDE_PEACE_2_1,¿Vienes a burlarte? Adelante. Me lo gané.
+SIDE_PEACE_2_2,Vengo a invitarte un café. En el Café Luna. Con Vera.
+SIDE_PEACE_2_3,...¿Por qué harías eso?
+SIDE_PEACE_2_4,Porque en esta ciudad hay brillo para todas.
+SIDE_PEACE_3_1,¡Las tres en mi café! Esto hay que celebrarlo con pan dulce.
+SIDE_PEACE_3_2,Este lugar es... muy acogedor. ¿Por qué nunca vine?
+SIDE_PEACE_3_3,Porque no te invitábamos. Ahora sí.
+SIDE_PEACE_4_1,Rivales que se vuelven amigas. Esta es la historia que quiero contar.
+SIDE_PEACE_4_2,Puedes contarla. Pero di que fue idea de {name}.
+SIDE_PEACE_4_3,"Al aire en tres, dos, uno..."
+CHAR_JOHAN_LINE_1,"Ho... hola. Perdón, ¿te tapé la luz? Soy Johan. Estaba leyendo. Bueno, fingiendo que leía."
+CHAR_JOHAN_LINE_2,"{name}, hice un videojuego pequeñito. Adivina quién es la protagonista."
+CHAR_JOHAN_LINE_3,"Me aprendí tu café favorito. No es raro, ¿verdad? Bueno, un poquito."
+CHAR_JOHAN_LINE_4,"Contigo hasta se me olvida que soy tímido. Bueno, casi."
+CHAR_JOHAN_LINE_5,"{name}, ya no quiero ser solo tu amigo nerd. ¿Quieres ser mi novia?"
+SIDE_CUPID_TITLE,"Mafe, la cupido"
+SIDE_CUPID_DESC,Mafe jura que el chico de gafas del café está enamorado de ti.
+SIDE_CUPID_1_1,¡{name}! Tengo un chisme: el chico de gafas del café no deja de mirarte.
+SIDE_CUPID_1_2,¿El que lee cómics en la esquina?
+SIDE_CUPID_1_3,"Ese. Se llama Johan. Ve a saludarlo, yo te cubro."
+SIDE_CUPID_2_1,"Ah... hola. Perdón, se me cayeron todos los cómics."
+SIDE_CUPID_2_2,Te ayudo. ¿Ese es tu favorito?
+SIDE_CUPID_2_3,Sí. La heroína se parece un poco a ti. O sea... olvida lo que dije.
+SIDE_CUPID_3_1,Me contaron que conociste a Johan. ¡Es un amor!
+SIDE_CUPID_3_2,"Es muy tímido, pero muy lindo."
+SIDE_CUPID_3_3,Ponte algo casual y lindo. A los nerds les encanta lo sencillo.
+SIDE_CUPID_4_1,{name}... ¿quieres ver las estrellas conmigo? Hice un mapa de constelaciones.
+SIDE_CUPID_4_2,Me encantaría.
+SIDE_CUPID_4_3,¡Yo lo sabía! Sabía que eran el uno para el otro.
+SIDE_GIRLS_TITLE,Noche de chicas
+SIDE_GIRLS_DESC,Mafe quiere juntar a todo el grupo. Te toca avisarle a cada amiga (y a Sam).
+SIDE_GIRLS_1_1,¡Noche de chicas! Ya está decidido. Tú avísales a todas.
+SIDE_GIRLS_1_2,¿A todas? ¡Va a ser épico!
+SIDE_GIRLS_2_1,¿Noche de chicas? Llevo el vestido y los tacones. Tú lleva el brillo.
+SIDE_GIRLS_2_2,¡Trato hecho!
+SIDE_GIRLS_3_1,¡Cuenta conmigo! Pero primero una carrera por la playa.
+SIDE_GIRLS_3_2,"Una vuelta y ya, ¿eh?"
+SIDE_GIRLS_4_1,Yo consigo la mesa VIP. Tú solo llega divina.
+SIDE_GIRLS_4_2,Siempre llego divina.
+SIDE_GIRLS_5_1,Voy a dibujarnos a todas esa noche. Será un recuerdo para siempre.
+SIDE_GIRLS_5_2,¡Me encanta! Quiero una copia.
+SIDE_GIRLS_6_1,¿Noche de chicas? Me apunto como DJ invitado. Ya tengo una lista que se llama 'Las estrellas'.
+SIDE_GIRLS_6_2,¡Ponle mi canción favorita!
+SIDE_GIRLS_7_1,¿Al final es en la playa o en el club? ¡Yo voy a las dos!
+SIDE_GIRLS_7_2,Primero playa y luego club. ¡Todas juntas!
+SIDE_GIRLS_8_1,"Mírate, juntaste a todas. Por eso eres mi mejor amiga."
+SIDE_GIRLS_8_2,Por eso y porque te presto ropa.
+SIDE_GIRLS_8_3,¡Por la mejor noche de chicas de la historia!

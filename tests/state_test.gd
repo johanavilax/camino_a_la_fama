@@ -1,0 +1,286 @@
+extends Node
+## Pruebas rápidas de las reglas de la partida (sin pantallas).
+## Ejecutar: godot --headless --path . res://tests/state_test.tscn
+
+var failures := 0
+
+
+func _ready() -> void:
+	GameState.save_path = "user://test_save.json"   # no tocar la partida de verdad
+	GameState.reset_game()
+	_test_energy()
+	_test_shop_and_style()
+	_test_job_flow()
+	_test_rank_up_refills_energy()
+	_test_side_story()
+	_test_daily()
+	_test_home_and_pets()
+	_test_salon()
+	_test_feed_and_event()
+	_test_romance()
+	_test_person_art()
+	_test_minigames()
+	_test_save_round_trip()
+	SaveGame.erase(GameState.save_path)
+	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
+	get_tree().quit(failures)
+
+
+func check(cond: bool, what: String) -> void:
+	if not cond:
+		failures += 1
+		push_error("FALLO: " + what)
+
+
+func _test_energy() -> void:
+	var e := Energy.new()
+	e.reset()
+	check(e.spend(10) and e.current == Energy.MAX - 10, "gastar energía")
+	check(not e.spend(999), "no gastar más de la que hay")
+	Clock.offset = Energy.REGEN_SECONDS * 3
+	e.regen()
+	Clock.offset = 0
+	check(e.current == Energy.MAX - 7, "recarga con el tiempo")
+
+
+func _test_shop_and_style() -> void:
+	var item: ClothingItem = null
+	for it in Db.items:
+		if not it.is_free() and it.currency == ClothingItem.Currency.MONEY and it.price <= GameState.fame.money:
+			item = it
+			break
+	var money_before := GameState.fame.money
+	check(GameState.buy_item(item.id) == GameState.BuyResult.OK, "comprar prenda")
+	check(GameState.fame.money == money_before - item.price, "cobra la prenda")
+	check(GameState.wardrobe.is_worn(item.id), "se pone lo que compra")
+	check(GameState.wardrobe.style_matches(item.style) >= 1, "cuenta para el estilo")
+
+
+func _test_job_flow() -> void:
+	var job: JobData = Db.jobs[0]
+	GameState.start_job(job.id)
+	var result := GameState.TapResult.PROGRESS
+	for i in job.tasks.size():
+		for _t in job.tasks[i].taps:
+			result = GameState.tap_task(i)
+	check(result == GameState.TapResult.COMPLETE, "terminar trabajo")
+	check(GameState.work.active_id == "", "sin trabajo activo al terminar")
+	check(GameState.work.wait_left(job) > 0 and not GameState.start_job(job.id), "un trabajo no se repite enseguida")
+	Clock.offset += int(Db.repeat_hours["job"]) * 3600 + 60
+	check(GameState.work.wait_left(job) == 0, "después de unas horas se puede repetir")
+	Clock.offset -= int(Db.repeat_hours["job"]) * 3600 + 60
+	var fans_before := GameState.fame.fans
+	var r := GameState.collect_job_rewards(job)
+	check(GameState.fame.fans == fans_before + r.fans, "da fans")
+
+
+func _test_rank_up_refills_energy() -> void:
+	GameState.energy.spend(20)
+	var gained := GameState.fame.add_rewards(0, Db.ranks[GameState.fame.rank + 1].fans)
+	check(gained >= 1, "sube de rango")
+	check(GameState.energy.current == Energy.MAX, "subir de rango llena la energía")
+
+
+func _test_save_round_trip() -> void:
+	GameState.set_player_name("Prueba")
+	GameState.relationships.add("mateo", 30)
+	var saved := GameState.to_save()
+	GameState.reset_game()
+	check(GameState.player_name == "Laura", "reiniciar borra el nombre")
+	GameState.from_save(saved)
+	check(GameState.player_name == "Prueba", "carga el nombre")
+	check(GameState.relationships.of("mateo") == 30, "carga el afecto")
+	check(GameState.relationships.partner == "johan" and GameState.home.current == "home_loft" and GameState.pets.active == "pet_cat", "carga pareja, casa y mascota")
+	var again := GameState.to_save()
+	again.erase("saved_at")
+	saved.erase("saved_at")
+	check(again == saved, "guardar y cargar da lo mismo")
+
+
+func _test_side_story() -> void:
+	Clock.forced_period = "morning"
+	var cake := Db.side_story("cake")
+	check(GameState.side_story_for("rosa") == cake, "Doña Rosa tiene la historia del pastel")
+	var r := GameState.talk_to("rosa")
+	check(r.ok and r.next_who == "dex", "Rosa te manda con Dex")
+	check(GameState.side_story_for("rosa") == null, "Rosa ya no tiene nada nuevo")
+	check(GameState.talk_to("dex").next_who == "marco", "Dex te manda con Marco")
+	GameState.talk_to("marco")
+	var money_before := GameState.fame.money
+	var last := GameState.talk_to("vera")
+	check(last.finished, "la historia termina con Vera")
+	check(GameState.fame.money == money_before + cake.reward_money, "da el premio")
+	check(GameState.sides.status(cake, GameState.fame.rank) == SideStories.Status.DONE, "queda hecha")
+	check(not GameState.people_at("cafe").is_empty(), "hay gente en el café de mañana")
+	Clock.forced_period = "night"
+	check(GameState.whereabouts(Db.character("vera")).id == "club", "de noche Vera está en el club")
+	Clock.forced_period = ""
+
+
+func _test_daily() -> void:
+	var d := Daily.new()
+	d.reset()
+	check(d.can_claim() and d.today_index() == 0, "el primer regalo es el día 1")
+	d.claim()
+	check(not d.can_claim(), "solo un regalo por día")
+	Clock.offset = Clock.DAY
+	check(d.can_claim() and d.today_index() == 1, "al día siguiente toca el día 2")
+	d.claim()
+	Clock.offset = Clock.DAY * 4
+	check(d.today_index() == 0, "saltarse un día reinicia la racha")
+	Clock.offset = 0
+	var stars := GameState.fame.stars
+	GameState.daily.reset()
+	var r := GameState.claim_daily()
+	check(not r.is_empty() and GameState.claim_daily().is_empty(), "GameState entrega el regalo una vez")
+	check(GameState.fame.stars == stars + int(r.get("stars", 0)), "suma las estrellas del regalo")
+
+
+func _test_home_and_pets() -> void:
+	GameState.fame.money = 100000
+	GameState.fame.stars = 100
+	check(GameState.buy_decor("sofa_pink") == GameState.BuyResult.OK, "comprar sofá")
+	check(GameState.home.placed.get("sofa") == "sofa_pink", "el sofá queda puesto")
+	GameState.buy_decor("sofa_teal")
+	check(GameState.home.placed.get("sofa") == "sofa_teal", "otro sofá reemplaza al primero")
+	check(GameState.home.comfort() == Db.decor_item("sofa_teal").comfort, "la comodidad cuenta lo puesto")
+	GameState.energy.current = 10
+	var got := GameState.rest_at_home()
+	check(got > 0 and GameState.rest_at_home() == 0, "descansar una vez y esperar")
+	GameState.fame.rank = 1
+	check(GameState.buy_home("home_loft") == GameState.BuyResult.OK and GameState.home.current == "home_loft", "comprar y mudarse al loft")
+	check(GameState.buy_home("home_penthouse") == GameState.BuyResult.OK and GameState.home.current == "home_loft", "el penthouse pide más rango")
+	var job: JobData = Db.jobs[0]
+	var fans_before := GameState.fans_with_bonus(job)
+	check(GameState.adopt_pet("pet_cat") == GameState.BuyResult.OK, "adoptar gatita")
+	check(GameState.fans_with_bonus(job) > fans_before or job.fans < 20, "la mascota da más fans")
+	var stars := GameState.fame.stars
+	check(GameState.play_with_pet() and GameState.fame.stars == stars + 1, "jugar con la mascota da una estrella")
+	check(not GameState.play_with_pet(), "jugar otra vez tiene que esperar")
+
+
+func _test_salon() -> void:
+	var money := GameState.fame.money
+	check(GameState.apply_makeup("lips", "#e0245e") == GameState.BuyResult.OK, "pintarse los labios")
+	check(GameState.fame.money == money - int(Db.makeup["lips"]["price"]), "el salón cobra")
+	check(GameState.look().lips == Color("#e0245e"), "el look lleva el labial")
+	GameState.apply_makeup("hair", "#ff6fa8")
+	check(GameState.look().hair_color() == Color("#ff6fa8"), "el tinte cambia el pelo")
+	check(Db.item(GameState.wardrobe.outfit["hair"]).garment.color != Color("#ff6fa8"), "el tinte no cambia la prenda original")
+	GameState.apply_makeup("lips", "")
+	check(GameState.look().lips != Color("#e0245e"), "volver al natural")
+
+
+func _test_feed_and_event() -> void:
+	GameState.events.reset()
+	var e := GameState.events.current()
+	check(e != null, "hay evento esta semana")
+	var posts := GameState.feed.posts.size()
+	GameState.energy.refill()
+	check(GameState.post_selfie() > 0, "publicar selfie da fans")
+	check(GameState.feed.posts.size() == posts + 1 and GameState.feed.posts[0]["kind"] == "selfie", "la selfie sale en redes")
+	check(not GameState.feed.posts[0]["comments"].is_empty(), "la publicación tiene comentarios")
+	for i in e.target():
+		GameState.record_event(e.goal)
+	check(GameState.events.value() == e.target(), "el evento cuenta su meta")
+	check(GameState.events.ready_count() == e.steps.size(), "todas las etapas listas")
+	for i in e.steps.size():
+		GameState.claim_event()
+	check(GameState.events.ready_count() == 0, "premios cobrados")
+	check(e.prize_item() == "" or GameState.wardrobe.is_owned(e.prize_item()), "la prenda del evento queda en el armario")
+	check(not Db.item("evt_gown_stars").is_free(), "las prendas de evento no son gratis al empezar")
+
+
+func _test_romance() -> void:
+	GameState.relationships.affection["johan"] = 40
+	check(GameState.can_advance_romance("johan") == GameState.RomanceResult.LOW_AFFECTION, "noviazgo pide afecto")
+	GameState.relationships.affection["johan"] = 100
+	GameState.fame.money = 100000
+	check(GameState.advance_romance("johan") == GameState.RomanceResult.OK, "son novios")
+	check(GameState.relationships.stage_of("johan") == Relationships.Stage.DATING, "etapa novios")
+	check(GameState.can_advance_romance("leo") == GameState.RomanceResult.NOT_THE_ONE, "solo Johan puede ser el novio")
+	GameState.relationships.affection["nico"] = 100
+	check(GameState.can_advance_romance("nico") == GameState.RomanceResult.NOT_THE_ONE, "con los demás, solo amistad")
+	check(GameState.advance_romance("johan") == GameState.RomanceResult.OK, "compromiso")
+	check(GameState.can_advance_romance("johan") == GameState.RomanceResult.NEED_LOOK, "la boda pide look elegante")
+	GameState.buy_item("dress_wedding_white")
+	check(GameState.advance_romance("johan") == GameState.RomanceResult.OK, "boda")
+	check(GameState.relationships.level_name("johan") == TranslationServer.translate("STAGE_3"), "casados")
+	check(GameState.feed.posts[0]["kind"] == "romance", "la boda sale en redes")
+
+
+func _test_person_art() -> void:
+	for c in Db.characters:
+		check(PersonArt.has_art(c.id), "hay dibujo para " + c.id)
+	for style in Db.style_keys:
+		var id := PersonArt.client_for("job_x", style)
+		check(PersonArt.has_art(id), "hay cliente para el estilo " + style)
+		check(id == PersonArt.client_for("job_x", style), "el mismo trabajo da el mismo cliente")
+	for style in Db.style_keys:
+		check(PersonArt.has_art("laura_" + style), "Laura tiene dibujo de estilo " + style)
+	check(PersonArt.has_art("laura_novia"), "Laura tiene dibujo de novia")
+	var bride := GameState.wardrobe.is_worn(Wardrobe.BRIDE_ITEM)
+	var expected := "laura_novia" if bride else "laura_" + GameState.wardrobe.main_style()
+	check(GameState.art_id() == expected, "Laura usa el dibujo de su estilo (o de novia)")
+	var gown := Db.item(Wardrobe.BRIDE_ITEM)
+	check(gown != null, "existe el vestido de novia")
+	if gown:
+		check(GameState.art_id({gown.slot: gown.id}) == "laura_" + gown.style, "probarse el vestido no cambia a novia")
+	var c0: CharacterData = Db.characters[0]
+	var full := PersonArt.full(c0.id, c0.look, 200, 400)
+	check(full.get_child_count() == 2 and full.get_child(1) is TextureRect, "cuerpo entero usa el dibujo")
+	full.free()
+	var face := PersonArt.portrait(c0.id, c0.look, 100, 100)
+	check(face is TextureRect, "retrato usa el dibujo")
+	face.free()
+	var doll := PersonArt.full("nadie", c0.look, 200, 400)
+	check(doll is DollView, "sin dibujo vuelve a la muñeca")
+	doll.free()
+
+
+func _test_minigames() -> void:
+	check(TimingGame.score_for(0) == 2 and TimingGame.score_for(TimingGame.ZONE_W / 2 + 10) == 1 and TimingGame.score_for(500) == 0, "puntaje de pose perfecta")
+	check(StarsGame.score_for(StarsGame.COUNT) == 2 and StarsGame.score_for(3) == 1 and StarsGame.score_for(0) == 0, "puntaje de destellos")
+	check(MemoryGame.score_for(MemoryGame.LENGTH) == 2 and MemoryGame.score_for(2) == 1 and MemoryGame.score_for(0) == 0, "puntaje de memoria")
+	check(RhythmGame.score_for(RhythmGame.NOTES) == 2 and RhythmGame.score_for(4) == 1 and RhythmGame.score_for(1) == 0, "puntaje de ritmo")
+	check(HeartsGame.score_for(9) == 2 and HeartsGame.score_for(4) == 1 and HeartsGame.score_for(0) == 0, "puntaje de corazones")
+	check(QuizGame.score_for(QuizGame.ROUNDS) == 2 and QuizGame.score_for(2) == 1 and QuizGame.score_for(0) == 0, "puntaje de estilista")
+	var quiz := QuizGame.new()
+	var quiz_score := [-1]
+	quiz.finished.connect(func(sc: int) -> void: quiz_score[0] = sc)
+	for r in QuizGame.ROUNDS:
+		quiz.pick(quiz.answer)
+	check(quiz_score[0] == 2, "acertar las tres rondas da 2")
+	quiz.free()
+	for k in MiniGame.KINDS:
+		check(MiniGame.BPM.has(k) and ResourceLoader.exists("res://audio/music/%s.ogg" % MiniGame.track(k)), "música propia para " + k)
+	var kinds := {}
+	for j in Db.jobs:
+		for t in j.tasks:
+			var k := MiniGame.kind_for(t)
+			check(k in MiniGame.KINDS and k == MiniGame.kind_for(t), "cada tarea tiene siempre el mismo minijuego")
+			kinds[k] = true
+	check(kinds.size() == MiniGame.KINDS.size(), "se usan todos los minijuegos")
+	for k in MiniGame.KINDS:
+		var g := MiniGame.create(k)
+		check(g is MiniGame and TranslationServer.translate(MiniGame.title_key(k)) != MiniGame.title_key(k), "minijuego " + k)
+		g.free()
+	var mem := MemoryGame.new()
+	mem.skip_demo()
+	var got := [-1]
+	mem.finished.connect(func(score: int) -> void: got[0] = score)
+	for i in mem.sequence:
+		mem.press(i)
+	check(got[0] == 2, "memoria perfecta da 2")
+	mem.free()
+	# una partida perfecta avanza 3 pasos, sin pasarse de la tarea
+	GameState.energy.current = 10
+	var job: JobData = Db.jobs[1]
+	check(GameState.start_job(job.id), "empieza otro trabajo")
+	var before := GameState.energy.current
+	GameState.play_task(0, 3)
+	check(GameState.work.progress[0] == mini(3, job.tasks[0].taps), "partida perfecta avanza 3 pasos")
+	check(GameState.energy.current == before - 1, "cada partida gasta 1 de energía")
+	GameState.play_task(0, 99)
+	check(GameState.work.progress[0] == job.tasks[0].taps, "no se pasa del total de la tarea")
+	GameState.work.cancel()

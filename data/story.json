@@ -1,0 +1,2150 @@
+{
+ "intro": [
+  {
+   "who": "",
+   "text": "INTRO_1"
+  },
+  {
+   "who": "{name}",
+   "text": "INTRO_2"
+  },
+  {
+   "who": "SPEAKER_VALENTINA_ROUX",
+   "text": "INTRO_3"
+  },
+  {
+   "who": "{name}",
+   "text": "INTRO_4"
+  },
+  {
+   "who": "SPEAKER_VALENTINA_ROUX",
+   "text": "INTRO_5"
+  },
+  {
+   "who": "SPEAKER_DEX",
+   "text": "INTRO_6"
+  }
+ ],
+ "chapters": [
+  {
+   "title": "CHAPTER_1_TITLE"
+  },
+  {
+   "title": "CHAPTER_2_TITLE"
+  },
+  {
+   "title": "CHAPTER_3_TITLE"
+  },
+  {
+   "title": "CHAPTER_4_TITLE"
+  },
+  {
+   "title": "CHAPTER_5_TITLE"
+  },
+  {
+   "title": "CHAPTER_6_TITLE"
+  },
+  {
+   "title": "CHAPTER_7_TITLE"
+  },
+  {
+   "title": "CHAPTER_8_TITLE"
+  },
+  {
+   "title": "CHAPTER_9_TITLE"
+  },
+  {
+   "title": "CHAPTER_10_TITLE"
+  },
+  {
+   "title": "CHAPTER_11_TITLE"
+  },
+  {
+   "title": "CHAPTER_12_TITLE"
+  },
+  {
+   "title": "CHAPTER_13_TITLE"
+  },
+  {
+   "title": "CHAPTER_14_TITLE"
+  },
+  {
+   "title": "CHAPTER_15_TITLE"
+  }
+ ],
+ "missions": [
+  {
+   "id": "m1",
+   "chapter": 0,
+   "title": "MISSION_M1_TITLE",
+   "desc": "MISSION_M1_DESC",
+   "goal": {
+    "type": "job",
+    "location": "estudio",
+    "count": 1
+   },
+   "reward": {
+    "money": 200,
+    "fans": 50
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M1_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M1_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "chapter": 0,
+   "title": "MISSION_M2_TITLE",
+   "desc": "MISSION_M2_DESC",
+   "goal": {
+    "type": "job",
+    "count": 3
+   },
+   "reward": {
+    "money": 300,
+    "fans": 80
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M2_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M2_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "chapter": 0,
+   "title": "MISSION_M3_TITLE",
+   "desc": "MISSION_M3_DESC",
+   "goal": {
+    "type": "buy",
+    "count": 1
+   },
+   "reward": {
+    "money": 150,
+    "stars": 1
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M3_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M3_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "chapter": 0,
+   "title": "MISSION_M4_TITLE",
+   "desc": "MISSION_M4_DESC",
+   "goal": {
+    "type": "date",
+    "char": "marco",
+    "count": 1
+   },
+   "reward": {
+    "fans": 100
+   },
+   "start": [
+    {
+     "who": "CHAR_MARCO_NAME",
+     "text": "MISSION_M4_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M4_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "chapter": 0,
+   "title": "MISSION_M5_TITLE",
+   "desc": "MISSION_M5_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 1
+   },
+   "reward": {
+    "money": 500,
+    "stars": 1
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M5_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M5_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "chapter": 1,
+   "title": "MISSION_M6_TITLE",
+   "desc": "MISSION_M6_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 1
+   },
+   "reward": {
+    "money": 400,
+    "fans": 200
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M6_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M6_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "chapter": 1,
+   "title": "MISSION_M7_TITLE",
+   "desc": "MISSION_M7_DESC",
+   "goal": {
+    "type": "job",
+    "location": "playa",
+    "count": 2
+   },
+   "reward": {
+    "money": 500,
+    "fans": 300
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M7_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_LEO_NAME",
+     "text": "MISSION_M7_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "chapter": 1,
+   "title": "MISSION_M8_TITLE",
+   "desc": "MISSION_M8_DESC",
+   "goal": {
+    "type": "wear_style",
+    "style": "fiesta",
+    "value": 3
+   },
+   "reward": {
+    "stars": 1
+   },
+   "start": [
+    {
+     "who": "CHAR_NICO_NAME",
+     "text": "MISSION_M8_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M8_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m9",
+   "chapter": 1,
+   "title": "MISSION_M9_TITLE",
+   "desc": "MISSION_M9_DESC",
+   "goal": {
+    "type": "job",
+    "job": "club_lanzamiento",
+    "count": 1
+   },
+   "reward": {
+    "money": 800,
+    "fans": 400
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M9_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_NICO_NAME",
+     "text": "MISSION_M9_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "chapter": 1,
+   "title": "MISSION_M10_TITLE",
+   "desc": "MISSION_M10_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 2
+   },
+   "reward": {
+    "money": 1000,
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M10_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M10_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "chapter": 2,
+   "title": "MISSION_M11_TITLE",
+   "desc": "MISSION_M11_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 2
+   },
+   "reward": {
+    "money": 1500,
+    "fans": 800
+   },
+   "start": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M11_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M11_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "chapter": 2,
+   "title": "MISSION_M12_TITLE",
+   "desc": "MISSION_M12_DESC",
+   "goal": {
+    "type": "job",
+    "job": "tv_entrevista",
+    "count": 1
+   },
+   "reward": {
+    "money": 800,
+    "fans": 1000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M12_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M12_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "chapter": 2,
+   "title": "MISSION_M13_TITLE",
+   "desc": "MISSION_M13_DESC",
+   "goal": {
+    "type": "buy",
+    "style": "elegante",
+    "count": 2
+   },
+   "reward": {
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M13_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M13_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "chapter": 2,
+   "title": "MISSION_M14_TITLE",
+   "desc": "MISSION_M14_DESC",
+   "goal": {
+    "type": "job",
+    "job": "boutique_desfile",
+    "count": 1
+   },
+   "reward": {
+    "money": 2000,
+    "fans": 1500
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M14_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M14_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m15",
+   "chapter": 2,
+   "title": "MISSION_M15_TITLE",
+   "desc": "MISSION_M15_DESC",
+   "goal": {
+    "type": "date",
+    "count": 2
+   },
+   "reward": {
+    "fans": 600,
+    "stars": 1
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M15_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M15_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m16",
+   "chapter": 2,
+   "title": "MISSION_M16_TITLE",
+   "desc": "MISSION_M16_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 3
+   },
+   "reward": {
+    "money": 3000,
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M16_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_ADRIAN_NAME",
+     "text": "MISSION_M16_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m17",
+   "chapter": 3,
+   "title": "MISSION_M17_TITLE",
+   "desc": "MISSION_M17_DESC",
+   "goal": {
+    "type": "job",
+    "job": "hotel_gala",
+    "count": 1
+   },
+   "reward": {
+    "money": 3000,
+    "fans": 3000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M17_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M17_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m18",
+   "chapter": 3,
+   "title": "MISSION_M18_TITLE",
+   "desc": "MISSION_M18_DESC",
+   "goal": {
+    "type": "job",
+    "job": "hotel_alfombra",
+    "count": 1
+   },
+   "reward": {
+    "money": 4000,
+    "fans": 4000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M18_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M18_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m19",
+   "chapter": 3,
+   "title": "MISSION_M19_TITLE",
+   "desc": "MISSION_M19_DESC",
+   "goal": {
+    "type": "affection",
+    "value": 75
+   },
+   "reward": {
+    "fans": 2000,
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M19_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M19_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m20",
+   "chapter": 3,
+   "title": "MISSION_M20_TITLE",
+   "desc": "MISSION_M20_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 3
+   },
+   "reward": {
+    "money": 5000,
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M20_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M20_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m21",
+   "chapter": 3,
+   "title": "MISSION_M21_TITLE",
+   "desc": "MISSION_M21_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 4
+   },
+   "reward": {
+    "money": 8000,
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M21_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M21_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m22",
+   "chapter": 4,
+   "title": "MISSION_M22_TITLE",
+   "desc": "MISSION_M22_DESC",
+   "goal": {
+    "type": "job",
+    "job": "boutique_marca",
+    "count": 1
+   },
+   "reward": {
+    "money": 10000,
+    "fans": 10000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M22_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M22_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m23",
+   "chapter": 4,
+   "title": "MISSION_M23_TITLE",
+   "desc": "MISSION_M23_DESC",
+   "goal": {
+    "type": "job",
+    "job": "hotel_premios",
+    "count": 1
+   },
+   "reward": {
+    "money": 12000,
+    "fans": 15000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M23_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M23_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m24",
+   "chapter": 4,
+   "title": "MISSION_M24_TITLE",
+   "desc": "MISSION_M24_DESC",
+   "goal": {
+    "type": "affection",
+    "value": 100
+   },
+   "reward": {
+    "stars": 5
+   },
+   "start": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M24_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M24_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m25",
+   "chapter": 4,
+   "title": "MISSION_M25_TITLE",
+   "desc": "MISSION_M25_DESC",
+   "goal": {
+    "type": "ranking",
+    "value": 10
+   },
+   "reward": {
+    "money": 50000,
+    "stars": 10
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M25_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M25_END_1"
+    },
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M25_END_2"
+    }
+   ]
+  },
+  {
+   "id": "m26",
+   "chapter": 5,
+   "title": "MISSION_M26_TITLE",
+   "desc": "MISSION_M26_DESC",
+   "goal": {
+    "type": "travel",
+    "city": "esmeralda",
+    "count": 1
+   },
+   "reward": {
+    "money": 3000,
+    "fans": 3000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M26_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M26_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m27",
+   "chapter": 5,
+   "title": "MISSION_M27_TITLE",
+   "desc": "MISSION_M27_DESC",
+   "goal": {
+    "type": "job",
+    "location": "yate",
+    "count": 1
+   },
+   "reward": {
+    "money": 4000,
+    "fans": 5000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M27_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_MATEO_NAME",
+     "text": "MISSION_M27_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m28",
+   "chapter": 5,
+   "title": "MISSION_M28_TITLE",
+   "desc": "MISSION_M28_DESC",
+   "goal": {
+    "type": "buy",
+    "style": "playa",
+    "count": 2
+   },
+   "reward": {
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M28_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M28_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m29",
+   "chapter": 5,
+   "title": "MISSION_M29_TITLE",
+   "desc": "MISSION_M29_DESC",
+   "goal": {
+    "type": "date",
+    "char": "mateo",
+    "count": 1
+   },
+   "reward": {
+    "fans": 6000
+   },
+   "start": [
+    {
+     "who": "CHAR_MATEO_NAME",
+     "text": "MISSION_M29_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M29_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m30",
+   "chapter": 5,
+   "title": "MISSION_M30_TITLE",
+   "desc": "MISSION_M30_DESC",
+   "goal": {
+    "type": "job",
+    "city": "esmeralda",
+    "count": 4
+   },
+   "reward": {
+    "money": 8000,
+    "fans": 10000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M30_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M30_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m31",
+   "chapter": 6,
+   "title": "MISSION_M31_TITLE",
+   "desc": "MISSION_M31_DESC",
+   "goal": {
+    "type": "job",
+    "job": "festival_escenario",
+    "count": 1
+   },
+   "reward": {
+    "money": 10000,
+    "fans": 15000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M31_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_RAFAEL_NAME",
+     "text": "MISSION_M31_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m32",
+   "chapter": 6,
+   "title": "MISSION_M32_TITLE",
+   "desc": "MISSION_M32_DESC",
+   "goal": {
+    "type": "date",
+    "char": "rafael",
+    "count": 1
+   },
+   "reward": {
+    "fans": 8000
+   },
+   "start": [
+    {
+     "who": "CHAR_RAFAEL_NAME",
+     "text": "MISSION_M32_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M32_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m33",
+   "chapter": 6,
+   "title": "MISSION_M33_TITLE",
+   "desc": "MISSION_M33_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 3
+   },
+   "reward": {
+    "money": 12000,
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M33_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M33_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m34",
+   "chapter": 6,
+   "title": "MISSION_M34_TITLE",
+   "desc": "MISSION_M34_DESC",
+   "goal": {
+    "type": "job",
+    "job": "faro_campana",
+    "count": 1
+   },
+   "reward": {
+    "money": 15000,
+    "fans": 15000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M34_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M34_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m35",
+   "chapter": 6,
+   "title": "MISSION_M35_TITLE",
+   "desc": "MISSION_M35_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 5
+   },
+   "reward": {
+    "money": 20000,
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M35_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M35_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m36",
+   "chapter": 7,
+   "title": "MISSION_M36_TITLE",
+   "desc": "MISSION_M36_DESC",
+   "goal": {
+    "type": "job",
+    "job": "faro_propuesta",
+    "count": 1
+   },
+   "reward": {
+    "money": 10000,
+    "fans": 20000
+   },
+   "start": [
+    {
+     "who": "CHAR_RAFAEL_NAME",
+     "text": "MISSION_M36_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_RAFAEL_NAME",
+     "text": "MISSION_M36_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m37",
+   "chapter": 7,
+   "title": "MISSION_M37_TITLE",
+   "desc": "MISSION_M37_DESC",
+   "goal": {
+    "type": "affection_any",
+    "chars": [
+     "mateo",
+     "rafael"
+    ],
+    "value": 75
+   },
+   "reward": {
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M37_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M37_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m38",
+   "chapter": 7,
+   "title": "MISSION_M38_TITLE",
+   "desc": "MISSION_M38_DESC",
+   "goal": {
+    "type": "job",
+    "job": "festival_backstage",
+    "count": 2
+   },
+   "reward": {
+    "money": 8000,
+    "fans": 18000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M38_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M38_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m39",
+   "chapter": 7,
+   "title": "MISSION_M39_TITLE",
+   "desc": "MISSION_M39_DESC",
+   "goal": {
+    "type": "job",
+    "job": "mercado_disenadores",
+    "count": 1
+   },
+   "reward": {
+    "money": 6000,
+    "fans": 12000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M39_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M39_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m40",
+   "chapter": 7,
+   "title": "MISSION_M40_TITLE",
+   "desc": "MISSION_M40_DESC",
+   "goal": {
+    "type": "wear_style",
+    "style": "elegante",
+    "value": 4
+   },
+   "reward": {
+    "stars": 2
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M40_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M40_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m41",
+   "chapter": 8,
+   "title": "MISSION_M41_TITLE",
+   "desc": "MISSION_M41_DESC",
+   "goal": {
+    "type": "travel",
+    "city": "aurora",
+    "count": 1
+   },
+   "reward": {
+    "money": 20000,
+    "fans": 20000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M41_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M41_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m42",
+   "chapter": 8,
+   "title": "MISSION_M42_TITLE",
+   "desc": "MISSION_M42_DESC",
+   "goal": {
+    "type": "job",
+    "job": "plaza_firma",
+    "count": 1
+   },
+   "reward": {
+    "money": 15000,
+    "fans": 30000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M42_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M42_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m43",
+   "chapter": 8,
+   "title": "MISSION_M43_TITLE",
+   "desc": "MISSION_M43_DESC",
+   "goal": {
+    "type": "date",
+    "char": "ethan",
+    "count": 1
+   },
+   "reward": {
+    "fans": 20000
+   },
+   "start": [
+    {
+     "who": "CHAR_ETHAN_NAME",
+     "text": "MISSION_M43_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M43_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m44",
+   "chapter": 8,
+   "title": "MISSION_M44_TITLE",
+   "desc": "MISSION_M44_DESC",
+   "goal": {
+    "type": "job",
+    "job": "plaza_pantalla",
+    "count": 1
+   },
+   "reward": {
+    "money": 30000,
+    "fans": 40000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M44_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M44_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m45",
+   "chapter": 8,
+   "title": "MISSION_M45_TITLE",
+   "desc": "MISSION_M45_DESC",
+   "goal": {
+    "type": "buy",
+    "style": "elegante",
+    "count": 3
+   },
+   "reward": {
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M45_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M45_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m46",
+   "chapter": 9,
+   "title": "MISSION_M46_TITLE",
+   "desc": "MISSION_M46_DESC",
+   "goal": {
+    "type": "job",
+    "job": "cine_casting",
+    "count": 1
+   },
+   "reward": {
+    "money": 20000,
+    "fans": 40000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M46_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_ADRIAN_NAME",
+     "text": "MISSION_M46_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m47",
+   "chapter": 9,
+   "title": "MISSION_M47_TITLE",
+   "desc": "MISSION_M47_DESC",
+   "goal": {
+    "type": "job",
+    "job": "cine_rodaje",
+    "count": 1
+   },
+   "reward": {
+    "money": 80000,
+    "fans": 80000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M47_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M47_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m48",
+   "chapter": 9,
+   "title": "MISSION_M48_TITLE",
+   "desc": "MISSION_M48_DESC",
+   "goal": {
+    "type": "job",
+    "job": "museo_gala",
+    "count": 1
+   },
+   "reward": {
+    "money": 30000,
+    "fans": 50000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M48_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M48_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m49",
+   "chapter": 9,
+   "title": "MISSION_M49_TITLE",
+   "desc": "MISSION_M49_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 6
+   },
+   "reward": {
+    "money": 50000,
+    "stars": 4
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M49_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M49_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m50",
+   "chapter": 9,
+   "title": "MISSION_M50_TITLE",
+   "desc": "MISSION_M50_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 2
+   },
+   "reward": {
+    "money": 40000,
+    "stars": 3
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M50_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M50_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m51",
+   "chapter": 10,
+   "title": "MISSION_M51_TITLE",
+   "desc": "MISSION_M51_DESC",
+   "goal": {
+    "type": "job",
+    "job": "estadio_medio",
+    "count": 1
+   },
+   "reward": {
+    "money": 80000,
+    "fans": 100000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M51_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_DANTE_NAME",
+     "text": "MISSION_M51_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m52",
+   "chapter": 10,
+   "title": "MISSION_M52_TITLE",
+   "desc": "MISSION_M52_DESC",
+   "goal": {
+    "type": "date",
+    "char": "dante",
+    "count": 2
+   },
+   "reward": {
+    "fans": 50000
+   },
+   "start": [
+    {
+     "who": "CHAR_DANTE_NAME",
+     "text": "MISSION_M52_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M52_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m53",
+   "chapter": 10,
+   "title": "MISSION_M53_TITLE",
+   "desc": "MISSION_M53_DESC",
+   "goal": {
+    "type": "job",
+    "job": "rooftop_fiesta",
+    "count": 1
+   },
+   "reward": {
+    "money": 40000,
+    "fans": 70000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M53_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M53_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m54",
+   "chapter": 10,
+   "title": "MISSION_M54_TITLE",
+   "desc": "MISSION_M54_DESC",
+   "goal": {
+    "type": "affection_any",
+    "chars": [
+     "ethan",
+     "dante"
+    ],
+    "value": 100
+   },
+   "reward": {
+    "stars": 5
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M54_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M54_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m55",
+   "chapter": 10,
+   "title": "MISSION_M55_TITLE",
+   "desc": "MISSION_M55_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 7
+   },
+   "reward": {
+    "money": 100000,
+    "stars": 5
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M55_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M55_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m56",
+   "chapter": 11,
+   "title": "MISSION_M56_TITLE",
+   "desc": "MISSION_M56_DESC",
+   "goal": {
+    "type": "travel",
+    "city": "lumiere",
+    "count": 1
+   },
+   "reward": {
+    "money": 60000,
+    "fans": 80000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M56_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M56_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m57",
+   "chapter": 11,
+   "title": "MISSION_M57_TITLE",
+   "desc": "MISSION_M57_DESC",
+   "goal": {
+    "type": "job",
+    "job": "bistro_entrevista",
+    "count": 1
+   },
+   "reward": {
+    "money": 100000,
+    "fans": 200000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M57_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M57_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m58",
+   "chapter": 11,
+   "title": "MISSION_M58_TITLE",
+   "desc": "MISSION_M58_DESC",
+   "goal": {
+    "type": "date",
+    "char": "julien",
+    "count": 1
+   },
+   "reward": {
+    "fans": 100000
+   },
+   "start": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M58_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M58_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m59",
+   "chapter": 11,
+   "title": "MISSION_M59_TITLE",
+   "desc": "MISSION_M59_DESC",
+   "goal": {
+    "type": "job",
+    "job": "pasarela_abrir",
+    "count": 1
+   },
+   "reward": {
+    "money": 200000,
+    "fans": 300000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M59_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M59_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m60",
+   "chapter": 11,
+   "title": "MISSION_M60_TITLE",
+   "desc": "MISSION_M60_DESC",
+   "goal": {
+    "type": "wear_style",
+    "style": "elegante",
+    "value": 5
+   },
+   "reward": {
+    "stars": 5
+   },
+   "start": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M60_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M60_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m61",
+   "chapter": 12,
+   "title": "MISSION_M61_TITLE",
+   "desc": "MISSION_M61_DESC",
+   "goal": {
+    "type": "job",
+    "job": "bistro_libro",
+    "count": 1
+   },
+   "reward": {
+    "money": 250000,
+    "fans": 400000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M61_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M61_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m62",
+   "chapter": 12,
+   "title": "MISSION_M62_TITLE",
+   "desc": "MISSION_M62_DESC",
+   "goal": {
+    "type": "job",
+    "job": "galeria_joyas",
+    "count": 1
+   },
+   "reward": {
+    "money": 500000,
+    "fans": 500000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M62_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M62_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m63",
+   "chapter": 12,
+   "title": "MISSION_M63_TITLE",
+   "desc": "MISSION_M63_DESC",
+   "goal": {
+    "type": "contest_win",
+    "count": 3
+   },
+   "reward": {
+    "money": 300000,
+    "stars": 6
+   },
+   "start": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M63_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M63_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m64",
+   "chapter": 12,
+   "title": "MISSION_M64_TITLE",
+   "desc": "MISSION_M64_DESC",
+   "goal": {
+    "type": "buy",
+    "count": 4
+   },
+   "reward": {
+    "stars": 4
+   },
+   "start": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M64_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M64_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m65",
+   "chapter": 12,
+   "title": "MISSION_M65_TITLE",
+   "desc": "MISSION_M65_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 8
+   },
+   "reward": {
+    "money": 500000,
+    "stars": 8
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M65_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M65_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m66",
+   "chapter": 13,
+   "title": "MISSION_M66_TITLE",
+   "desc": "MISSION_M66_DESC",
+   "goal": {
+    "type": "job",
+    "job": "castillo_gala",
+    "count": 1
+   },
+   "reward": {
+    "money": 250000,
+    "fans": 350000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M66_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "CHAR_LUCA_NAME",
+     "text": "MISSION_M66_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m67",
+   "chapter": 13,
+   "title": "MISSION_M67_TITLE",
+   "desc": "MISSION_M67_DESC",
+   "goal": {
+    "type": "date",
+    "char": "luca",
+    "count": 2
+   },
+   "reward": {
+    "fans": 300000
+   },
+   "start": [
+    {
+     "who": "CHAR_LUCA_NAME",
+     "text": "MISSION_M67_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M67_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m68",
+   "chapter": 13,
+   "title": "MISSION_M68_TITLE",
+   "desc": "MISSION_M68_DESC",
+   "goal": {
+    "type": "job",
+    "job": "castillo_sesion",
+    "count": 1
+   },
+   "reward": {
+    "money": 180000,
+    "fans": 320000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M68_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M68_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m69",
+   "chapter": 13,
+   "title": "MISSION_M69_TITLE",
+   "desc": "MISSION_M69_DESC",
+   "goal": {
+    "type": "job",
+    "job": "cinemar_alfombra",
+    "count": 1
+   },
+   "reward": {
+    "money": 500000,
+    "fans": 900000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M69_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M69_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m70",
+   "chapter": 13,
+   "title": "MISSION_M70_TITLE",
+   "desc": "MISSION_M70_DESC",
+   "goal": {
+    "type": "job",
+    "job": "pasarela_cerrar",
+    "count": 1
+   },
+   "reward": {
+    "money": 400000,
+    "fans": 600000
+   },
+   "start": [
+    {
+     "who": "CHAR_JULIEN_NAME",
+     "text": "MISSION_M70_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M70_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m71",
+   "chapter": 14,
+   "title": "MISSION_M71_TITLE",
+   "desc": "MISSION_M71_DESC",
+   "goal": {
+    "type": "job",
+    "job": "cinemar_premio",
+    "count": 1
+   },
+   "reward": {
+    "money": 1000000,
+    "fans": 2000000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M71_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M71_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m72",
+   "chapter": 14,
+   "title": "MISSION_M72_TITLE",
+   "desc": "MISSION_M72_DESC",
+   "goal": {
+    "type": "job",
+    "job": "galeria_coleccion",
+    "count": 1
+   },
+   "reward": {
+    "money": 800000,
+    "fans": 700000
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M72_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M72_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m73",
+   "chapter": 14,
+   "title": "MISSION_M73_TITLE",
+   "desc": "MISSION_M73_DESC",
+   "goal": {
+    "type": "affection_any",
+    "chars": [
+     "julien",
+     "luca"
+    ],
+    "value": 100
+   },
+   "reward": {
+    "stars": 10
+   },
+   "start": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M73_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "{name}",
+     "text": "MISSION_M73_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m74",
+   "chapter": 14,
+   "title": "MISSION_M74_TITLE",
+   "desc": "MISSION_M74_DESC",
+   "goal": {
+    "type": "rank",
+    "value": 9
+   },
+   "reward": {
+    "money": 2000000,
+    "stars": 10
+   },
+   "start": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M74_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M74_END_1"
+    }
+   ]
+  },
+  {
+   "id": "m75",
+   "chapter": 14,
+   "title": "MISSION_M75_TITLE",
+   "desc": "MISSION_M75_DESC",
+   "goal": {
+    "type": "ranking",
+    "value": 1
+   },
+   "reward": {
+    "money": 5000000,
+    "stars": 25
+   },
+   "start": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M75_START_1"
+    }
+   ],
+   "end": [
+    {
+     "who": "SPEAKER_VALENTINA_ROUX",
+     "text": "MISSION_M75_END_1"
+    },
+    {
+     "who": "SPEAKER_SIENNA_VALE",
+     "text": "MISSION_M75_END_2"
+    },
+    {
+     "who": "SPEAKER_DEX",
+     "text": "MISSION_M75_END_3"
+    },
+    {
+     "who": "",
+     "text": "MISSION_M75_END_4"
+    }
+   ]
+  }
+ ],
+ "rank_events": {
+  "1": [
+   {
+    "who": "SPEAKER_DEX",
+    "text": "RANK_EVENT_1_1"
+   }
+  ],
+  "2": [
+   {
+    "who": "SPEAKER_SIENNA_VALE",
+    "text": "RANK_EVENT_2_1"
+   },
+   {
+    "who": "{name}",
+    "text": "RANK_EVENT_2_2"
+   },
+   {
+    "who": "SPEAKER_DEX",
+    "text": "RANK_EVENT_2_3"
+   }
+  ],
+  "3": [
+   {
+    "who": "SPEAKER_VALENTINA_ROUX",
+    "text": "RANK_EVENT_3_1"
+   }
+  ],
+  "4": [
+   {
+    "who": "SPEAKER_DEX",
+    "text": "RANK_EVENT_4_1"
+   }
+  ],
+  "5": [
+   {
+    "who": "SPEAKER_DEX",
+    "text": "RANK_EVENT_5_1"
+   }
+  ],
+  "6": [
+   {
+    "who": "SPEAKER_VALENTINA_ROUX",
+    "text": "RANK_EVENT_6_1"
+   }
+  ],
+  "7": [
+   {
+    "who": "SPEAKER_DEX",
+    "text": "RANK_EVENT_7_1"
+   }
+  ],
+  "8": [
+   {
+    "who": "SPEAKER_VALENTINA_ROUX",
+    "text": "RANK_EVENT_8_1"
+   }
+  ],
+  "9": [
+   {
+    "who": "",
+    "text": "RANK_EVENT_9_1"
+   }
+  ]
+ }
+}

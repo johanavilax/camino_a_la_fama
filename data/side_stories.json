@@ -1,0 +1,1091 @@
+[
+ {
+  "id": "cupid",
+  "title": "SIDE_CUPID_TITLE",
+  "desc": "SIDE_CUPID_DESC",
+  "min_rank": 0,
+  "reward": {
+   "money": 400,
+   "fans": 200,
+   "affection": {
+    "johan": 15
+   }
+  },
+  "steps": [
+   {
+    "who": "mafe",
+    "lines": [
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_CUPID_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CUPID_1_2"
+     },
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_CUPID_1_3"
+     }
+    ]
+   },
+   {
+    "who": "johan",
+    "lines": [
+     {
+      "who": "CHAR_JOHAN_NAME",
+      "text": "SIDE_CUPID_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CUPID_2_2"
+     },
+     {
+      "who": "CHAR_JOHAN_NAME",
+      "text": "SIDE_CUPID_2_3"
+     }
+    ]
+   },
+   {
+    "who": "isabela",
+    "lines": [
+     {
+      "who": "CHAR_ISABELA_NAME",
+      "text": "SIDE_CUPID_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CUPID_3_2"
+     },
+     {
+      "who": "CHAR_ISABELA_NAME",
+      "text": "SIDE_CUPID_3_3"
+     }
+    ]
+   },
+   {
+    "who": "johan",
+    "lines": [
+     {
+      "who": "CHAR_JOHAN_NAME",
+      "text": "SIDE_CUPID_4_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CUPID_4_2"
+     },
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_CUPID_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "casual",
+     "value": 2
+    }
+   }
+  ]
+ },
+ {
+  "id": "girls",
+  "title": "SIDE_GIRLS_TITLE",
+  "desc": "SIDE_GIRLS_DESC",
+  "min_rank": 1,
+  "reward": {
+   "money": 1000,
+   "fans": 800,
+   "stars": 1
+  },
+  "steps": [
+   {
+    "who": "mafe",
+    "lines": [
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_GIRLS_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_1_2"
+     }
+    ]
+   },
+   {
+    "who": "isabela",
+    "lines": [
+     {
+      "who": "CHAR_ISABELA_NAME",
+      "text": "SIDE_GIRLS_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_2_2"
+     }
+    ]
+   },
+   {
+    "who": "andrea",
+    "lines": [
+     {
+      "who": "CHAR_ANDREA_NAME",
+      "text": "SIDE_GIRLS_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_3_2"
+     }
+    ]
+   },
+   {
+    "who": "alejandra",
+    "lines": [
+     {
+      "who": "CHAR_ALEJANDRA_NAME",
+      "text": "SIDE_GIRLS_4_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_4_2"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "fiesta",
+     "value": 2
+    }
+   },
+   {
+    "who": "alejandra_s",
+    "lines": [
+     {
+      "who": "CHAR_ALEJANDRA_S_NAME",
+      "text": "SIDE_GIRLS_5_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_5_2"
+     }
+    ]
+   },
+   {
+    "who": "sam",
+    "lines": [
+     {
+      "who": "CHAR_SAM_NAME",
+      "text": "SIDE_GIRLS_6_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_6_2"
+     }
+    ]
+   },
+   {
+    "who": "valen",
+    "lines": [
+     {
+      "who": "CHAR_VALEN_NAME",
+      "text": "SIDE_GIRLS_7_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_7_2"
+     }
+    ]
+   },
+   {
+    "who": "mafe",
+    "lines": [
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_GIRLS_8_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_GIRLS_8_2"
+     },
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_GIRLS_8_3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cake",
+  "title": "SIDE_CAKE_TITLE",
+  "desc": "SIDE_CAKE_DESC",
+  "min_rank": 0,
+  "reward": {
+   "money": 300,
+   "fans": 120
+  },
+  "steps": [
+   {
+    "who": "rosa",
+    "lines": [
+     {
+      "who": "CHAR_ROSA_NAME",
+      "text": "SIDE_CAKE_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CAKE_1_2"
+     },
+     {
+      "who": "CHAR_ROSA_NAME",
+      "text": "SIDE_CAKE_1_3"
+     }
+    ]
+   },
+   {
+    "who": "dex",
+    "lines": [
+     {
+      "who": "SPEAKER_DEX",
+      "text": "SIDE_CAKE_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CAKE_2_2"
+     },
+     {
+      "who": "SPEAKER_DEX",
+      "text": "SIDE_CAKE_2_3"
+     }
+    ]
+   },
+   {
+    "who": "marco",
+    "lines": [
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CAKE_3_1"
+     },
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CAKE_3_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CAKE_3_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "casual",
+     "value": 2
+    }
+   },
+   {
+    "who": "vera",
+    "lines": [
+     {
+      "who": "{name}",
+      "text": "SIDE_CAKE_4_1"
+     },
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_CAKE_4_2"
+     },
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_CAKE_4_3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rival",
+  "title": "SIDE_RIVAL_TITLE",
+  "desc": "SIDE_RIVAL_DESC",
+  "min_rank": 2,
+  "reward": {
+   "money": 500,
+   "fans": 400,
+   "stars": 1
+  },
+  "steps": [
+   {
+    "who": "sienna",
+    "lines": [
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_RIVAL_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_RIVAL_1_2"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_RIVAL_1_3"
+     }
+    ]
+   },
+   {
+    "who": "vera",
+    "lines": [
+     {
+      "who": "{name}",
+      "text": "SIDE_RIVAL_2_1"
+     },
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_RIVAL_2_2"
+     },
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_RIVAL_2_3"
+     }
+    ]
+   },
+   {
+    "who": "sienna",
+    "lines": [
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_RIVAL_3_1"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_RIVAL_3_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_RIVAL_3_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "fiesta",
+     "value": 3
+    }
+   },
+   {
+    "who": "sofia",
+    "lines": [
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_RIVAL_4_1"
+     },
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_RIVAL_4_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_RIVAL_4_3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sunset",
+  "title": "SIDE_SUNSET_TITLE",
+  "desc": "SIDE_SUNSET_DESC",
+  "min_rank": 1,
+  "reward": {
+   "money": 600,
+   "fans": 350
+  },
+  "steps": [
+   {
+    "who": "leo",
+    "lines": [
+     {
+      "who": "CHAR_LEO_NAME",
+      "text": "SIDE_SUNSET_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_SUNSET_1_2"
+     },
+     {
+      "who": "CHAR_LEO_NAME",
+      "text": "SIDE_SUNSET_1_3"
+     }
+    ]
+   },
+   {
+    "who": "nico",
+    "lines": [
+     {
+      "who": "CHAR_NICO_NAME",
+      "text": "SIDE_SUNSET_2_1"
+     },
+     {
+      "who": "CHAR_NICO_NAME",
+      "text": "SIDE_SUNSET_2_2"
+     }
+    ]
+   },
+   {
+    "who": "lupe",
+    "lines": [
+     {
+      "who": "CHAR_LUPE_NAME",
+      "text": "SIDE_SUNSET_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_SUNSET_3_2"
+     },
+     {
+      "who": "CHAR_LUPE_NAME",
+      "text": "SIDE_SUNSET_3_3"
+     }
+    ]
+   },
+   {
+    "who": "leo",
+    "lines": [
+     {
+      "who": "CHAR_LEO_NAME",
+      "text": "SIDE_SUNSET_4_1"
+     },
+     {
+      "who": "CHAR_LEO_NAME",
+      "text": "SIDE_SUNSET_4_2"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "playa",
+     "value": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "song",
+  "title": "SIDE_SONG_TITLE",
+  "desc": "SIDE_SONG_DESC",
+  "min_rank": 2,
+  "reward": {
+   "money": 900,
+   "fans": 700
+  },
+  "steps": [
+   {
+    "who": "iris",
+    "lines": [
+     {
+      "who": "CHAR_IRIS_NAME",
+      "text": "SIDE_SONG_1_1"
+     },
+     {
+      "who": "CHAR_IRIS_NAME",
+      "text": "SIDE_SONG_1_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_SONG_1_3"
+     }
+    ]
+   },
+   {
+    "who": "nico",
+    "lines": [
+     {
+      "who": "CHAR_NICO_NAME",
+      "text": "SIDE_SONG_2_1"
+     },
+     {
+      "who": "CHAR_NICO_NAME",
+      "text": "SIDE_SONG_2_2"
+     }
+    ]
+   },
+   {
+    "who": "coco",
+    "lines": [
+     {
+      "who": "CHAR_COCO_NAME",
+      "text": "SIDE_SONG_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_SONG_3_2"
+     },
+     {
+      "who": "CHAR_COCO_NAME",
+      "text": "SIDE_SONG_3_3"
+     }
+    ],
+    "need": {
+     "kind": "money",
+     "value": 400
+    }
+   },
+   {
+    "who": "iris",
+    "lines": [
+     {
+      "who": "CHAR_IRIS_NAME",
+      "text": "SIDE_SONG_4_1"
+     },
+     {
+      "who": "CHAR_IRIS_NAME",
+      "text": "SIDE_SONG_4_2"
+     },
+     {
+      "who": "CHAR_IRIS_NAME",
+      "text": "SIDE_SONG_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "fiesta",
+     "value": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "dinner",
+  "title": "SIDE_DINNER_TITLE",
+  "desc": "SIDE_DINNER_DESC",
+  "min_rank": 3,
+  "reward": {
+   "money": 1200,
+   "fans": 900,
+   "affection": {
+    "adrian": 10
+   }
+  },
+  "steps": [
+   {
+    "who": "adrian",
+    "lines": [
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_DINNER_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_DINNER_1_2"
+     },
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_DINNER_1_3"
+     }
+    ],
+    "need": {
+     "kind": "affection",
+     "char": "adrian",
+     "value": 20
+    }
+   },
+   {
+    "who": "dex",
+    "lines": [
+     {
+      "who": "SPEAKER_DEX",
+      "text": "SIDE_DINNER_2_1"
+     },
+     {
+      "who": "SPEAKER_DEX",
+      "text": "SIDE_DINNER_2_2"
+     }
+    ]
+   },
+   {
+    "who": "sofia",
+    "lines": [
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_DINNER_3_1"
+     },
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_DINNER_3_2"
+     }
+    ]
+   },
+   {
+    "who": "adrian",
+    "lines": [
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_DINNER_4_1"
+     },
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_DINNER_4_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_DINNER_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "elegante",
+     "value": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "chef",
+  "title": "SIDE_CHEF_TITLE",
+  "desc": "SIDE_CHEF_DESC",
+  "min_rank": 3,
+  "reward": {
+   "money": 1500,
+   "fans": 1100,
+   "stars": 2
+  },
+  "steps": [
+   {
+    "who": "marco",
+    "lines": [
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CHEF_1_1"
+     },
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CHEF_1_2"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_CHEF_1_3"
+     }
+    ]
+   },
+   {
+    "who": "mateo",
+    "lines": [
+     {
+      "who": "CHAR_MATEO_NAME",
+      "text": "SIDE_CHEF_2_1"
+     },
+     {
+      "who": "CHAR_MATEO_NAME",
+      "text": "SIDE_CHEF_2_2"
+     }
+    ]
+   },
+   {
+    "who": "rosa",
+    "lines": [
+     {
+      "who": "CHAR_ROSA_NAME",
+      "text": "SIDE_CHEF_3_1"
+     },
+     {
+      "who": "CHAR_ROSA_NAME",
+      "text": "SIDE_CHEF_3_2"
+     }
+    ]
+   },
+   {
+    "who": "mateo",
+    "lines": [
+     {
+      "who": "CHAR_MATEO_NAME",
+      "text": "SIDE_CHEF_4_1"
+     },
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CHEF_4_2"
+     },
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_CHEF_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "elegante",
+     "value": 3
+    }
+   }
+  ]
+ },
+ {
+  "id": "festival",
+  "title": "SIDE_FESTIVAL_TITLE",
+  "desc": "SIDE_FESTIVAL_DESC",
+  "min_rank": 4,
+  "reward": {
+   "money": 2000,
+   "fans": 1800
+  },
+  "steps": [
+   {
+    "who": "rafael",
+    "lines": [
+     {
+      "who": "CHAR_RAFAEL_NAME",
+      "text": "SIDE_FESTIVAL_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_FESTIVAL_1_2"
+     }
+    ]
+   },
+   {
+    "who": "sofia",
+    "lines": [
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_FESTIVAL_2_1"
+     },
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_FESTIVAL_2_2"
+     }
+    ]
+   },
+   {
+    "who": "sienna",
+    "lines": [
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_FESTIVAL_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_FESTIVAL_3_2"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_FESTIVAL_3_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "fiesta",
+     "value": 4
+    }
+   },
+   {
+    "who": "rafael",
+    "lines": [
+     {
+      "who": "CHAR_RAFAEL_NAME",
+      "text": "SIDE_FESTIVAL_4_1"
+     },
+     {
+      "who": "CHAR_RAFAEL_NAME",
+      "text": "SIDE_FESTIVAL_4_2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stadium",
+  "title": "SIDE_STADIUM_TITLE",
+  "desc": "SIDE_STADIUM_DESC",
+  "min_rank": 6,
+  "reward": {
+   "money": 4000,
+   "fans": 5000
+  },
+  "steps": [
+   {
+    "who": "nina",
+    "lines": [
+     {
+      "who": "CHAR_NINA_NAME",
+      "text": "SIDE_STADIUM_1_1"
+     },
+     {
+      "who": "CHAR_NINA_NAME",
+      "text": "SIDE_STADIUM_1_2"
+     }
+    ]
+   },
+   {
+    "who": "dante",
+    "lines": [
+     {
+      "who": "CHAR_DANTE_NAME",
+      "text": "SIDE_STADIUM_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_STADIUM_2_2"
+     }
+    ]
+   },
+   {
+    "who": "ethan",
+    "lines": [
+     {
+      "who": "CHAR_ETHAN_NAME",
+      "text": "SIDE_STADIUM_3_1"
+     },
+     {
+      "who": "CHAR_ETHAN_NAME",
+      "text": "SIDE_STADIUM_3_2"
+     }
+    ]
+   },
+   {
+    "who": "nina",
+    "lines": [
+     {
+      "who": "CHAR_NINA_NAME",
+      "text": "SIDE_STADIUM_4_1"
+     },
+     {
+      "who": "CHAR_DANTE_NAME",
+      "text": "SIDE_STADIUM_4_2"
+     },
+     {
+      "who": "CHAR_NINA_NAME",
+      "text": "SIDE_STADIUM_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "deportivo",
+     "value": 4
+    }
+   }
+  ]
+ },
+ {
+  "id": "movie",
+  "title": "SIDE_MOVIE_TITLE",
+  "desc": "SIDE_MOVIE_DESC",
+  "min_rank": 6,
+  "reward": {
+   "money": 6000,
+   "fans": 7000,
+   "stars": 2
+  },
+  "steps": [
+   {
+    "who": "olivia",
+    "lines": [
+     {
+      "who": "CHAR_OLIVIA_NAME",
+      "text": "SIDE_MOVIE_1_1"
+     },
+     {
+      "who": "CHAR_OLIVIA_NAME",
+      "text": "SIDE_MOVIE_1_2"
+     }
+    ]
+   },
+   {
+    "who": "valentina",
+    "lines": [
+     {
+      "who": "SPEAKER_VALENTINA_ROUX",
+      "text": "SIDE_MOVIE_2_1"
+     },
+     {
+      "who": "SPEAKER_VALENTINA_ROUX",
+      "text": "SIDE_MOVIE_2_2"
+     }
+    ]
+   },
+   {
+    "who": "adrian",
+    "lines": [
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_MOVIE_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_MOVIE_3_2"
+     },
+     {
+      "who": "CHAR_ADRIAN_NAME",
+      "text": "SIDE_MOVIE_3_3"
+     }
+    ]
+   },
+   {
+    "who": "olivia",
+    "lines": [
+     {
+      "who": "CHAR_OLIVIA_NAME",
+      "text": "SIDE_MOVIE_4_1"
+     },
+     {
+      "who": "CHAR_OLIVIA_NAME",
+      "text": "SIDE_MOVIE_4_2"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_MOVIE_4_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "elegante",
+     "value": 4
+    }
+   }
+  ]
+ },
+ {
+  "id": "collection",
+  "title": "SIDE_COLLECTION_TITLE",
+  "desc": "SIDE_COLLECTION_DESC",
+  "min_rank": 7,
+  "reward": {
+   "money": 12000,
+   "fans": 15000,
+   "stars": 3
+  },
+  "steps": [
+   {
+    "who": "julien",
+    "lines": [
+     {
+      "who": "CHAR_JULIEN_NAME",
+      "text": "SIDE_COLLECTION_1_1"
+     },
+     {
+      "who": "CHAR_JULIEN_NAME",
+      "text": "SIDE_COLLECTION_1_2"
+     }
+    ]
+   },
+   {
+    "who": "coco",
+    "lines": [
+     {
+      "who": "CHAR_COCO_NAME",
+      "text": "SIDE_COLLECTION_2_1"
+     },
+     {
+      "who": "CHAR_COCO_NAME",
+      "text": "SIDE_COLLECTION_2_2"
+     }
+    ]
+   },
+   {
+    "who": "valentina",
+    "lines": [
+     {
+      "who": "SPEAKER_VALENTINA_ROUX",
+      "text": "SIDE_COLLECTION_3_1"
+     },
+     {
+      "who": "SPEAKER_VALENTINA_ROUX",
+      "text": "SIDE_COLLECTION_3_2"
+     },
+     {
+      "who": "SPEAKER_VALENTINA_ROUX",
+      "text": "SIDE_COLLECTION_3_3"
+     }
+    ],
+    "need": {
+     "kind": "style",
+     "style": "elegante",
+     "value": 5
+    }
+   },
+   {
+    "who": "julien",
+    "lines": [
+     {
+      "who": "CHAR_JULIEN_NAME",
+      "text": "SIDE_COLLECTION_4_1"
+     },
+     {
+      "who": "CHAR_JULIEN_NAME",
+      "text": "SIDE_COLLECTION_4_2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "peace",
+  "title": "SIDE_PEACE_TITLE",
+  "desc": "SIDE_PEACE_DESC",
+  "min_rank": 8,
+  "reward": {
+   "money": 20000,
+   "fans": 30000,
+   "stars": 5
+  },
+  "steps": [
+   {
+    "who": "vera",
+    "lines": [
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_PEACE_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_PEACE_1_2"
+     }
+    ]
+   },
+   {
+    "who": "sienna",
+    "lines": [
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_PEACE_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_PEACE_2_2"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_PEACE_2_3"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_PEACE_2_4"
+     }
+    ]
+   },
+   {
+    "who": "rosa",
+    "lines": [
+     {
+      "who": "CHAR_ROSA_NAME",
+      "text": "SIDE_PEACE_3_1"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_PEACE_3_2"
+     },
+     {
+      "who": "CHAR_VERA_NAME",
+      "text": "SIDE_PEACE_3_3"
+     }
+    ]
+   },
+   {
+    "who": "sofia",
+    "lines": [
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_PEACE_4_1"
+     },
+     {
+      "who": "SPEAKER_SIENNA_VALE",
+      "text": "SIDE_PEACE_4_2"
+     },
+     {
+      "who": "CHAR_SOFIA_NAME",
+      "text": "SIDE_PEACE_4_3"
+     }
+    ]
+   }
+  ]
+ }
+]

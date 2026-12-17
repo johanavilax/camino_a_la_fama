@@ -1,0 +1,606 @@
+{
+ "daily": [
+  {
+   "money": 300
+  },
+  {
+   "money": 300,
+   "energy": 20
+  },
+  {
+   "stars": 2
+  },
+  {
+   "money": 800
+  },
+  {
+   "energy": 50
+  },
+  {
+   "money": 1000,
+   "stars": 3
+  },
+  {
+   "stars": 10
+  }
+ ],
+ "home_rest_hours": 3,
+ "home_rest_energy": 10,
+ "pet_play_hours": 4,
+ "homes": [
+  {
+   "id": "home_studio",
+   "name": "HOME_STUDIO",
+   "desc": "HOME_STUDIO_DESC",
+   "art": "studio",
+   "price": 0,
+   "comfort": 0,
+   "min_rank": 0,
+   "fans": 0,
+   "spots": {
+    "art": [
+     0.36,
+     0.56,
+     0.24
+    ],
+    "rug": [
+     0.44,
+     0.97,
+     0.13
+    ],
+    "lamp": [
+     0.07,
+     0.84,
+     0.55
+    ],
+    "plant": [
+     0.93,
+     0.88,
+     0.4
+    ],
+    "sofa": [
+     0.3,
+     0.86,
+     0.3
+    ],
+    "special": [
+     0.79,
+     0.86,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "home_loft",
+   "name": "HOME_LOFT",
+   "desc": "HOME_LOFT_DESC",
+   "art": "loft",
+   "price": 8000,
+   "comfort": 4,
+   "min_rank": 1,
+   "fans": 800,
+   "spots": {
+    "art": [
+     0.17,
+     0.56,
+     0.24
+    ],
+    "rug": [
+     0.44,
+     0.97,
+     0.13
+    ],
+    "lamp": [
+     0.86,
+     0.84,
+     0.55
+    ],
+    "plant": [
+     0.05,
+     0.88,
+     0.4
+    ],
+    "sofa": [
+     0.3,
+     0.86,
+     0.3
+    ],
+    "special": [
+     0.79,
+     0.86,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "home_villa",
+   "name": "HOME_VILLA",
+   "desc": "HOME_VILLA_DESC",
+   "art": "villa",
+   "price": 40000,
+   "comfort": 8,
+   "min_rank": 3,
+   "fans": 6000,
+   "spots": {
+    "art": [
+     0.37,
+     0.52,
+     0.2
+    ],
+    "rug": [
+     0.44,
+     0.97,
+     0.13
+    ],
+    "lamp": [
+     0.06,
+     0.84,
+     0.55
+    ],
+    "plant": [
+     0.93,
+     0.88,
+     0.4
+    ],
+    "sofa": [
+     0.3,
+     0.86,
+     0.3
+    ],
+    "special": [
+     0.79,
+     0.86,
+     0.36
+    ]
+   }
+  },
+  {
+   "id": "home_penthouse",
+   "name": "HOME_PENTHOUSE",
+   "desc": "HOME_PENTHOUSE_DESC",
+   "art": "penthouse",
+   "price": 150000,
+   "comfort": 14,
+   "min_rank": 5,
+   "fans": 40000,
+   "spots": {
+    "art": [
+     0.5,
+     0.62,
+     0.22
+    ],
+    "rug": [
+     0.44,
+     0.97,
+     0.13
+    ],
+    "lamp": [
+     0.06,
+     0.84,
+     0.55
+    ],
+    "plant": [
+     0.93,
+     0.88,
+     0.4
+    ],
+    "sofa": [
+     0.3,
+     0.86,
+     0.3
+    ],
+    "special": [
+     0.79,
+     0.86,
+     0.36
+    ]
+   }
+  }
+ ],
+ "decor": [
+  {
+   "id": "sofa_pink",
+   "slot": "sofa",
+   "price": 1200,
+   "comfort": 3
+  },
+  {
+   "id": "sofa_teal",
+   "slot": "sofa",
+   "price": 2500,
+   "comfort": 4
+  },
+  {
+   "id": "sofa_velvet",
+   "slot": "sofa",
+   "price": 8,
+   "currency": "stars",
+   "comfort": 6
+  },
+  {
+   "id": "rug_pink",
+   "slot": "rug",
+   "price": 600,
+   "comfort": 1
+  },
+  {
+   "id": "rug_star",
+   "slot": "rug",
+   "price": 5,
+   "currency": "stars",
+   "comfort": 3
+  },
+  {
+   "id": "plant_monstera",
+   "slot": "plant",
+   "price": 400,
+   "comfort": 1
+  },
+  {
+   "id": "plant_palm",
+   "slot": "plant",
+   "price": 1500,
+   "comfort": 2
+  },
+  {
+   "id": "lamp_floor",
+   "slot": "lamp",
+   "price": 700,
+   "comfort": 1
+  },
+  {
+   "id": "lamp_star",
+   "slot": "lamp",
+   "price": 4,
+   "currency": "stars",
+   "comfort": 3
+  },
+  {
+   "id": "art_poster",
+   "slot": "art",
+   "price": 500,
+   "comfort": 1
+  },
+  {
+   "id": "art_mirror",
+   "slot": "art",
+   "price": 2000,
+   "comfort": 2
+  },
+  {
+   "id": "art_neon",
+   "slot": "art",
+   "price": 3500,
+   "comfort": 3
+  },
+  {
+   "id": "special_vanity",
+   "slot": "special",
+   "price": 4000,
+   "comfort": 4
+  },
+  {
+   "id": "special_aquarium",
+   "slot": "special",
+   "price": 9000,
+   "comfort": 5
+  },
+  {
+   "id": "special_piano",
+   "slot": "special",
+   "price": 15,
+   "currency": "stars",
+   "comfort": 7
+  }
+ ],
+ "decor_slots": [
+  "sofa",
+  "rug",
+  "plant",
+  "lamp",
+  "art",
+  "special"
+ ],
+ "pets": [
+  {
+   "id": "pet_zeus",
+   "art": "zeus",
+   "price": 2500,
+   "bonus": 7
+  },
+  {
+   "id": "pet_panelita",
+   "art": "panelita",
+   "price": 1200,
+   "bonus": 5
+  },
+  {
+   "id": "pet_madrigal",
+   "art": "madrigal",
+   "price": 1800,
+   "bonus": 6
+  },
+  {
+   "id": "pet_sara",
+   "art": "sara",
+   "price": 2200,
+   "bonus": 6
+  },
+  {
+   "id": "pet_cat",
+   "art": "cat",
+   "price": 1500,
+   "bonus": 5
+  },
+  {
+   "id": "pet_bunny",
+   "art": "bunny",
+   "price": 3000,
+   "bonus": 6
+  },
+  {
+   "id": "pet_dog",
+   "art": "dog",
+   "price": 6000,
+   "bonus": 8
+  },
+  {
+   "id": "pet_parrot",
+   "art": "parrot",
+   "price": 12,
+   "currency": "stars",
+   "bonus": 10
+  },
+  {
+   "id": "pet_pig",
+   "art": "pig",
+   "price": 20000,
+   "bonus": 12,
+   "min_rank": 3
+  }
+ ],
+ "makeup": {
+  "lips": {
+   "price": 250,
+   "colors": [
+    "#c8466a",
+    "#e0245e",
+    "#9a2f4f",
+    "#ff6f91",
+    "#d9826b",
+    "#b5442e",
+    "#7a1f5c",
+    "#f2a0b5"
+   ],
+   "stars": [
+    "#ff2fa8",
+    "#c9a227"
+   ]
+  },
+  "shadow": {
+   "price": 250,
+   "colors": [
+    "#c75c9e",
+    "#8a5cd8",
+    "#5fa8d8",
+    "#2fbf8a",
+    "#d89a4a",
+    "#b84a6a",
+    "#5a3a2a",
+    "#e8b0d0"
+   ],
+   "stars": [
+    "#ffc94d",
+    "#b05cff"
+   ]
+  },
+  "blush": {
+   "price": 200,
+   "colors": [
+    "#ff6680",
+    "#ff8a65",
+    "#e0457a",
+    "#f08aa8",
+    "#c86a5a",
+    "#ff9fb5"
+   ],
+   "stars": [
+    "#ff4fd8"
+   ]
+  },
+  "hair": {
+   "price": 800,
+   "colors": [
+    "#1b1b24",
+    "#3a2418",
+    "#5b3a29",
+    "#8a5a2b",
+    "#c98a4a",
+    "#e2c27a",
+    "#f2e6c8",
+    "#b5442e"
+   ],
+   "stars": [
+    "#ff6fa8",
+    "#8a5cd8",
+    "#5fc6e0",
+    "#e9e2f0"
+   ]
+  },
+  "star_price": 2
+ },
+ "events": [
+  {
+   "id": "evt_glam",
+   "goal": "contest_win",
+   "steps": [
+    2,
+    4,
+    7
+   ],
+   "rewards": [
+    {
+     "money": 1500
+    },
+    {
+     "stars": 4
+    },
+    {
+     "item": "evt_gown_stars",
+     "stars": 4
+    }
+   ]
+  },
+  {
+   "id": "evt_summer",
+   "goal": "job",
+   "steps": [
+    5,
+    12,
+    20
+   ],
+   "rewards": [
+    {
+     "money": 2000
+    },
+    {
+     "stars": 3
+    },
+    {
+     "item": "evt_glasses_sun",
+     "money": 4000
+    }
+   ]
+  },
+  {
+   "id": "evt_love",
+   "goal": "date",
+   "steps": [
+    2,
+    4,
+    7
+   ],
+   "rewards": [
+    {
+     "money": 1000
+    },
+    {
+     "stars": 3
+    },
+    {
+     "item": "evt_necklace_heart",
+     "stars": 3
+    }
+   ]
+  },
+  {
+   "id": "evt_influencer",
+   "goal": "selfie",
+   "steps": [
+    3,
+    7,
+    12
+   ],
+   "rewards": [
+    {
+     "fans": 1500
+    },
+    {
+     "stars": 3
+    },
+    {
+     "item": "evt_tiara_star",
+     "fans": 5000
+    }
+   ]
+  },
+  {
+   "id": "evt_shopping",
+   "goal": "buy",
+   "steps": [
+    2,
+    5,
+    8
+   ],
+   "rewards": [
+    {
+     "money": 2500
+    },
+    {
+     "stars": 4
+    },
+    {
+     "item": "evt_clutch_gold",
+     "money": 3000
+    }
+   ]
+  },
+  {
+   "id": "evt_gossip",
+   "goal": "side_story",
+   "steps": [
+    1,
+    2,
+    3
+   ],
+   "rewards": [
+    {
+     "money": 2000
+    },
+    {
+     "stars": 4
+    },
+    {
+     "item": "evt_coat_pink",
+     "stars": 5
+    }
+   ]
+  }
+ ],
+ "romance": {
+  "dating_affection": 50,
+  "ring_price": 5000,
+  "wedding_price": 20000,
+  "wedding_style": "elegante",
+  "wedding_points": 2,
+  "dating_fans": 1500,
+  "engaged_fans": 8000,
+  "engaged_stars": 5,
+  "wedding_fans": 40000,
+  "wedding_stars": 15,
+  "the_one": "johan"
+ },
+ "feed": {
+  "selfie_energy": 3,
+  "max_posts": 40,
+  "fans": [
+   "luna.brilla",
+   "starfan_22",
+   "glamxglam",
+   "rosita.moda",
+   "bay_babe",
+   "fashion.kiki",
+   "soyfan_no1",
+   "mari_styles",
+   "aurora_dreams",
+   "lumiere.chic",
+   "dulce.vibes",
+   "estrellita88",
+   "pinkqueen",
+   "vale.trendy",
+   "nubecita.fan",
+   "glitter.gabi"
+  ],
+  "comments": {
+   "any": 14,
+   "selfie": 4,
+   "job": 3,
+   "date": 3,
+   "contest": 3,
+   "travel": 3,
+   "home": 3,
+   "pet": 3,
+   "romance": 4
+  }
+ }
+}

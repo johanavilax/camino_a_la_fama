@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "johan",
+  "name": "CHAR_JOHAN_NAME",
+  "desc": "CHAR_JOHAN_DESC",
+  "location": "cafe",
+  "color": "#5b7fd6",
+  "lines": [
+   "CHAR_JOHAN_LINE_1",
+   "CHAR_JOHAN_LINE_2",
+   "CHAR_JOHAN_LINE_3",
+   "CHAR_JOHAN_LINE_4",
+   "CHAR_JOHAN_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#e0b08a",
+   "eyes": "#4a3020",
+   "hair": {
+    "shape": "short",
+    "color": "#3a2418"
+   },
+   "top": {
+    "shape": "jacket",
+    "color": "#2c3e66",
+    "accent": "#ffffff"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#d9c7a3"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "glasses": {
+    "shape": "round",
+    "color": "#16131a"
+   },
+   "build": "slim",
+   "height": 0.98,
+   "face_shape": "round"
+  },
+  "schedule": {
+   "morning": "cafe",
+   "afternoon": "estudio",
+   "night": "playa"
+  },
+  "dateable": true
+ },
+ {
+  "id": "marco",
+  "name": "CHAR_MARCO_NAME",
+  "desc": "CHAR_MARCO_DESC",
+  "location": "cafe",
+  "color": "#c9785b",
+  "lines": [
+   "CHAR_MARCO_LINE_1",
+   "CHAR_MARCO_LINE_2",
+   "CHAR_MARCO_LINE_3",
+   "CHAR_MARCO_LINE_4",
+   "CHAR_MARCO_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#d9a07a",
+   "eyes": "#5a3a22",
+   "hair": {
+    "shape": "wavy",
+    "color": "#3a2418"
+   },
+   "top": {
+    "shape": "shirt",
+    "color": "#f4efe6"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#5a4636"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#6b4a32"
+   },
+   "build": "broad",
+   "height": 0.97,
+   "face_shape": "round"
+  },
+  "schedule": {
+   "morning": "cafe",
+   "afternoon": "cafe",
+   "night": "playa"
+  },
+  "dateable": true
+ },
+ {
+  "id": "leo",
+  "name": "CHAR_LEO_NAME",
+  "desc": "CHAR_LEO_DESC",
+  "location": "playa",
+  "color": "#1fb5c9",
+  "lines": [
+   "CHAR_LEO_LINE_1",
+   "CHAR_LEO_LINE_2",
+   "CHAR_LEO_LINE_3",
+   "CHAR_LEO_LINE_4",
+   "CHAR_LEO_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#c88a5e",
+   "eyes": "#3d2516",
+   "hair": {
+    "shape": "long",
+    "color": "#b8894e"
+   },
+   "top": {
+    "shape": "tank",
+    "color": "#5fc6e0"
+   },
+   "bottom": {
+    "shape": "shorts",
+    "color": "#f2c14e"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "glasses": {
+    "shape": "sunglasses",
+    "color": "#222"
+   },
+   "build": "slim",
+   "height": 1.05,
+   "face_shape": "oval"
+  },
+  "schedule": {
+   "morning": "playa",
+   "afternoon": "playa",
+   "night": "club"
+  },
+  "dateable": true
+ },
+ {
+  "id": "nico",
+  "name": "CHAR_NICO_NAME",
+  "desc": "CHAR_NICO_DESC",
+  "location": "club",
+  "color": "#e0338a",
+  "lines": [
+   "CHAR_NICO_LINE_1",
+   "CHAR_NICO_LINE_2",
+   "CHAR_NICO_LINE_3",
+   "CHAR_NICO_LINE_4",
+   "CHAR_NICO_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#f0c6a6",
+   "eyes": "#3d5a80",
+   "hair": {
+    "shape": "quiff",
+    "color": "#1b1b24"
+   },
+   "top": {
+    "shape": "jacket",
+    "color": "#25202e",
+    "accent": "#e84a8a"
+   },
+   "bottom": {
+    "shape": "jeans",
+    "color": "#3c3f5c"
+   },
+   "shoes": {
+    "shape": "boots",
+    "color": "#1e1a22"
+   },
+   "build": "slim",
+   "height": 1.0,
+   "face_shape": "sharp",
+   "signature": "headphones"
+  },
+  "schedule": {
+   "morning": "estudio",
+   "afternoon": "club",
+   "night": "club"
+  },
+  "dateable": true
+ },
+ {
+  "id": "adrian",
+  "name": "CHAR_ADRIAN_NAME",
+  "desc": "CHAR_ADRIAN_DESC",
+  "location": "hotel",
+  "color": "#a23a4f",
+  "lines": [
+   "CHAR_ADRIAN_LINE_1",
+   "CHAR_ADRIAN_LINE_2",
+   "CHAR_ADRIAN_LINE_3",
+   "CHAR_ADRIAN_LINE_4",
+   "CHAR_ADRIAN_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#e6b48f",
+   "eyes": "#5a7a4a",
+   "hair": {
+    "shape": "manbun",
+    "color": "#3a2418"
+   },
+   "top": {
+    "shape": "suit",
+    "color": "#2c3e66",
+    "accent": "#c8466a"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#2c3e66"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#2b1e16"
+   },
+   "build": "slim",
+   "height": 1.07,
+   "face_shape": "sharp"
+  },
+  "schedule": {
+   "morning": "hotel",
+   "afternoon": "boutique",
+   "night": "hotel"
+  },
+  "dateable": true
+ },
+ {
+  "id": "mateo",
+  "name": "CHAR_MATEO_NAME",
+  "desc": "CHAR_MATEO_DESC",
+  "location": "yate",
+  "color": "#14a3b8",
+  "lines": [
+   "CHAR_MATEO_LINE_1",
+   "CHAR_MATEO_LINE_2",
+   "CHAR_MATEO_LINE_3",
+   "CHAR_MATEO_LINE_4",
+   "CHAR_MATEO_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#b97a52",
+   "eyes": "#3d2516",
+   "hair": {
+    "shape": "short",
+    "color": "#1e140e"
+   },
+   "top": {
+    "shape": "shirt",
+    "color": "#ffffff"
+   },
+   "bottom": {
+    "shape": "shorts",
+    "color": "#2c6e8f"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#c9a47a"
+   },
+   "glasses": {
+    "shape": "sunglasses",
+    "color": "#5b3a29"
+   },
+   "build": "broad",
+   "height": 1.03,
+   "face_shape": "square",
+   "hat": {
+    "shape": "cap",
+    "color": "#1d2a4a"
+   }
+  },
+  "schedule": {
+   "morning": "yate",
+   "afternoon": "resort",
+   "night": "yate"
+  },
+  "dateable": true
+ },
+ {
+  "id": "rafael",
+  "name": "CHAR_RAFAEL_NAME",
+  "desc": "CHAR_RAFAEL_DESC",
+  "location": "festival",
+  "color": "#b05cff",
+  "lines": [
+   "CHAR_RAFAEL_LINE_1",
+   "CHAR_RAFAEL_LINE_2",
+   "CHAR_RAFAEL_LINE_3",
+   "CHAR_RAFAEL_LINE_4",
+   "CHAR_RAFAEL_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#8a5a3c",
+   "eyes": "#2b1a10",
+   "hair": {
+    "shape": "afro",
+    "color": "#120c08"
+   },
+   "top": {
+    "shape": "tshirt",
+    "color": "#ff6f61"
+   },
+   "bottom": {
+    "shape": "jeans",
+    "color": "#2f3b5c"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffd25c"
+   },
+   "build": "regular",
+   "height": 1.0,
+   "face_shape": "round",
+   "signature": "rose"
+  },
+  "schedule": {
+   "morning": "mercado",
+   "afternoon": "festival",
+   "night": "festival"
+  },
+  "dateable": true
+ },
+ {
+  "id": "ethan",
+  "name": "CHAR_ETHAN_NAME",
+  "desc": "CHAR_ETHAN_DESC",
+  "location": "rooftop",
+  "color": "#7a5cff",
+  "lines": [
+   "CHAR_ETHAN_LINE_1",
+   "CHAR_ETHAN_LINE_2",
+   "CHAR_ETHAN_LINE_3",
+   "CHAR_ETHAN_LINE_4",
+   "CHAR_ETHAN_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#f3d0b5",
+   "eyes": "#4a7fb0",
+   "hair": {
+    "shape": "quiff",
+    "color": "#d8b25c"
+   },
+   "top": {
+    "shape": "jacket",
+    "color": "#c9a2d9",
+    "accent": "#ffffff"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#ece6dc"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "build": "slim",
+   "height": 0.95,
+   "face_shape": "round",
+   "glasses": {
+    "shape": "round",
+    "color": "#25202e"
+   }
+  },
+  "schedule": {
+   "morning": "museo",
+   "afternoon": "rooftop",
+   "night": "rooftop"
+  },
+  "dateable": true
+ },
+ {
+  "id": "dante",
+  "name": "CHAR_DANTE_NAME",
+  "desc": "CHAR_DANTE_DESC",
+  "location": "estadio",
+  "color": "#e0338a",
+  "lines": [
+   "CHAR_DANTE_LINE_1",
+   "CHAR_DANTE_LINE_2",
+   "CHAR_DANTE_LINE_3",
+   "CHAR_DANTE_LINE_4",
+   "CHAR_DANTE_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#a8704a",
+   "eyes": "#3a2416",
+   "hair": {
+    "shape": "buzz",
+    "color": "#1a120c"
+   },
+   "top": {
+    "shape": "tshirt",
+    "color": "#2fbf71"
+   },
+   "bottom": {
+    "shape": "shorts",
+    "color": "#1d2a3a"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ff4f9a"
+   },
+   "build": "broad",
+   "height": 1.05,
+   "face_shape": "square"
+  },
+  "schedule": {
+   "morning": "estadio",
+   "afternoon": "plaza",
+   "night": "estadio"
+  },
+  "dateable": true
+ },
+ {
+  "id": "julien",
+  "name": "CHAR_JULIEN_NAME",
+  "desc": "CHAR_JULIEN_DESC",
+  "location": "pasarela",
+  "color": "#ff4f9a",
+  "lines": [
+   "CHAR_JULIEN_LINE_1",
+   "CHAR_JULIEN_LINE_2",
+   "CHAR_JULIEN_LINE_3",
+   "CHAR_JULIEN_LINE_4",
+   "CHAR_JULIEN_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#efc9ab",
+   "eyes": "#5a4030",
+   "hair": {
+    "shape": "long",
+    "color": "#1f1a1a"
+   },
+   "top": {
+    "shape": "suit",
+    "color": "#111114",
+    "accent": "#ffffff"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#111114"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#111114"
+   },
+   "necklace": {
+    "shape": "necklace",
+    "color": "#e7b84a"
+   },
+   "build": "slim",
+   "height": 1.06,
+   "face_shape": "sharp",
+   "hat": {
+    "shape": "beret",
+    "color": "#16131a"
+   }
+  },
+  "schedule": {
+   "morning": "galeria",
+   "afternoon": "pasarela",
+   "night": "bistro"
+  },
+  "dateable": true
+ },
+ {
+  "id": "luca",
+  "name": "CHAR_LUCA_NAME",
+  "desc": "CHAR_LUCA_DESC",
+  "location": "castillo",
+  "color": "#8a6bd1",
+  "lines": [
+   "CHAR_LUCA_LINE_1",
+   "CHAR_LUCA_LINE_2",
+   "CHAR_LUCA_LINE_3",
+   "CHAR_LUCA_LINE_4",
+   "CHAR_LUCA_LINE_5"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#e2b08c",
+   "eyes": "#3f6e5a",
+   "hair": {
+    "shape": "wavy",
+    "color": "#8a5a2b"
+   },
+   "top": {
+    "shape": "suit",
+    "color": "#f2ece2",
+    "accent": "#c9a24a"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#f2ece2"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#8a6a4a"
+   },
+   "build": "regular",
+   "height": 1.02,
+   "face_shape": "oval",
+   "signature": "rose"
+  },
+  "schedule": {
+   "morning": "castillo",
+   "afternoon": "castillo",
+   "night": "cinemar"
+  },
+  "dateable": true
+ },
+ {
+  "id": "dex",
+  "name": "SPEAKER_DEX",
+  "desc": "CHAR_DEX_DESC",
+  "location": "estudio",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "estudio",
+   "afternoon": "tv",
+   "night": "hotel"
+  },
+  "lines": [
+   "CHAR_DEX_HI_1",
+   "CHAR_DEX_HI_2",
+   "CHAR_DEX_HI_3"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#c88a5e",
+   "hair": {
+    "shape": "short",
+    "color": "#1e140e"
+   },
+   "top": {
+    "shape": "suit",
+    "color": "#3d2b56"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#3d2b56"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#111114"
+   },
+   "glasses": {
+    "shape": "sunglasses",
+    "color": "#111114"
+   },
+   "build": "regular",
+   "height": 1.0,
+   "face_shape": "square"
+  }
+ },
+ {
+  "id": "valentina",
+  "name": "SPEAKER_VALENTINA_ROUX",
+  "desc": "CHAR_VALENTINA_DESC",
+  "location": "boutique",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "boutique",
+   "afternoon": "galeria",
+   "night": "hotel"
+  },
+  "lines": [
+   "CHAR_VALENTINA_HI_1",
+   "CHAR_VALENTINA_HI_2",
+   "CHAR_VALENTINA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#f0c6a6",
+   "hair": {
+    "shape": "beehive",
+    "color": "#e9e2d8"
+   },
+   "top": {
+    "shape": "blouse",
+    "color": "#1f1a24"
+   },
+   "bottom": {
+    "shape": "pencil",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "heels",
+    "color": "#e7b84a"
+   },
+   "necklace": {
+    "shape": "pearls",
+    "color": "#fffdf5"
+   },
+   "earrings": {
+    "shape": "studs",
+    "color": "#e8f6ff"
+   },
+   "build": "slim",
+   "height": 1.05,
+   "face_shape": "sharp"
+  }
+ },
+ {
+  "id": "sienna",
+  "name": "SPEAKER_SIENNA_VALE",
+  "desc": "CHAR_SIENNA_DESC",
+  "location": "boutique",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "boutique",
+   "afternoon": "tv",
+   "night": "rooftop"
+  },
+  "lines": [
+   "CHAR_SIENNA_HI_1",
+   "CHAR_SIENNA_HI_2",
+   "CHAR_SIENNA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#f3d0b5",
+   "hair": {
+    "shape": "long",
+    "color": "#e3bf6a"
+   },
+   "top": {
+    "shape": "corset",
+    "color": "#16131a"
+   },
+   "bottom": {
+    "shape": "mini",
+    "color": "#ffd0e4"
+   },
+   "shoes": {
+    "shape": "platforms",
+    "color": "#1f1a24"
+   },
+   "glasses": {
+    "shape": "cateye",
+    "color": "#ff3d8b"
+   },
+   "bag": {
+    "shape": "clutch",
+    "color": "#e7b84a"
+   },
+   "build": "slim",
+   "height": 1.04,
+   "face_shape": "sharp"
+  }
+ },
+ {
+  "id": "vera",
+  "name": "CHAR_VERA_NAME",
+  "desc": "CHAR_VERA_DESC",
+  "location": "cafe",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "cafe",
+   "afternoon": "boutique",
+   "night": "club"
+  },
+  "lines": [
+   "CHAR_VERA_HI_1",
+   "CHAR_VERA_HI_2",
+   "CHAR_VERA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#a8704a",
+   "hair": {
+    "shape": "afro",
+    "color": "#1d1514"
+   },
+   "top": {
+    "shape": "offshoulder",
+    "color": "#ffc94d"
+   },
+   "bottom": {
+    "shape": "jeans",
+    "color": "#3c5a99"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "earrings": {
+    "shape": "hoops",
+    "color": "#e7b84a"
+   },
+   "wrist": {
+    "shape": "bangles",
+    "color": "#ff6fa8"
+   },
+   "build": "curvy",
+   "height": 0.97,
+   "face_shape": "round"
+  }
+ },
+ {
+  "id": "rosa",
+  "name": "CHAR_ROSA_NAME",
+  "desc": "CHAR_ROSA_DESC",
+  "location": "cafe",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "cafe",
+   "afternoon": "mercado",
+   "night": "cafe"
+  },
+  "lines": [
+   "CHAR_ROSA_HI_1",
+   "CHAR_ROSA_HI_2",
+   "CHAR_ROSA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#d9a07a",
+   "hair": {
+    "shape": "bun",
+    "color": "#c9c6d6"
+   },
+   "top": {
+    "shape": "sweater",
+    "color": "#c8466a"
+   },
+   "bottom": {
+    "shape": "skirt",
+    "color": "#5a4636"
+   },
+   "shoes": {
+    "shape": "flats",
+    "color": "#5a3525"
+   },
+   "glasses": {
+    "shape": "round",
+    "color": "#e7b84a"
+   },
+   "necklace": {
+    "shape": "necklace",
+    "color": "#e7b84a"
+   },
+   "build": "curvy",
+   "height": 0.93,
+   "face_shape": "round"
+  }
+ },
+ {
+  "id": "sofia",
+  "name": "CHAR_SOFIA_NAME",
+  "desc": "CHAR_SOFIA_DESC",
+  "location": "tv",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "tv",
+   "afternoon": "hotel",
+   "night": "festival"
+  },
+  "lines": [
+   "CHAR_SOFIA_HI_1",
+   "CHAR_SOFIA_HI_2",
+   "CHAR_SOFIA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#e8b08b",
+   "hair": {
+    "shape": "pixie",
+    "color": "#5b3a29"
+   },
+   "top": {
+    "shape": "blouse",
+    "color": "#fbf6ef"
+   },
+   "bottom": {
+    "shape": "pencil",
+    "color": "#2c3e66"
+   },
+   "shoes": {
+    "shape": "heels",
+    "color": "#16131a"
+   },
+   "outer": {
+    "shape": "jacket",
+    "color": "#2c3e66"
+   },
+   "earrings": {
+    "shape": "studs",
+    "color": "#e7b84a"
+   },
+   "build": "regular",
+   "height": 1.0,
+   "face_shape": "square"
+  }
+ },
+ {
+  "id": "iris",
+  "name": "CHAR_IRIS_NAME",
+  "desc": "CHAR_IRIS_DESC",
+  "location": "estudio",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "estudio",
+   "afternoon": "resort",
+   "night": "cine"
+  },
+  "lines": [
+   "CHAR_IRIS_HI_1",
+   "CHAR_IRIS_HI_2",
+   "CHAR_IRIS_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#f3d0b5",
+   "hair": {
+    "shape": "twintails",
+    "color": "#b79cff"
+   },
+   "top": {
+    "shape": "crop",
+    "color": "#b79cff"
+   },
+   "bottom": {
+    "shape": "pleated",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "kneeboots",
+    "color": "#f7f4ef"
+   },
+   "earrings": {
+    "shape": "hoops",
+    "color": "#d9d6e6"
+   },
+   "necklace": {
+    "shape": "choker",
+    "color": "#1f1a24"
+   },
+   "build": "slim",
+   "height": 0.94,
+   "face_shape": "heart"
+  }
+ },
+ {
+  "id": "nina",
+  "name": "CHAR_NINA_NAME",
+  "desc": "CHAR_NINA_DESC",
+  "location": "playa",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "playa",
+   "afternoon": "estadio",
+   "night": "plaza"
+  },
+  "lines": [
+   "CHAR_NINA_HI_1",
+   "CHAR_NINA_HI_2",
+   "CHAR_NINA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#8a5a3c",
+   "hair": {
+    "shape": "ponytail",
+    "color": "#1d1514"
+   },
+   "top": {
+    "shape": "tank",
+    "color": "#2fbf71"
+   },
+   "bottom": {
+    "shape": "leggings",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ff6fa8"
+   },
+   "wrist": {
+    "shape": "watch",
+    "color": "#25202e"
+   },
+   "hat": {
+    "shape": "cap",
+    "color": "#ffffff"
+   },
+   "build": "regular",
+   "height": 1.04,
+   "face_shape": "square"
+  }
+ },
+ {
+  "id": "coco",
+  "name": "CHAR_COCO_NAME",
+  "desc": "CHAR_COCO_DESC",
+  "location": "boutique",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "boutique",
+   "afternoon": "estudio",
+   "night": "pasarela"
+  },
+  "lines": [
+   "CHAR_COCO_HI_1",
+   "CHAR_COCO_HI_2",
+   "CHAR_COCO_HI_3"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#f0c6a6",
+   "hair": {
+    "shape": "quiff",
+    "color": "#ff6fa8"
+   },
+   "top": {
+    "shape": "shirt",
+    "color": "#ffffff"
+   },
+   "bottom": {
+    "shape": "pants",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "loafers",
+    "color": "#ff6fa8"
+   },
+   "necklace": {
+    "shape": "necklace",
+    "color": "#e7b84a"
+   },
+   "build": "slim",
+   "height": 1.0,
+   "face_shape": "round"
+  }
+ },
+ {
+  "id": "olivia",
+  "name": "CHAR_OLIVIA_NAME",
+  "desc": "CHAR_OLIVIA_DESC",
+  "location": "cine",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "cine",
+   "afternoon": "cinemar",
+   "night": "rooftop"
+  },
+  "lines": [
+   "CHAR_OLIVIA_HI_1",
+   "CHAR_OLIVIA_HI_2",
+   "CHAR_OLIVIA_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#efc9ab",
+   "hair": {
+    "shape": "bob",
+    "color": "#1d1514"
+   },
+   "top": {
+    "shape": "sweater",
+    "color": "#1f1a24"
+   },
+   "bottom": {
+    "shape": "wide",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "flats",
+    "color": "#c41e3a"
+   },
+   "glasses": {
+    "shape": "round",
+    "color": "#1f1a24"
+   },
+   "bag": {
+    "shape": "tote",
+    "color": "#8a5a3c"
+   },
+   "build": "slim",
+   "height": 1.06,
+   "face_shape": "sharp"
+  }
+ },
+ {
+  "id": "lupe",
+  "name": "CHAR_LUPE_NAME",
+  "desc": "CHAR_LUPE_DESC",
+  "location": "plaza",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "plaza",
+   "afternoon": "playa",
+   "night": "club"
+  },
+  "lines": [
+   "CHAR_LUPE_HI_1",
+   "CHAR_LUPE_HI_2",
+   "CHAR_LUPE_HI_3"
+  ],
+  "look": {
+   "male": false,
+   "skin": "#d9a07a",
+   "hair": {
+    "shape": "waves",
+    "color": "#5b3a29"
+   },
+   "top": {
+    "shape": "tshirt",
+    "color": "#ff6fa8"
+   },
+   "bottom": {
+    "shape": "shorts",
+    "color": "#6d8fc9"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "bag": {
+    "shape": "bag",
+    "color": "#ff6fa8"
+   },
+   "wrist": {
+    "shape": "bracelet",
+    "color": "#ffc94d"
+   },
+   "build": "regular",
+   "height": 0.92,
+   "face_shape": "round"
+  }
+ },
+ {
+  "id": "mafe",
+  "name": "CHAR_MAFE_NAME",
+  "desc": "CHAR_MAFE_DESC",
+  "location": "cafe",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "cafe",
+   "afternoon": "boutique",
+   "night": "club"
+  },
+  "lines": [
+   "CHAR_MAFE_HI_1",
+   "CHAR_MAFE_HI_2",
+   "CHAR_MAFE_HI_3"
+  ],
+  "look": {
+   "skin": "#e8b08b",
+   "hair": {
+    "shape": "waves",
+    "color": "#3a2418"
+   },
+   "top": {
+    "shape": "sweater",
+    "color": "#ff8fc0"
+   },
+   "bottom": {
+    "shape": "mini",
+    "color": "#fbf6ef"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "earrings": {
+    "shape": "studs",
+    "color": "#ff6fa8"
+   },
+   "build": "curvy",
+   "height": 0.95,
+   "face_shape": "round",
+   "male": false
+  }
+ },
+ {
+  "id": "isabela",
+  "name": "CHAR_ISABELA_NAME",
+  "desc": "CHAR_ISABELA_DESC",
+  "location": "hotel",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "hotel",
+   "afternoon": "boutique",
+   "night": "rooftop"
+  },
+  "lines": [
+   "CHAR_ISABELA_HI_1",
+   "CHAR_ISABELA_HI_2",
+   "CHAR_ISABELA_HI_3"
+  ],
+  "look": {
+   "skin": "#f3d0b5",
+   "hair": {
+    "shape": "long",
+    "color": "#16131a"
+   },
+   "top": {
+    "shape": "blouse",
+    "color": "#c9a2d9"
+   },
+   "bottom": {
+    "shape": "wide",
+    "color": "#fbf6ef"
+   },
+   "shoes": {
+    "shape": "heels",
+    "color": "#e8c4a8"
+   },
+   "earrings": {
+    "shape": "hoops",
+    "color": "#e7b84a"
+   },
+   "build": "slim",
+   "height": 1.0,
+   "face_shape": "oval",
+   "male": false
+  }
+ },
+ {
+  "id": "andrea",
+  "name": "CHAR_ANDREA_NAME",
+  "desc": "CHAR_ANDREA_DESC",
+  "location": "playa",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "playa",
+   "afternoon": "estadio",
+   "night": "plaza"
+  },
+  "lines": [
+   "CHAR_ANDREA_HI_1",
+   "CHAR_ANDREA_HI_2",
+   "CHAR_ANDREA_HI_3"
+  ],
+  "look": {
+   "skin": "#d9a07a",
+   "hair": {
+    "shape": "ponytail",
+    "color": "#5b3a29"
+   },
+   "top": {
+    "shape": "crop",
+    "color": "#ffc94d"
+   },
+   "bottom": {
+    "shape": "leggings",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "sneakers",
+    "color": "#ffffff"
+   },
+   "outer": {
+    "shape": "jacket",
+    "color": "#6d8fc9"
+   },
+   "build": "regular",
+   "height": 0.96,
+   "face_shape": "heart",
+   "male": false
+  }
+ },
+ {
+  "id": "alejandra",
+  "name": "CHAR_ALEJANDRA_NAME",
+  "desc": "CHAR_ALEJANDRA_DESC",
+  "location": "tv",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "tv",
+   "afternoon": "pasarela",
+   "night": "club"
+  },
+  "lines": [
+   "CHAR_ALEJANDRA_HI_1",
+   "CHAR_ALEJANDRA_HI_2",
+   "CHAR_ALEJANDRA_HI_3"
+  ],
+  "look": {
+   "skin": "#f3d0b5",
+   "hair": {
+    "shape": "long",
+    "color": "#d8b25c"
+   },
+   "top": {
+    "shape": "corset",
+    "color": "#d6263b"
+   },
+   "bottom": {
+    "shape": "mini",
+    "color": "#d6263b"
+   },
+   "shoes": {
+    "shape": "kneeboots",
+    "color": "#16131a"
+   },
+   "outer": {
+    "shape": "jacket",
+    "color": "#16131a"
+   },
+   "build": "slim",
+   "height": 1.0,
+   "face_shape": "oval",
+   "male": false
+  }
+ },
+ {
+  "id": "alejandra_s",
+  "name": "CHAR_ALEJANDRA_S_NAME",
+  "desc": "CHAR_ALEJANDRA_S_DESC",
+  "location": "museo",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "museo",
+   "afternoon": "cafe",
+   "night": "cine"
+  },
+  "lines": [
+   "CHAR_ALEJANDRA_S_HI_1",
+   "CHAR_ALEJANDRA_S_HI_2",
+   "CHAR_ALEJANDRA_S_HI_3"
+  ],
+  "look": {
+   "skin": "#e8b08b",
+   "hair": {
+    "shape": "bob",
+    "color": "#8a3b22"
+   },
+   "top": {
+    "shape": "blouse",
+    "color": "#8fc3ff"
+   },
+   "bottom": {
+    "shape": "skirt",
+    "color": "#8fc3ff"
+   },
+   "shoes": {
+    "shape": "flats",
+    "color": "#ffffff"
+   },
+   "glasses": {
+    "shape": "round",
+    "color": "#5b3a29"
+   },
+   "build": "regular",
+   "height": 0.93,
+   "face_shape": "round",
+   "male": false
+  }
+ },
+ {
+  "id": "sam",
+  "name": "CHAR_SAM_NAME",
+  "desc": "CHAR_SAM_DESC",
+  "location": "estudio",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "estudio",
+   "afternoon": "festival",
+   "night": "club"
+  },
+  "lines": [
+   "CHAR_SAM_HI_1",
+   "CHAR_SAM_HI_2",
+   "CHAR_SAM_HI_3"
+  ],
+  "look": {
+   "male": true,
+   "skin": "#f3d9c8",
+   "eyes": "#3a2a3a",
+   "hair": {
+    "shape": "long",
+    "color": "#16131a"
+   },
+   "top": {
+    "shape": "tshirt",
+    "color": "#1f1a24"
+   },
+   "bottom": {
+    "shape": "jeans",
+    "color": "#1f1a24"
+   },
+   "shoes": {
+    "shape": "boots",
+    "color": "#16131a"
+   },
+   "necklace": {
+    "shape": "necklace",
+    "color": "#c8c8d0"
+   },
+   "build": "slim",
+   "height": 0.98,
+   "face_shape": "oval"
+  }
+ },
+ {
+  "id": "valen",
+  "name": "CHAR_VALEN_NAME",
+  "desc": "CHAR_VALEN_DESC",
+  "location": "playa",
+  "color": "#ff9ec7",
+  "dateable": false,
+  "schedule": {
+   "morning": "playa",
+   "afternoon": "resort",
+   "night": "festival"
+  },
+  "lines": [
+   "CHAR_VALEN_HI_1",
+   "CHAR_VALEN_HI_2",
+   "CHAR_VALEN_HI_3"
+  ],
+  "look": {
+   "skin": "#a8704a",
+   "hair": {
+    "shape": "waves",
+    "color": "#1d1514"
+   },
+   "top": {
+    "shape": "offshoulder",
+    "color": "#ff7f6b"
+   },
+   "bottom": {
+    "shape": "skirt",
+    "color": "#ff7f6b"
+   },
+   "shoes": {
+    "shape": "flats",
+    "color": "#e7b84a"
+   },
+   "earrings": {
+    "shape": "hoops",
+    "color": "#e7b84a"
+   },
+   "build": "curvy",
+   "height": 0.96,
+   "face_shape": "oval",
+   "male": false
+  }
+ }
+]
