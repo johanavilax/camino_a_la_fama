@@ -1,11 +1,12 @@
 """Variantes de color de las capas de Laura sin dibujar de nuevo (no gasta créditos de IA).
 Cambia solo la tela: el contorno oscuro y los detalles de otro color (botones, estrella) se quedan.
-Uso: python3 tools/recolor_layers.py art/doll/front"""
+Uso: python3 tools/recolor_layers.py art/doll/front [salida ...]"""
 import colorsys, sys
 import numpy as np
 from PIL import Image
 
-# salida: (capa original, color nuevo, cómo encontrar la tela: "hue" = mismo tono, "light" = tela clara)
+# salida: (capa original, color nuevo, cómo encontrar la tela: "hue" = mismo tono, "light" = tela clara,
+#          y opcional cuánto puede variar el tono en "hue": más bajo para no pintar la piel junto a la tela)
 VARIANTS = {
     "jeans_blancos": ("jeans_turquesa", "#eeeef0", "hue"),
     "shorts_blancos": ("shorts_mezclilla", "#f4f1ea", "hue"),
@@ -27,13 +28,13 @@ VARIANTS = {
     "vestido_ajustado_blanco": ("vestido_ajustado_fucsia", "#f6f4f8", "hue"),
     "mini_dorada": ("mini_lentejuelas", "#e7b84a", "hue"),
     "camiseta_neon": ("camiseta_estrella", "#c6ff3d", "light"),
-    "blusa_negra": ("top_blusa_seda", "#1f1a24", "light"),
+    "blusa_negra": ("top_blusa_seda", "#2b2530", "hue"),
     "vestido_plateado": ("vestido_ajustado_fucsia", "#c9c6d6", "hue"),
     "vestido_tropical_naranja": ("vestido_playa_flores", "#ff8a3d", "hue"),
-    "vestido_gala_verde": ("vestido_rojo", "#1f9d6b", "hue"),
-    "vestido_gala_rosa": ("vestido_rojo", "#ff8fbf", "hue"),
-    "vestido_gala_blanco": ("vestido_rojo", "#fbfbff", "hue"),
-    "vestido_gala_dorado": ("vestido_rojo", "#e7b84a", "hue"),
+    "vestido_gala_verde": ("vestido_rojo", "#1f9d6b", "hue", 0.035),
+    "vestido_gala_rosa": ("vestido_rojo", "#ff8fbf", "hue", 0.035),
+    "vestido_gala_blanco": ("vestido_rojo", "#fbfbff", "hue", 0.035),
+    "vestido_gala_dorado": ("vestido_rojo", "#e7b84a", "hue", 0.035),
     "tenis_rosa": ("tenis_blancos", "#ff5c8a", "light"),
     "tenis_plataforma_lila": ("tenis_blancos", "#c7b2ff", "light"),
 }
@@ -50,7 +51,7 @@ for _color_name, _hex in (
         VARIANTS[f"pelo_largo_{_color_name}_{_side}"] = (f"pelo_largo_{_side}", _hex, "hue")
 
 
-def recolor(src: Image.Image, hex_color: str, mode: str) -> Image.Image:
+def recolor(src: Image.Image, hex_color: str, mode: str, hue_tol: float = 0.07) -> Image.Image:
     a = np.asarray(src.convert("RGBA")).astype(np.float32) / 255
     rgb, alpha = a[..., :3], a[..., 3]
     L = rgb @ np.array([0.299, 0.587, 0.114])
@@ -62,7 +63,7 @@ def recolor(src: Image.Image, hex_color: str, mode: str) -> Image.Image:
         cloth0 = solid & (sat > 0.18) & (L > 0.12)
         h0 = np.median(hue[cloth0])
         dh = np.abs(((hue - h0) + 0.5) % 1.0 - 0.5)
-        cloth = solid & (dh < 0.07) & (sat > 0.12) & (L > 0.1)
+        cloth = solid & (dh < hue_tol) & (sat > 0.12) & (L > 0.1)
     else:
         cloth = solid & (L > 0.38) & (sat < 0.35)
     med = np.median(L[cloth])
@@ -78,6 +79,9 @@ def recolor(src: Image.Image, hex_color: str, mode: str) -> Image.Image:
 
 if __name__ == "__main__":
     folder = sys.argv[1].rstrip("/") + "/"
-    for name, (src, color, mode) in VARIANTS.items():
-        recolor(Image.open(folder + src + ".png"), color, mode).save(folder + name + ".png")
+    only = set(sys.argv[2:])  # opcional: solo estas salidas
+    for name, (src, color, mode, *tol) in VARIANTS.items():
+        if only and name not in only:
+            continue
+        recolor(Image.open(folder + src + ".png"), color, mode, *tol).save(folder + name + ".png")
         print(name)
