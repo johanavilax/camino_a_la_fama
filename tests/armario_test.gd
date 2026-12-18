@@ -25,7 +25,8 @@ func _ready() -> void:
 			"shoes_strappy_gold", "dress_bodycon_hot", "shoes_kneeboots_black",
 			"dress_wedding_white", "acc_tiara", "acc_pearls", "gown_mermaid_red", "acc_earrings_pearl", "acc_clutch_silver",
 			"top_jacket_pink", "acc_bag_pink", "acc_sunglasses_pink", "top_corset_pink", "bottom_pencil_red", "shoes_platforms_pink",
-			"outer_leather_wine", "acc_hoops_gold", "acc_hat_sun", "acc_tote_straw", "acc_belt_gold"]:
+			"outer_leather_wine", "acc_hoops_gold", "acc_hat_sun", "acc_tote_straw", "acc_belt_gold",
+			"hair_bob_blonde", "hair_afro_black", "hair_long_brown"]:
 		GameState.buy_item(id)
 	var looks := [
 		["1_casual", ["top_tshirt_white", "bottom_jeans_blue", "shoes_heels_red"], "top"],
@@ -43,6 +44,8 @@ func _ready() -> void:
 				"acc_bag_pink", "acc_sunglasses_pink", "acc_belt_gold"], "outer"],
 		["9d_cuero", ["top_tshirt_white", "bottom_jeans_blue", "outer_leather_wine", "acc_hoops_gold",
 				"acc_hat_sun", "acc_tote_straw"], "outer"],
+		["9e_bob", ["hair_bob_blonde", "top_jacket_pink", "top_corset_pink", "bottom_pencil_red"], "hair"],
+		["9f_afro", ["hair_afro_black", "dress_navy"], "hair"],
 	]
 	for l in looks:
 		for slot in Db.slots:  # sin chaquetas ni accesorios del look anterior
@@ -57,6 +60,7 @@ func _ready() -> void:
 		await _wait(2)
 		await RenderingServer.frame_post_draw
 		get_viewport().get_texture().get_image().save_png("/tmp/shots/armario_%s.png" % l[0])
+	GameState.wardrobe.equip("hair_long_brown")
 	GameState.wardrobe.equip("top_tank_coral")
 	GameState.wardrobe.equip("bottom_shorts_denim")
 	GameState.wardrobe.equip("shoes_sandals")

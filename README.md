@@ -75,7 +75,10 @@ art/  fonts/  scenes/  tests/  tools/
   (`ACC_UNDER_HAIR` / `ACC_OVER_HAIR`).
   Herramientas: `tools/fit_clothes_sheet.py` acomoda una hoja de ropa de IA (fondo verde) al
   cuerpo, con los puntos de cada hoja en `tools/clothes_sheets/`; `tools/recolor_layers.py` saca
-  colores nuevos sin IA; `tools/make_front_heels.py` dibuja los tacones de frente.
+  colores nuevos sin IA; `tools/make_front_heels.py` dibuja los tacones de frente. Los peinados
+  (`clothes_sheets/hoja8.py`) se separan solos en atrás/adelante y tapan el pelo pegado de la base
+  (a la base se le quitó el moño con `tools/remove_base_bun.py`); `tools/fill_shoulder_gaps.py`
+  tapa la piel que asomaba en los hombros de la camiseta.
   Prueba con capturas: `tests/armario_test.tscn`.
 - **Escenarios:** `art/bg/<lugar>.png` (1920 x 1080). Los 22 actuales salen de una hoja de IA,
   agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`).
