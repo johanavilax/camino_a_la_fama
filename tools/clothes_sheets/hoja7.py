@@ -11,7 +11,7 @@ def hat(c, bottom_y, width, name, squash=1.0):
     save(sample(sx + (xx - 232) / k, sy + (yy - bottom_y - HAT_LIFT) / (k * squash), [c]), name)
 
 
-hat(1, 88, 132, 'gorra_rosa', 0.85)
-hat(2, 88, 132, 'gorra_blanca', 0.85)
+hat(1, 82, 112, 'gorra_rosa', 0.82)
+hat(2, 82, 112, 'gorra_blanca', 0.82)
 hat(4, 94, 232, 'sombrero_playa')
 hat(3, 90, 214, 'sombrero_negro')
