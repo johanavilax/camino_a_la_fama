@@ -6,10 +6,8 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 ## Falta
 
 1. **Laura por piezas: terminar el armario.** Ya funciona en Armario, Tienda, Creador, lugares y
-   escenas con 7 pelos largos (colores), toda la ropa, chaquetas y zapatos de la tienda, y 41 de los
+   escenas con 11 peinados (22 en total con sus colores), toda la ropa, chaquetas y zapatos de la tienda, y 40 de los
    46 accesorios, mezclables en tiempo real (ver README, "Laura por piezas"). Falta:
-   - otros peinados (bob, cola, moño, rizos, afro, pixie, dos colitas, beehive, ondas): el prompt
-     ya se le dio a Johan. Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
    - accesorios sin dibujo (no se ven al ponérselos): collar de diamantes, aretes rosa, pulsera de cuentas y reloj deportivo; y el clutch dorado del evento;
    - una blusa negra dibujada de verdad (la actual es recoloreada y tiene manchitas blancas);
    - poses 2 a 5 (`data/poses.json`) para el concurso de modelaje, con su ropa por pose.

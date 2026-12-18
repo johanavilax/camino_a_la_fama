@@ -75,6 +75,19 @@ for _color_name, _hex in (
         VARIANTS[f"pelo_largo_{_color_name}_{_side}"] = (f"pelo_largo_{_side}", _hex, "hue")
 
 
+# hoja 8: peinados en los colores de la tienda (las dos capas)
+for _shape, _color_name, _hex in (
+    ("bob", "rubio", "#e9c67a"), ("bob", "plateado", "#c9c6d6"),
+    ("cola", "rubio", "#e9c67a"), ("cola", "lila", "#b79cff"),
+    ("mono", "negro", "#2a1f1c"), ("mono", "rubio", "#e9c67a"),
+    ("rizos", "rojo", "#a8322a"), ("rizos", "negro", "#2a1f1c"),
+    ("afro", "negro", "#2a1f1c"), ("colitas", "rosa", "#ff7eb6"),
+    ("colmena", "rubio", "#e9c67a"), ("ondas", "caramelo", "#a8652e"),
+):
+    for _side in ("atras", "adelante"):
+        VARIANTS[f"{_shape}_{_color_name}_{_side}"] = (f"{_shape}_{_side}", _hex, "hue")
+
+
 def recolor(src: Image.Image, hex_color: str, mode: str, hue_tol: float = 0.07) -> Image.Image:
     a = np.asarray(src.convert("RGBA")).astype(np.float32) / 255
     rgb, alpha = a[..., :3], a[..., 3]

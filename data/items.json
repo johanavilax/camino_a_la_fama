@@ -34,7 +34,8 @@
   "currency": "money",
   "garment": {
    "shape": "bob",
-   "color": "#e3bf6a"
+   "color": "#e3bf6a",
+   "art": "bob_rubio"
   }
  },
  {
@@ -46,7 +47,8 @@
   "currency": "money",
   "garment": {
    "shape": "ponytail",
-   "color": "#5b3a29"
+   "color": "#5b3a29",
+   "art": "cola"
   }
  },
  {
@@ -58,7 +60,8 @@
   "currency": "money",
   "garment": {
    "shape": "ponytail",
-   "color": "#e3bf6a"
+   "color": "#e3bf6a",
+   "art": "cola_rubio"
   }
  },
  {
@@ -70,7 +73,8 @@
   "currency": "money",
   "garment": {
    "shape": "bun",
-   "color": "#1d1514"
+   "color": "#1d1514",
+   "art": "mono_negro"
   }
  },
  {
@@ -82,7 +86,8 @@
   "currency": "money",
   "garment": {
    "shape": "curly",
-   "color": "#b8452a"
+   "color": "#b8452a",
+   "art": "rizos_rojo"
   }
  },
  {
@@ -498,7 +503,8 @@
   "currency": "money",
   "garment": {
    "shape": "curly",
-   "color": "#1d1514"
+   "color": "#1d1514",
+   "art": "rizos_negro"
   }
  },
  {
@@ -510,7 +516,8 @@
   "currency": "money",
   "garment": {
    "shape": "bob",
-   "color": "#c9c6d6"
+   "color": "#c9c6d6",
+   "art": "bob_plateado"
   }
  },
  {
@@ -522,7 +529,8 @@
   "currency": "money",
   "garment": {
    "shape": "bun",
-   "color": "#e3bf6a"
+   "color": "#e3bf6a",
+   "art": "mono_rubio"
   }
  },
  {
@@ -534,7 +542,8 @@
   "currency": "stars",
   "garment": {
    "shape": "ponytail",
-   "color": "#b79cff"
+   "color": "#b79cff",
+   "art": "cola_lila"
   }
  },
  {
@@ -1869,7 +1878,8 @@
   "currency": "money",
   "garment": {
    "shape": "afro",
-   "color": "#1d1514"
+   "color": "#1d1514",
+   "art": "afro_negro"
   }
  },
  {
@@ -1881,7 +1891,8 @@
   "currency": "money",
   "garment": {
    "shape": "pixie",
-   "color": "#5b3a29"
+   "color": "#5b3a29",
+   "art": "pixie"
   }
  },
  {
@@ -1893,7 +1904,8 @@
   "currency": "stars",
   "garment": {
    "shape": "twintails",
-   "color": "#ff8fc4"
+   "color": "#ff8fc4",
+   "art": "colitas_rosa"
   }
  },
  {
@@ -1905,7 +1917,8 @@
   "currency": "stars",
   "garment": {
    "shape": "beehive",
-   "color": "#e3bf6a"
+   "color": "#e3bf6a",
+   "art": "colmena_rubio"
   }
  },
  {
@@ -1917,7 +1930,21 @@
   "currency": "money",
   "garment": {
    "shape": "waves",
-   "color": "#a0673a"
+   "color": "#a0673a",
+   "art": "ondas_caramelo"
+  }
+ },
+ {
+  "id": "hair_braid_brown",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BRAID_BROWN_NAME",
+  "style": "casual",
+  "price": 350,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#7a4a2c",
+   "art": "trenza"
   }
  },
  {

@@ -2,9 +2,9 @@
 # Las mangas van a puntos fijos del brazo de Laura; el torso (cuello, abertura, ruedo)
 # sigue la forma de la hoja escalada desde los hombros.
 ARM = {  # destino en el cuerpo
-    'sh_l': (149, 206), 'lo1_l': (141, 268), 'lo2_l': (124, 335), 'lo3_l': (111, 405), 'cuff_lo': (104, 440),
+    'sh_l': (145, 201), 'lo1_l': (141, 268), 'lo2_l': (124, 335), 'lo3_l': (111, 405), 'cuff_lo': (104, 440),
     'pit_l': (177, 282), 'mid_l': (159, 365), 'cuff_li': (128, 445),
-    'sh_r': (313, 206), 'lo1_r': (321, 268), 'lo2_r': (337, 335), 'lo3_r': (348, 405), 'cuff_ro': (360, 440),
+    'sh_r': (317, 201), 'lo1_r': (321, 268), 'lo2_r': (337, 335), 'lo3_r': (348, 405), 'cuff_ro': (360, 440),
     'pit_r': (286, 282), 'mid_r': (303, 365), 'cuff_ri': (334, 445),
 }
 
@@ -31,6 +31,18 @@ def jacket(comp, p, name):
         pairs.append((p[key], (x, y)))
     for key in ('open_l', 'open_r'):
         pairs += [(q, body(q)) for q in p[key]]
+    # línea del hombro: el borde de arriba de la chaqueta entre cuello y hombro va pegado al
+    # hombro de Laura (si no, con pelo corto se ve piel encima de la chaqueta)
+    m = lab == comp
+    for side in ('l', 'r'):
+        n, sh = p['neck_' + side], p['sh_' + side]
+        bn, bsh = body(n), ARM['sh_' + side]
+        for t in (0.35, 0.7):
+            sx = int(round(n[0] + (sh[0] - n[0]) * t))
+            ys = np.where(m[:, sx])[0]
+            sy = ys[ys >= min(n[1], sh[1]) - 5].min()
+            bx = bn[0] + (bsh[0] - bn[0]) * t
+            pairs.append(((sx, sy), (bx, 195 + 4 * t)))
     save(open_neck(tps(pairs, [comp])), name)
 
 
