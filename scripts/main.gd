@@ -13,6 +13,7 @@ var _scroll: ScrollContainer
 var _holder: MarginContainer
 var _top: TopBar
 var _nav: Control
+var _energy_notice_pending := false
 # Recuerda en qué zona estabas en cada lugar, para volver ahí.
 var location_zones := {}
 
@@ -23,6 +24,11 @@ func _ready() -> void:
 	story = StoryDirector.new(self)
 	GameState.energy.filled.connect(_on_energy_full)
 	go(TitleScreen.new())
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_RESUMED and GameState.slot != 0:
+		GameState.energy.regen()
 
 
 # ---------- Navegación ----------
@@ -40,6 +46,7 @@ func go(screen: Screen) -> void:
 	_set_bg(screen.background())
 	screen.rebuild()
 	_scroll.scroll_vertical = 0
+	_show_pending_energy_notice()
 
 
 ## Vuelve a dibujar la pantalla actual (por ejemplo después de un premio).
@@ -199,8 +206,19 @@ func _mark_nav(active: Button) -> void:
 
 ## Aviso cuando la energía se llenó sola (solo dentro de una partida).
 func _on_energy_full() -> void:
-	if GameState.slot != 0 and current and not current.fullscreen():
-		overlays.toast(UI.t("UI_ENERGY_FULL"))
+	if GameState.slot == 0:
+		return
+	if current == null or current.fullscreen():
+		_energy_notice_pending = true
+		return
+	overlays.toast(UI.t("UI_ENERGY_FULL"))
+
+
+func _show_pending_energy_notice() -> void:
+	if not _energy_notice_pending or current == null or current.fullscreen():
+		return
+	_energy_notice_pending = false
+	overlays.toast(UI.t("UI_ENERGY_FULL"))
 
 
 # ---------- Partidas ----------

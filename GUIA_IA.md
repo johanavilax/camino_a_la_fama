@@ -80,8 +80,11 @@ Cada herramienta escribe un SVG en Python y lo convierte a PNG con **cairosvg**.
 | `tools/make_home.py` | las casas, los muebles y las 5 mascotas viejas (`art/home`, `art/decor`, `art/pets`) |
 
 Los fondos de los lugares (`art/bg/<lugar>.png`, 1920x1080) salen de los SVG de `art/src`.
-Ojo: cada zona de un lugar usa un recorte con zoom del mismo fondo. Johan pidió más variedad
-(`PENDIENTES.md`, punto 5).
+Algunos lugares ya tienen escenas de IA por zona: `art/bg/<lugar>_1.png` a `_3.png`, hechas con
+`tools/make_locations.py <lugar>` (SDXL-Turbo, 1024x576). `App.zoom_location_bg` usa la escena
+de la zona si existe, y si no, el recorte con zoom del fondo de siempre. Ya están Café Luna, Estudio,
+Playa y Club; faltan los demás (`PENDIENTES.md`, punto 5). Revisa cada escena: a veces la IA
+dibuja gente aunque el prompt diga "no people", y esa gente queda detrás de los personajes.
 
 ### 4b. Personas y mascotas con IA: `tools/make_people.py`
 
@@ -137,7 +140,7 @@ godot --headless --path . res://tests/state_test.tscn    # tiene que decir "stat
 xvfb-run -a -s "-screen 0 2000x1200x24" godot --path . --rendering-driver opengl3 \
       --resolution 1920x1080 res://tests/shot.tscn       # capturas en /tmp/shots, sin "SCRIPT ERROR"
 godot --path . res://tests/cast_test.tscn                # fila de personajes (/tmp/cast.png)
-python3 tools/check_i18n.py                              # faltan: 0
+python3 tools/check_i18n.py                              # faltan: 0, filas rotas: 0
 ```
 
 - `state_test` revisa las reglas:
@@ -150,6 +153,13 @@ python3 tools/check_i18n.py                              # faltan: 0
 - Mira las capturas antes de entregar. Un error visual no hace fallar las pruebas.
 - La clase de un archivo nuevo no existe hasta que corres `--import`.
 
+## 6b. graphify: entender el código sin leerlo entero
+
+Para gastar menos tokens, lee `AGENTS.md`: explica cómo usar el grafo del código de
+[graphify](https://github.com/Graphify-Labs/graphify). graphify no entiende GDScript, así que
+`tools/gd_graph.py` agrega los `.gd` al grafo. Se arma con `python3 tools/gd_graph.py`
+(necesita `uv tool install graphifyy`) y queda en `graphify-out/` (no va a git).
+
 ## 7. Cómo trabajar con Johan
 
 - Escribe corto, en español, con el resultado primero y una imagen de antes y después.
@@ -157,6 +167,8 @@ python3 tools/check_i18n.py                              # faltan: 0
 - Si algo pide copiar un juego existente, ofrece una versión original del mismo tipo.
 - Después de cambiar algo, copia a su Mac solo los archivos que cambiaron, sin `.import` y sin
   `project.godot`, y dile que abra Godot para que importe lo nuevo.
+- Su carpeta es un repositorio git. Trabaja en una rama (`feature/...`), nunca directo en `main`,
+  y haz commits chicos con un mensaje claro.
 - **Instalar en iPhone:**
   1. Instalar Xcode y agregar el Apple ID en Settings → Accounts (Personal Team gratis).
   2. En Godot, bajar las plantillas de exportación de la 4.8.

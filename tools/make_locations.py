@@ -1,13 +1,15 @@
 """Genera escenas adicionales de lugares con SDXL-Turbo.
 
+Ojo: el modelo solo lee unas 77 piezas de texto (tokens) del prompt; lo que pasa de ahí se corta.
+Por eso "empty" y "nobody" van al principio: si "no people" queda al final, puede perderse
+y la escena sale con gente dibujada. Revisa siempre cada imagen.
+
 Uso:
   python3 tools/make_locations.py cafe
   python3 tools/make_locations.py cafe 2
 """
 import os
 import sys
-
-from PIL import Image
 
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,8 +23,8 @@ PROMPTS = {
     ],
     "estudio": [
         "2d fashion game illustration, glamorous original photo studio, pink cyclorama and gold cameras, professional softboxes, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
-        "2d fashion game illustration, glamorous original portrait studio, velvet backdrop, vanity mirror, star lights, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
-        "2d fashion game illustration, glamorous original fashion set, large white backdrop, racks of costumes, neon stars, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
+        "2d fashion game illustration, empty glamorous original portrait studio, velvet backdrop, empty vanity table with lit mirror, star lights, nobody, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no humans, no mannequins, no text",
+        "2d fashion game illustration, empty glamorous original fashion set, white backdrop, empty clothing racks with hanging dresses, neon stars, nobody, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no humans, no mannequins, no text",
     ],
     "playa": [
         "2d fashion game illustration, glamorous original tropical beach, golden sand, turquoise sea, pink umbrellas, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
@@ -35,6 +37,11 @@ PROMPTS = {
         "2d fashion game illustration, glamorous original club dance floor, glowing tiles, lasers, glitter ceiling, wide cinematic view, bold clean outlines, flat vector colors, soft cel shading, no people, no photorealism, no 3d, no text",
     ],
 }
+
+
+## Semilla por escena cuando la de siempre (el número de escena) dio una mala imagen.
+## estudio_2 y estudio_3 se hicieron en la CPU de Linux; en la Mac (mps) saldrían distintas.
+SEEDS = {"estudio_2": 12, "estudio_3": 11}
 
 
 def main() -> None:
@@ -60,7 +67,7 @@ def main() -> None:
     pipe.to(device)
 
     for scene, prompt in scenes:
-        seed = scene
+        seed = SEEDS.get("%s_%d" % (location, scene), scene)
         image = pipe(
             prompt=prompt,
             num_inference_steps=2,

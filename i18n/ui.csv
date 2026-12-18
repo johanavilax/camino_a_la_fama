@@ -220,7 +220,7 @@ UI_CREATOR_HINT,"Elige su cara, su peinado y su primer look. Después podrás co
 UI_CREATOR_FACE,Cara
 UI_CREATOR_START,¡Empezar mi historia!
 UI_TUTORIAL_MAP_TITLE,Tu camino empieza en el mapa
-UI_TUTORIAL_MAP_BODY,Viaja a los lugares, conoce a la gente y elige dónde hacer tu próxima escena.
+UI_TUTORIAL_MAP_BODY,"Viaja a los lugares, conoce a la gente y elige dónde hacer tu próxima escena."
 UI_TUTORIAL_WORK_TITLE,Energía y trabajo
 UI_TUTORIAL_WORK_BODY,Cada trabajo usa energía y mejora tu fama. La energía se llena poco a poco con el tiempo.
 UI_TUTORIAL_STYLE_TITLE,Tu estilo cuenta
@@ -351,6 +351,19 @@ MINI_HEARTS_HINT,Toca o arrastra para mover la cesta. Atrapa los corazones y esq
 MINI_QUIZ_TITLE,Ojo de estilista
 MINI_QUIZ_HINT,Elige la prenda del estilo que te piden antes de que se acabe el tiempo.
 MINI_QUIZ_ASK,Ronda %d de %d: ¿cuál es %s?
+MINI_PHOTO_TITLE,Foto con encuadre
+MINI_PHOTO_HINT,Arrastra el marco para centrar a la modelo y pulsa «Toma la foto».
+MINI_PHOTO_ASK,Foto %d de %d
+MINI_PHOTO_CAPTURE,Toma la foto
+MINI_MAKEUP_TITLE,Maquillaje rápido
+MINI_MAKEUP_HINT,Aplica el tono indicado en la zona correcta antes de que se acabe el tiempo.
+MINI_MAKEUP_ASK,Ronda %d de %d: aplica el tono %s en %s.
+MINI_MAKEUP_AREA_EYES,los ojos
+MINI_MAKEUP_AREA_LIPS,los labios
+MINI_MAKEUP_AREA_CHEEKS,las mejillas
+MINI_MAKEUP_SHADE_ROSE,Rosa
+MINI_MAKEUP_SHADE_CORAL,Coral
+MINI_MAKEUP_SHADE_BERRY,Vino
 UI_DEDICATION_TITLE,Para Laura
 UI_DEDICATION_OPEN,Leer dedicatoria
 UI_DEDICATION_BODY,"Laura, este juego nació de todo lo que admiro de ti: tu alegría, tu fuerza y la forma en que haces especial hasta un día cualquiera. Ojalá cada estrella te recuerde cuánto te quiero. Con todo mi amor, Johan."

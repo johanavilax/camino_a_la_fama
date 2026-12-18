@@ -1087,5 +1087,84 @@
     ]
    }
   ]
+ },
+ {
+  "id": "triangle",
+  "title": "SIDE_TRIANGLE_TITLE",
+  "desc": "SIDE_TRIANGLE_DESC",
+  "min_rank": 2,
+  "reward": {
+   "money": 600,
+   "fans": 400,
+   "affection": {
+    "johan": 8
+   }
+  },
+  "steps": [
+   {
+    "who": "mafe",
+    "lines": [
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_TRIANGLE_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_TRIANGLE_1_2"
+     },
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_TRIANGLE_1_3"
+     }
+    ]
+   },
+   {
+    "who": "marco",
+    "lines": [
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_TRIANGLE_2_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_TRIANGLE_2_2"
+     }
+    ]
+   },
+   {
+    "who": "johan",
+    "lines": [
+     {
+      "who": "CHAR_JOHAN_NAME",
+      "text": "SIDE_TRIANGLE_3_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_TRIANGLE_3_2"
+     }
+    ]
+   },
+   {
+    "who": "mafe",
+    "lines": [
+     {
+      "who": "CHAR_MAFE_NAME",
+      "text": "SIDE_TRIANGLE_4_1"
+     },
+     {
+      "who": "CHAR_MARCO_NAME",
+      "text": "SIDE_TRIANGLE_4_2"
+     },
+     {
+      "who": "CHAR_JOHAN_NAME",
+      "text": "SIDE_TRIANGLE_4_3"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_TRIANGLE_4_4"
+     }
+    ]
+   }
+  ]
  }
 ]

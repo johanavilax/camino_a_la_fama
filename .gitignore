@@ -3,3 +3,4 @@
 *.import
 *.translation
 __pycache__/
+graphify-out/

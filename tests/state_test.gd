@@ -12,6 +12,7 @@ func _ready() -> void:
 	_test_shop_and_style()
 	_test_job_flow()
 	_test_rank_up_refills_energy()
+	_test_rank_progression_balance()
 	_test_side_story()
 	_test_daily()
 	_test_home_and_pets()
@@ -33,6 +34,26 @@ func check(cond: bool, what: String) -> void:
 		push_error("FALLO: " + what)
 
 
+func _test_rank_progression_balance() -> void:
+	for rank in range(Db.ranks.size() - 1):
+		var job_fans: Array[int] = []
+		for job in Db.jobs:
+			if job.min_rank == rank and not job.is_date() and not job.is_gig:
+				job_fans.append(job.fans)
+		job_fans.sort()
+		if job_fans.is_empty():
+			check(false, "hay trabajos disponibles para el rango %d" % rank)
+			continue
+
+		var middle := job_fans.size() / 2
+		var median_fans := float(job_fans[middle])
+		if job_fans.size() % 2 == 0:
+			median_fans = (float(job_fans[middle - 1]) + median_fans) / 2.0
+		var required_fans := Db.ranks[rank + 1].fans - Db.ranks[rank].fans
+		check(float(required_fans) / median_fans <= 9.0,
+			"el siguiente rango se alcanza en un máximo de 9 trabajos medianos (rango %d)" % rank)
+
+
 func _test_energy() -> void:
 	var e := Energy.new()
 	e.reset()
@@ -42,6 +63,16 @@ func _test_energy() -> void:
 	e.regen()
 	Clock.offset = 0
 	check(e.current == Energy.MAX - 7, "recarga con el tiempo")
+	var filled_count := [0]
+	e.filled.connect(func() -> void: filled_count[0] += 1)
+	e.current = Energy.MAX - 1
+	e.last_regen = Clock.now()
+	Clock.offset = Energy.REGEN_SECONDS
+	e.regen()
+	check(e.current == Energy.MAX and filled_count[0] == 1, "avisa al llenarse la energía")
+	e.regen()
+	check(filled_count[0] == 1, "no repite el aviso al estar llena")
+	Clock.offset = 0
 
 
 func _test_shop_and_style() -> void:
@@ -261,6 +292,8 @@ func _test_minigames() -> void:
 	check(RhythmGame.score_for(RhythmGame.NOTES) == 2 and RhythmGame.score_for(4) == 1 and RhythmGame.score_for(1) == 0, "puntaje de ritmo")
 	check(HeartsGame.score_for(9) == 2 and HeartsGame.score_for(4) == 1 and HeartsGame.score_for(0) == 0, "puntaje de corazones")
 	check(QuizGame.score_for(QuizGame.ROUNDS) == 2 and QuizGame.score_for(2) == 1 and QuizGame.score_for(0) == 0, "puntaje de estilista")
+	check(PhotoGame.score_for(PhotoGame.SHOTS) == 2 and PhotoGame.score_for(2) == 1 and PhotoGame.score_for(0) == 0, "puntaje de foto con encuadre")
+	check(MakeupGame.score_for(MakeupGame.ROUNDS) == 2 and MakeupGame.score_for(2) == 1 and MakeupGame.score_for(0) == 0, "puntaje de maquillaje rápido")
 	var quiz := QuizGame.new()
 	var quiz_score := [-1]
 	quiz.finished.connect(func(sc: int) -> void: quiz_score[0] = sc)
@@ -268,6 +301,28 @@ func _test_minigames() -> void:
 		quiz.pick(quiz.answer)
 	check(quiz_score[0] == 2, "acertar las tres rondas da 2")
 	quiz.free()
+	var photo: PhotoGame
+	for k in MiniGame.KINDS:
+		var g := MiniGame.create(k)
+		check(g is MiniGame and TranslationServer.translate(MiniGame.title_key(k)) != MiniGame.title_key(k), "minijuego " + k)
+		if k == "photo":
+			check(g is PhotoGame, "la fábrica crea el minijuego de fotografía")
+			photo = g as PhotoGame
+		elif k == "makeup":
+			check(g is MakeupGame, "la fábrica crea el minijuego de maquillaje")
+		if k == "photo":
+			continue
+		g.free()
+	if photo != null:
+		var photo_score := [-1]
+		photo.finished.connect(func(sc: int) -> void: photo_score[0] = sc)
+		for _shot in PhotoGame.SHOTS:
+			photo.subject_x = photo.frame_x
+			photo.capture()
+		check(photo_score[0] == 2, "tres fotos centradas dan puntaje perfecto")
+		photo.free()
+	else:
+		check(false, "se pudo crear el minijuego de fotografía")
 	for k in MiniGame.KINDS:
 		check(MiniGame.BPM.has(k) and ResourceLoader.exists("res://audio/music/%s.ogg" % MiniGame.track(k)), "música propia para " + k)
 	var kinds := {}
@@ -282,10 +337,6 @@ func _test_minigames() -> void:
 			var romantic_kind := MiniGame.kind_for(t, true)
 			check(romantic_kind in MiniGame.ROMANTIC_KINDS, "las citas usan minijuegos románticos")
 			check(romantic_kind == MiniGame.kind_for(t, true), "cada tarea de cita conserva su minijuego")
-	for k in MiniGame.KINDS:
-		var g := MiniGame.create(k)
-		check(g is MiniGame and TranslationServer.translate(MiniGame.title_key(k)) != MiniGame.title_key(k), "minijuego " + k)
-		g.free()
 	var mem := MemoryGame.new()
 	mem.skip_demo()
 	var got := [-1]

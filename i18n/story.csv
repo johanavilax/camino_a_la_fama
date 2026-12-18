@@ -357,22 +357,23 @@ MISSION_M72_DESC,Presenta Tu colección de alta costura.
 MISSION_M72_START_1,"Ya es hora, {name}. Tu propia casa de moda. Tu nombre en la puerta."
 MISSION_M72_END_1,Siempre supe que llegarías aquí. Desde el primer latte.
 MISSION_M73_TITLE,Amor de leyenda
-MISSION_M73_DESC,Llega a 'Pareja' con alguien de Lumière (Julien o Luca).
-MISSION_M73_START_1,Lo tengo todo... y quiero compartirlo con alguien especial.
-MISSION_M73_END_1,"Si esto es un sueño, que nadie me despierte."
+MISSION_M73_DESC,Construye una relación con Johan: alcanza 100 de afecto.
+MISSION_M73_START_1,"Después de todo lo que viví, ya no quiero esconder lo que siento por Johan."
+MISSION_M73_END_1,No necesito que nadie me salve. Elijo compartir mi vida con Johan porque a su lado puedo ser yo.
 MISSION_M74_TITLE,Mito
 MISSION_M74_DESC,Llega al rango Mito.
-MISSION_M74_START_1,Diez millones de fans. Solo una persona en la historia lo ha logrado... todavía.
+MISSION_M74_START_1,Ocho millones de fans. Solo una persona en la historia lo ha logrado... todavía.
 MISSION_M74_END_1,"MITO. No tengo palabras. Yo, Dex, sin palabras."
 MISSION_M75_TITLE,La número 1 del mundo
 MISSION_M75_DESC,Llega al puesto #1 del ranking.
-MISSION_M75_START_1,Solo queda Aria Monteval. La número 1 del mundo. Ve por ella.
-MISSION_M75_END_1,{name}... eres la número 1 del mundo.
-MISSION_M75_END_2,"¡Lo lograste, amiga!"
-MISSION_M75_END_3,De servir lattes a la cima del mundo. Qué historia.
+MISSION_M75_START_1,La ceremonia mundial será en Australis. Solo queda Aria Monteval entre tú y el puesto número uno: ve por ella.
+MISSION_M75_END_1,"{name}, frente al mundo entero y bajo las luces de la Ópera de Coral, en Australis: eres la número 1."
+MISSION_M75_END_2,"¡Lo lograste, amiga! Crucé medio mundo para gritar tu nombre."
+MISSION_M75_END_3,De llegar a Brillo Bay sin fama y con el corazón roto a conquistar el mundo en Australis. Qué historia.
 MISSION_M75_END_4,Y esto apenas comienza...
-INTRO_1,{name} acaba de llegar a Brillo Bay con una maleta y un sueño enorme.
-INTRO_2,Primer día en la ciudad y ya estoy sirviendo cafés. ¡Todo empieza en algún lado!
+MISSION_M75_END_5,"Estoy orgulloso de ti, {name}. ¿Nos quedamos a ver el amanecer en la costa?"
+INTRO_1,"Después de una ruptura que le dejó el corazón roto, {name} llega a Brillo Bay sin fama ni contactos. Solo trae una maleta y la decisión de empezar desde abajo."
+INTRO_2,"Me dicen Lau. Hoy me toca servir cafés y todavía no conozco a nadie, pero voy a salir adelante, paso a paso."
 INTRO_3,Disculpa... ¿alguien te ha dicho que tienes cara de portada? Soy Vivienne. Antes diseñaba para las pasarelas más grandes.
 INTRO_4,¿En serio? Yo solo vine a servir lattes...
 INTRO_5,"Mi amigo Dex es representante. Te va a conseguir tu primera sesión en Estudio Brillo. Gana fans, sube en el ranking y nos vemos en la cima."
@@ -524,6 +525,19 @@ SIDE_PEACE_3_3,Porque no te invitábamos. Ahora sí.
 SIDE_PEACE_4_1,Rivales que se vuelven amigas. Esta es la historia que quiero contar.
 SIDE_PEACE_4_2,Puedes contarla. Pero di que fue idea de {name}.
 SIDE_PEACE_4_3,"Al aire en tres, dos, uno..."
+SIDE_TRIANGLE_TITLE,"Dos chicos, un corazón"
+SIDE_TRIANGLE_DESC,"Marco y Johan quieren conquistar a Lau. Ella todavía sana su desamor y dejará claro que no es un premio."
+SIDE_TRIANGLE_1_1,"Lau, Marco te invitó a probar su postre nuevo y Johan quiere llevarte a ver las estrellas. ¡Los dos te quieren ver el viernes!"
+SIDE_TRIANGLE_1_2,¿Y desde cuándo mi vida amorosa es un torneo?
+SIDE_TRIANGLE_1_3,"Desde que los dos se dieron cuenta de que el otro también está enamorado de ti."
+SIDE_TRIANGLE_2_1,"Desde nuestra primera cita supe que me gustabas, {name}. No voy a fingir que solo quiero ser tu amigo: déjame luchar por una oportunidad."
+SIDE_TRIANGLE_2_2,"Marco, me importas, pero sigo curando un corazón roto. No soy un premio y no puedo prometerte nada."
+SIDE_TRIANGLE_3_1,"No quiero competir como si fueras un trofeo. Pero tampoco quiero quedarme callado: me gustas, {name}, y quiero una oportunidad, sin presionarte."
+SIDE_TRIANGLE_3_2,"Gracias por decírmelo, Johan. Quiero conocerte a mi ritmo, no porque alguien gane una competencia."
+SIDE_TRIANGLE_4_1,"Ya hablaron los dos. Ahora les toca escuchar a Lau: ella decide qué quiere y cuándo."
+SIDE_TRIANGLE_4_2,"Tienes razón. Me gustas, pero no voy a empujarte a elegir. Quiero estar en tu vida como tú decidas."
+SIDE_TRIANGLE_4_3,"Yo tampoco voy a apurarte. Cuando estés lista, aquí estaré."
+SIDE_TRIANGLE_4_4,"Primero voy a volver a confiar en mí. Después decidiré a quién dejo entrar en mi corazón."
 CHAR_JOHAN_LINE_1,"Ho... hola. Perdón, ¿te tapé la luz? Soy Johan. Estaba leyendo. Bueno, fingiendo que leía."
 CHAR_JOHAN_LINE_2,"{name}, hice un videojuego pequeñito. Adivina quién es la protagonista."
 CHAR_JOHAN_LINE_3,"Me aprendí tu café favorito. No es raro, ¿verdad? Bueno, un poquito."

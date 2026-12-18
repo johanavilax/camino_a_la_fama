@@ -355,6 +355,41 @@ def track_mini_quiz():
     return s.render()
 
 
+def track_mini_photo():
+    """Foto con encuadre: pop ligero y brillante a 116."""
+    s = Song(116, 8)
+    prog = [("C3", "maj7"), ("A2", "min7"), ("F2", "maj7"), ("G2", "sus2")] * 2
+    for bar, (root, kind) in enumerate(prog):
+        notes = chord(root, kind)
+        for beat in range(4):
+            s.add(bar * 4 + beat, kick(), 0.55)
+            s.add(bar * 4 + beat + 0.5, hat(), 0.35)
+            s.add(bar * 4 + beat + 1, keys(notes[beat % len(notes)] * 2, s.beat * 0.5), 0.5)
+        for off in (0.5, 1.5, 2.5, 3.5):
+            note = notes[int(off * 2) % len(notes)]
+            s.add(bar * 4 + off, bell(note * 4, 0.5), 0.25)
+        for f in notes:
+            s.add(bar * 4, pad(f * 2, s.beat * 4, 1800), 0.35)
+    return s.render()
+
+
+def track_mini_makeup():
+    """Maquillaje rápido: pop delicado con brillo a 100."""
+    s = Song(100, 8)
+    prog = [("F3", "maj7"), ("D3", "min7"), ("A2", "min7"), ("C3", "maj7")] * 2
+    for bar, (root, kind) in enumerate(prog):
+        notes = chord(root, kind)
+        for beat in range(4):
+            s.add(bar * 4 + beat, kick(), 0.3)
+            s.add(bar * 4 + beat + 0.5, hat(), 0.25)
+            s.add(bar * 4 + beat, keys(notes[beat % len(notes)] * 2, s.beat * 0.6), 0.4)
+        for i in range(8):
+            s.add(bar * 4 + i * 0.5, bell(notes[i % len(notes)] * 4, 0.45), 0.18)
+        for f in notes:
+            s.add(bar * 4, pad(f * 2, s.beat * 4, 1500), 0.3)
+    return s.render()
+
+
 def sfx_note(name):
     def make():
         a = bell(hz(name), 0.35) * 1.4
@@ -424,7 +459,8 @@ def write_ogg(path, x):
 if __name__ == "__main__":
     tracks = [("title", track_title), ("city", track_city), ("date", track_date), ("contest", track_contest),
               ("mini_timing", track_mini_timing), ("mini_stars", track_mini_stars), ("mini_memory", track_mini_memory),
-              ("mini_rhythm", track_mini_rhythm), ("mini_hearts", track_mini_hearts), ("mini_quiz", track_mini_quiz)]
+              ("mini_rhythm", track_mini_rhythm), ("mini_hearts", track_mini_hearts), ("mini_quiz", track_mini_quiz),
+              ("mini_photo", track_mini_photo), ("mini_makeup", track_mini_makeup)]
     only = sys.argv[1:]
     for name, fn in tracks:
         if only and name not in only:

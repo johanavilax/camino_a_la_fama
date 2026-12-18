@@ -1997,8 +1997,7 @@
    "goal": {
     "type": "affection_any",
     "chars": [
-     "julien",
-     "luca"
+     "johan"
     ],
     "value": 100
    },
@@ -2079,6 +2078,10 @@
     {
      "who": "",
      "text": "MISSION_M75_END_4"
+    },
+    {
+     "who": "CHAR_JOHAN_NAME",
+     "text": "MISSION_M75_END_5"
     }
    ]
   }
