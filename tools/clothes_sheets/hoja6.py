@@ -36,7 +36,7 @@ for c, name in ((5, 'gafas_rosas'), (6, 'gafas_gato_blancas'), (7, 'gafas_redond
 # así la copa cabe aunque pase por arriba de la imagen.
 HAT_LIFT = 120
 # el sombrero de playa (1) y la gorra (2) de esta hoja están dibujados de lado / desde arriba:
-# Johan los descartó; esperan una hoja con sombreros de frente.
+# Johan los descartó; los de frente están en hoja7.py.
 put(4, bottom_center(4), (234, 66 + HAT_LIFT), width_k(4, 160), 'boina_roja')
 put(3, bottom_center(3), (232, 60 + HAT_LIFT), width_k(3, 84), 'tiara')
 # orejas
