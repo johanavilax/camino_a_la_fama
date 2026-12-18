@@ -1,0 +1,369 @@
+keys,es
+GIG_TITLE,%s para %s
+UI_ACCEPT,¡Acepto!
+UI_ACCEPT_JOB,Aceptar trabajo
+UI_AFFECTION_AT,Afecto %d/100  ·  Ahora en %s
+UI_AGAIN,Otra vez
+UI_AGENDA_HINT,"Trabajos nuevos que aparecen todo el tiempo. Cuando terminas uno, llega otro."
+UI_AGENDA_TITLE,Agenda de Dex
+UI_BACK,< Volver
+UI_BOUGHT,¡Comprado y puesto!
+UI_BUY,Comprar
+UI_BUY_BODY,%s por %s
+UI_BUY_Q,¿Comprar?
+UI_CANCEL,Cancelar
+UI_CHANGE_LOOK,Cambiar look
+UI_CHANGE_MY_LOOK,Cambiar mi look
+UI_CHAPTER_N,Capítulo %d
+UI_CHAPTER_TITLE,Capítulo %d: %s
+UI_COFFEE,Café helado (+%d)
+UI_COMPETE,Competir
+UI_CONTEST_HINT,Tres jueces califican tu look del 1 al 10 según el tema. Cada duelo usa %d de energía.
+UI_CONTEST_LOSE,Esta vez no...
+UI_CONTEST_LOSE_BODY,Te llevas +%s fans por participar. Prueba con más prendas del estilo del tema.
+UI_CONTEST_STYLE,Estilo que buscan los jueces: %s. Tu look tiene %d de %d puntos de ese estilo.
+UI_CONTEST_THEME,Tema de hoy: %s
+UI_CONTEST_WIN,¡Ganaste el duelo!
+UI_CONTEST_WON,Ganados: %d de %d duelos
+UI_CONTINUE,Continuar
+UI_CONTINUE_DATE,Continuar cita
+UI_DATES_HINT,Conoce gente en la ciudad. Cada cita sube el afecto; vestirte con el estilo de la cita da más.
+UI_DATE_DETAILS,Cita: %s  ·  Estilo: %s  ·  %d de energía
+UI_DATE_DONE,¡Qué buena cita!
+UI_DATE_DONE_BODY,"%s con %s
+
++%d de afecto  ·  +%s fans"
+UI_DATE_REWARD,Cita con %s  ·  Al terminar: +%d de afecto y +%s fans
+UI_FREE,gratis
+UI_GO_TO,Ir a %s
+UI_GREAT,¡Genial!
+UI_HALF_DONE,A medias: %s
+UI_INVITE_DATE,Invitar a una cita
+UI_IN_OTHER_CITY,Está en %s: viajar
+UI_JOB_CLIENT_STYLE,Cliente: %s  ·  Estilo pedido: %s
+UI_JOB_DONE,¡Trabajo completado!
+UI_JOB_DONE_BODY,"%s
+
++$%s  ·  +%s fans%s"
+UI_JOB_HINT,Toca cada tarea hasta llenarla. Cada toque usa 1 de energía.
+UI_JOB_PAY_LINE,Paga $%s  ·  +%s fans  ·  %d de energía
+UI_JOB_REWARD,Al terminar: $%s y +%s fans
+UI_JOB_STYLE_BONUS,Estilo pedido: %s  ·  Bono por tu look: +%d%%
+UI_JUDGE_LINE,%s:  tú %.1f  ·  %s %.1f
+UI_LEFT_PREVIOUS_JOB,Dejaste la actividad anterior a medias.
+UI_LETS_GO,¡Vamos!
+UI_LETS_WORK,¡A trabajar!
+UI_LOOK_BONUS,Tu look da +%d%% de fans
+UI_LOOK_NO_MATCH,Tu look no coincide con el estilo (cámbialo en el Armario)
+UI_LOVED_IT,¡Me encantó!
+UI_MAP_HINT,Toca un lugar para ver sus trabajos y a quién puedes encontrar ahí.
+UI_MAP_JOB_PENDING,Trabajo a medias
+UI_MAP_MISSION_HERE,¡Misión aquí!
+UI_MISSION_DONE,¡Misión cumplida!
+UI_MISSION_DONE_LINE,Hecha:  %s
+UI_MISSION_LOCKED_LINE,Bloqueada:  ???
+UI_MISSION_NOW_LINE,Ahora:  %s  (%s/%s)  ·  %s
+UI_MISSION_TITLE,Misión: %s
+UI_NAME,Nombre
+UI_NAME_SAVED,Nombre guardado
+UI_NAV_CONTEST,Duelo de Estilo
+UI_NAV_DATES,Citas
+UI_NAV_MAP,Mapa
+UI_NAV_PROFILE,Perfil
+UI_NAV_RANKING,Ranking
+UI_NAV_SHOP,Tienda
+UI_NAV_STORY,Historia
+UI_NAV_WARDROBE,Armario
+UI_NEEDS_RANK,Necesitas rango %s
+UI_NEED_RANK_TO_ENTER,Necesitas rango %s para entrar.
+UI_NEW_MISSION,Nueva misión
+UI_NEW_RANK,¡Nuevo rango: %s!
+UI_NEW_RANK_BODY,"Energía llena y +%d estrellas.
+Se abrieron nuevos lugares y trabajos."
+UI_NICE,¡Bien!
+UI_NO_ENERGY,Sin energía
+UI_NO_ENERGY_BODY,"Se recarga 1 de energía cada %d segundos (la próxima en %ds).
+
+Un café helado te da +%d de energía por %d estrella."
+UI_NO_MONEY,No te alcanza el dinero. Haz más trabajos.
+UI_NO_MONEY_TRAVEL,No te alcanza el dinero para el viaje.
+UI_NO_RANK_TRAVEL,Todavía no tienes el rango para ir.
+UI_NO_STARS,Te faltan estrellas. Se ganan al subir de rango.
+UI_NO_STARS_COFFEE,No tienes estrellas. Sube de rango para ganar más.
+UI_N_FANS,%s fans
+UI_OFFERS_JOB,Te ofrece un trabajo
+UI_OFFER_DETAILS,+%s fans  ·  %d de energía  ·  Estilo: %s
+UI_OPENS_AT_RANK,Se abre en rango %s
+UI_PLUS_ENERGY,+%d de energía
+UI_PLUS_FANS,+%s fans
+UI_PLUS_STARS,+%d estrellas
+UI_PRICE_STARS,%d estrellas
+UI_PRIZE,Premio: $%s y +%s fans
+UI_PRIZE_STARS, y %d estrella(s)
+UI_QUEEN,¡Soy la reina!
+UI_RANKING_HINT,Supera a los famosos para llegar al número 1.
+UI_RANKING_TITLE,Ranking
+UI_RANK_X,Rango %s
+UI_RELATION_UP,%s y %s: %s
+UI_RELATION_UP_BODY,Su relación subió de nivel.
+UI_RESET,Reiniciar partida
+UI_RESET_BODY,Se borrará todo el progreso de la partida.
+UI_RESET_HINT,Empezar de cero borra todo el progreso.
+UI_RESET_Q,¿Reiniciar?
+UI_RESET_YES,"Sí, reiniciar"
+UI_SAVE,Guardar
+UI_SAY_CONTINUE,"¡Volviste! Terminemos «%s», ya casi lo tenemos."
+UI_SAY_HELLO_1,"¡Hola, %s!"
+UI_SAY_HELLO_2,"¡Qué bueno verte, %s!"
+UI_SAY_HELLO_3,"%s, justo a ti te buscaba."
+UI_SAY_HELLO_4,"¡Hey, %s! ¿Tienes un momento?"
+UI_SAY_LOCKED,"Lo siento, %s. Para «%s» busco a alguien con más fama. Vuelve cuando seas %s."
+UI_SAY_OFFER,Necesito a alguien para «%s». Pago $%s. ¿Te animas?
+UI_SHOP_EMPTY,Ya compraste todo en esta sección.
+UI_SHOP_HINT,"Toca Probar para verlo puesto, y Comprar si te gusta. Lo que compras se pone solo."
+UI_START,Empezar
+UI_STATS,Estadísticas
+UI_STATS_1,Rango: %s  ·  Fans: %s  ·  Puesto #%d
+UI_STATS_2,Dinero: $%s  ·  Estrellas: %d
+UI_STATS_3,Trabajos y citas completados: %d  ·  Prendas: %d
+UI_STORY_END_BODY,"Completaste toda la historia. Puedes seguir jugando: trabajos, citas, duelos y la Agenda de Dex."
+UI_STORY_END_TITLE,¡Fin de la historia!
+UI_STORY_HINT,Cumple misiones para avanzar en la historia de %s y ganar premios.
+UI_STYLE_BONUS_LINE,"
+Bono de estilo: +%d%%"
+UI_STYLE_X,Estilo: %s
+UI_TAKE_OFF,Quitarme
+UI_TAP,Tocar
+UI_TAP_TO_CONTINUE,Toca para continuar
+UI_TASK_DONE,¡Listo!
+UI_THANKS,¡Gracias!
+UI_TOP_ENERGY,"ENERGÍA
+%d/%d"
+UI_TOP_ENERGY_NEXT,  (+1 en %ds)
+UI_TOP_FANS,%s / %s fans para %s  ·  Puesto #%d
+UI_TOP_FANS_MAX,%s fans  ·  Puesto #%d
+UI_TOP_MONEY,"DINERO
+$%s"
+UI_TOP_RANK,"RANGO
+%s"
+UI_TOP_STARS,"ESTRELLAS
+%d"
+UI_TOTAL_LINE,Total:  tú %.1f  ·  %s %.1f
+UI_TRAVEL,Viajar
+UI_TRAVEL_COST,Viajar (%s)
+UI_TRAVEL_HINT,"Cada ciudad tiene sus propios lugares, trabajos, personas y aventuras."
+UI_TRY_ON,Probar
+UI_WAIT,Esperar
+UI_WARDROBE_EMPTY,Aún no tienes prendas aquí. Pasa por la Tienda.
+UI_WARDROBE_HINT,Toca una prenda para ponértela. Cada prenda del estilo pedido da +%d%% de fans en el trabajo.
+UI_WEAR,Ponerme
+UI_WELCOME_TO,¡Bienvenida a %s!
+UI_WIN_PRIZE,+$%s  ·  +%s fans
+UI_WIN_PRIZE_STARS,  ·  +%d estrellas
+UI_WORN,Puesto
+UI_YES,¡Sí!
+UI_YOUR_LOOK,Tu look
+UI_YOU_ARE_HERE,Estás aquí
+TIME_MORNING,mañana
+TIME_AFTERNOON,tarde
+TIME_NIGHT,noche
+UI_NOW_TIME,Ahora es de %s
+UI_SCHEDULE,Mañana: %s · Tarde: %s · Noche: %s
+UI_IS_AT,Ahora está en %s
+UI_IS_AT_CITY,Ahora está en %s (%s)
+UI_TALK,Hablar
+UI_STORY_TAG,Historia: %s
+UI_NEED_STYLE,Necesitas un look %s: %d de %d
+UI_NEED_MONEY,Cuesta $%s
+UI_NEED_AFFECTION,Necesitas %d de afecto con %s
+UI_SIDE_DONE,¡Historia terminada!
+UI_SIDE_STARTED,Historia nueva
+UI_SIDE_NEXT,Ahora busca a %s
+UI_SIDE_TITLE,Historias de la bahía
+UI_SIDE_HINT,La gente de cada ciudad se conoce entre sí. Habla con quien tenga una historia y te mandará con otra persona.
+UI_SIDE_ACTIVE_LINE,"%s · paso %d de %d
+Busca a %s. %s"
+UI_SIDE_AVAILABLE_LINE,"%s · nueva
+Habla con %s. %s"
+UI_SIDE_DONE_LINE,✓ %s
+UI_SIDE_LOCKED_LINE,🔒 Más historias al subir de rango
+UI_PEOPLE_HERE,gente: %d
+UI_MAP_STORY_HERE,%s te busca
+UI_GAME_TITLE,Camino a la Fama
+UI_TAGLINE,De Brillo Bay a las portadas del mundo
+UI_CONTINUE_GAME,Continuar
+UI_CONTINUE_AS,%s · %s · %s fans
+UI_NEW_GAME,Nueva partida
+UI_SAVES,Partidas
+UI_MUSIC_ON,Música: sí
+UI_MUSIC_OFF,Música: no
+UI_SFX_ON,Sonidos: sí
+UI_SFX_OFF,Sonidos: no
+UI_SLOTS_TITLE,Partidas guardadas
+UI_SLOTS_HINT,Hay %d espacios. Cada uno es una historia distinta.
+UI_SLOT_N,Espacio %d
+UI_SLOT_EMPTY,Libre
+UI_SLOT_INFO,%s · %s fans · $%s
+UI_SLOT_SAVED,Guardada el %s
+UI_PLAY,Jugar
+UI_DELETE,Borrar
+UI_NEW_HERE,Empezar aquí
+UI_DELETE_Q,¿Borrar esta partida?
+UI_DELETE_BODY,Se pierde todo el progreso de %s. No se puede deshacer.
+UI_DELETE_YES,"Sí, borrar"
+UI_OVERWRITE_Q,¿Empezar de nuevo aquí?
+UI_OVERWRITE_BODY,"Este espacio tiene la partida de %s. Si empiezas aquí, se borra."
+UI_OVERWRITE_YES,"Sí, empezar de nuevo"
+UI_SLOTS_FULL,No hay espacios libres: elige uno para empezar de nuevo.
+UI_CREATOR_TITLE,"¡Aquí está tu súper star, %s!"
+UI_CREATOR_HINT,"Elige su cara, su peinado y su primer look. Después podrás comprar mucho más."
+UI_CREATOR_FACE,Cara
+UI_CREATOR_START,¡Empezar mi historia!
+UI_TUTORIAL_MAP_TITLE,Tu camino empieza en el mapa
+UI_TUTORIAL_MAP_BODY,"Viaja a los lugares, conoce a la gente y elige dónde hacer tu próxima escena."
+UI_TUTORIAL_WORK_TITLE,Energía y trabajo
+UI_TUTORIAL_WORK_BODY,Cada trabajo usa energía y mejora tu fama. La energía se llena poco a poco con el tiempo.
+UI_TUTORIAL_STYLE_TITLE,Tu estilo cuenta
+UI_TUTORIAL_STYLE_BODY,Equipa ropa en el Armario y visita la Tienda para conseguir nuevos looks.
+UI_TUTORIAL_DONE,¡Lista para brillar!
+UI_YOUR_NAME,Su nombre
+UI_MAIN_MENU,Menú principal
+UI_SETTINGS,Ajustes
+UI_NAV_LIFE,Mi vida
+UI_NAV_FEED,Redes
+UI_LIFE_HINT,"Tu casa, tu mascota, tu look y tu amor. Pasa cada día por tu regalo."
+UI_DAILY,Regalo diario
+UI_DAILY_TODAY,Hoy toca el día %d: %s
+UI_DAILY_COME_BACK,Vuelve mañana por más
+UI_DAILY_CLAIM,¡Recoger!
+UI_DAILY_GOT,Recibiste %s
+UI_DAILY_TITLE,Regalo diario: día %d
+UI_DAILY_BODY,"¡Qué bueno verte, {name}! Hoy te toca:
+%s
+
+Si vienes días seguidos, los regalos son cada vez mejores."
+UI_EVENT,Evento de la semana
+UI_EVENT_PROGRESS,%d/%d  ·  Termina en %s
+UI_EVENT_CLAIM_N,¡Cobrar premios! (%d)
+UI_EVENT_SEE,Ver evento
+UI_EVENT_ENDS,Evento de la semana  ·  Termina en %s
+UI_EVENT_PRIZE,Premio final: %s
+UI_EVENT_GOAL_JOB,Trabajos terminados: %d/%d
+UI_EVENT_GOAL_DATE,Citas: %d/%d
+UI_EVENT_GOAL_CONTEST_WIN,Duelos ganados: %d/%d
+UI_EVENT_GOAL_SELFIE,Selfies publicadas: %d/%d
+UI_EVENT_GOAL_BUY,Prendas compradas: %d/%d
+UI_EVENT_GOAL_SIDE_STORY,Historias de la bahía terminadas: %d/%d
+UI_EVENT_STEP,Etapa %d: llega a %d
+UI_EVENT_CLAIMED,Cobrado
+UI_EVENT_CLAIM,¡Cobrar!
+UI_EVENT_LOCKED,Todavía no
+UI_EVENT_PRIZE_TITLE,¡Premio del evento!
+UI_HOME,Mi casa
+UI_COMFORT,Comodidad %d
+UI_HOME_GO,Ir a mi casa
+UI_SALON,Salón de belleza
+UI_SALON_HINT,"Labios, sombras, rubor y tinte de pelo. Pruébalo antes de pagar."
+UI_SALON_GO,Ir al salón
+UI_PETS,Mascotas
+UI_PET_WITH_YOU,%s te acompaña: +%d%% de fans en cada trabajo.
+UI_PETS_HINT,Adopta una mascota: te acompaña en casa y te da más fans.
+UI_PETS_GO,Ver mascotas
+UI_LOVE,Amor
+UI_LOVE_WITH,%s y tú: %s
+UI_LOVE_SINGLE,Con %d de afecto puedes pedirle a alguien que sea tu pareja oficial. Después: compromiso y boda.
+UI_REST_HINT,"Descansar en casa recarga %d de energía. Más comodidad, más energía."
+UI_REST_WAIT,Puedes descansar en %s
+UI_REST,Descansar
+UI_HOME_DECOR,Decorar
+UI_HOME_MOVE,Mudarse
+UI_RESTED,Descansaste: +%d de energía
+UI_COMFORT_PLUS,+%d comodidad
+UI_DECOR_REMOVE,Quitar
+UI_DECOR_PLACE,Poner
+UI_HOME_HERE,Vives aquí
+UI_HOME_MOVE_IN,Mudarme aquí
+UI_HOME_BUY,Comprar  %s  (+%s fans)
+UI_HOME_NEW,¡Casa nueva!
+UI_HOME_NEW_BODY,Ya vives en %s. ¡Decórala a tu gusto!
+UI_SALON_PRICES,Cada color: %s  ·  Colores con estrella: %s
+UI_SALON_BUY,Pagar %s y aplicar
+UI_SALON_PICK,Toca un color para probarlo
+UI_SALON_NATURAL,Volver al natural
+UI_SALON_DONE,¡Te ves increíble!
+UI_PET_PLAY_WAIT,Jugar otra vez en %s
+UI_PET_PLAY,Jugar (+1 estrella)
+UI_PET_BONUS,+%d%% fans
+UI_PET_ACTIVE,Te acompaña
+UI_PET_CHOOSE,Elegir
+UI_PET_ADOPT,Adoptar  %s
+UI_PET_NEW,¡Nueva mascota!
+UI_PET_NEW_BODY,%s ya es parte de la familia. Te dará +%d%% de fans en cada trabajo.
+UI_PET_PLAYED,%s está feliz. +1 estrella
+UI_FEED_SUB,@%s  ·  %s seguidores
+UI_FEED_TREND,Moda de hoy: %s
+UI_FEED_TREND_HINT,Llevas %d puntos de ese estilo. Tu selfie daría %s fans.
+UI_FEED_SELFIE,Publicar selfie  (-%d energía)
+UI_FEED_EMPTY,Todavía no publicas nada. ¡Sube tu primera selfie!
+UI_FEED_POSTED,¡Publicada! +%s fans
+UI_FEED_NOW,ahora
+UI_FEED_AGO,hace %s
+UI_ROMANCE_MARRIED,Casados para siempre
+UI_ROMANCE_NEXT_1,Pedir noviazgo
+UI_ROMANCE_NEXT_2,Proponer compromiso
+UI_ROMANCE_NEXT_3,¡Organizar la boda!
+UI_ROMANCE_NEED_AFFECTION,Para el siguiente paso: %d de afecto
+UI_ROMANCE_NEED_LOOK,Para la boda: %d puntos de estilo %s (hay vestido de novia en la tienda)
+UI_ROMANCE_TITLE_1,¡Son novios!
+UI_ROMANCE_TITLE_2,¡Comprometidos!
+UI_ROMANCE_TITLE_3,¡Boda de ensueño!
+UI_ROMANCE_BODY_1,{name} y %s ya son pareja oficial. ¡Toda la bahía habla de ustedes!
+UI_ROMANCE_BODY_2,%s dijo que sí. ¡Anillo brillante y fans emocionados!
+UI_ROMANCE_BODY_3,{name} y %s se casaron frente a toda la bahía. ¡La boda del año!
+UI_ROMANCE_OK,¡Qué felicidad!
+UI_REWARD_MONEY,+$%s
+UI_REWARD_STARS,+%d estrellas
+UI_REWARD_FANS,+%s fans
+UI_REWARD_ENERGY,+%d energía
+UI_ENERGY_FULL,¡Tu energía está llena! Hora de brillar.
+SALON_LIPS,Labios
+SALON_SHADOW,Sombras
+SALON_BLUSH,Rubor
+SALON_HAIR,Tinte
+UI_ROMANCE_FRIENDS,Tu corazón es de %s
+MINI_GO,¡Ya!
+MINI_TIMING_TITLE,Pose perfecta
+MINI_TIMING_HINT,Toca «¡Ya!» cuando la estrella pase por la zona dorada.
+MINI_STARS_TITLE,Atrapa los destellos
+MINI_STARS_HINT,Toca las estrellas antes de que desaparezcan.
+MINI_MEMORY_TITLE,Memoria de estrella
+MINI_MEMORY_HINT,Mira el orden en que brillan y repítelo.
+MINI_RESULT_0,¡Bien! +1
+MINI_RESULT_1,¡Muy bien! +2
+MINI_RESULT_2,¡Perfecto! +3
+UI_CITY_LOOK,Así sales en la ciudad
+UI_JOB_RESTING,Vuelve en %s
+UI_DATE_RESTING,Nueva cita en %s
+MINI_RHYTHM_TITLE,Ritmo de pasarela
+MINI_RHYTHM_HINT,Toca el carril de cada estrella justo cuando cruce la línea dorada.
+MINI_HEARTS_TITLE,Lluvia de corazones
+MINI_HEARTS_HINT,Toca o arrastra para mover la cesta. Atrapa los corazones y esquiva los rotos.
+MINI_QUIZ_TITLE,Ojo de estilista
+MINI_QUIZ_HINT,Elige la prenda del estilo que te piden antes de que se acabe el tiempo.
+MINI_QUIZ_ASK,Ronda %d de %d: ¿cuál es %s?
+MINI_PHOTO_TITLE,Foto con encuadre
+MINI_PHOTO_HINT,Arrastra el marco para centrar a la modelo y pulsa «Toma la foto».
+MINI_PHOTO_ASK,Foto %d de %d
+MINI_PHOTO_CAPTURE,Toma la foto
+MINI_MAKEUP_TITLE,Maquillaje rápido
+MINI_MAKEUP_HINT,Aplica el tono indicado en la zona correcta antes de que se acabe el tiempo.
+MINI_MAKEUP_ASK,Ronda %d de %d: aplica el tono %s en %s.
+MINI_MAKEUP_AREA_EYES,los ojos
+MINI_MAKEUP_AREA_LIPS,los labios
+MINI_MAKEUP_AREA_CHEEKS,las mejillas
+MINI_MAKEUP_SHADE_ROSE,Rosa
+MINI_MAKEUP_SHADE_CORAL,Coral
+MINI_MAKEUP_SHADE_BERRY,Vino
+UI_DEDICATION_TITLE,Para Laura
+UI_DEDICATION_OPEN,Leer dedicatoria
+UI_DEDICATION_BODY,"Laura, este juego nació de todo lo que admiro de ti: tu alegría, tu fuerza y la forma en que haces especial hasta un día cualquiera. Ojalá cada estrella te recuerde cuánto te quiero. Con todo mi amor, Johan."

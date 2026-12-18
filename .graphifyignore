@@ -1,0 +1,13 @@
+# graphify: solo código y documentos; los datos y el arte no ayudan a entender el código
+.godot/
+art/
+audio/
+fonts/
+data/
+i18n/
+shaders/
+scenes/
+*.uid
+*.import
+*.tscn
+PENDIENTES.md

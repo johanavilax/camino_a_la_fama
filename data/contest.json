@@ -1,0 +1,72 @@
+{
+ "energy": 8,
+ "themes": [
+  {
+   "name": "CONTEST_THEME_1",
+   "style": "casual"
+  },
+  {
+   "name": "CONTEST_THEME_2",
+   "style": "playa"
+  },
+  {
+   "name": "CONTEST_THEME_3",
+   "style": "fiesta"
+  },
+  {
+   "name": "CONTEST_THEME_4",
+   "style": "elegante"
+  },
+  {
+   "name": "CONTEST_THEME_5",
+   "style": "deportivo"
+  }
+ ],
+ "tiers": [
+  {
+   "name": "CONTEST_TIER_1",
+   "min_rank": 0,
+   "opponent": 5.0,
+   "money": 200,
+   "fans": 150,
+   "stars": 0
+  },
+  {
+   "name": "CONTEST_TIER_2",
+   "min_rank": 2,
+   "opponent": 6.6,
+   "money": 1500,
+   "fans": 1500,
+   "stars": 1
+  },
+  {
+   "name": "CONTEST_TIER_3",
+   "min_rank": 3,
+   "opponent": 7.6,
+   "money": 6000,
+   "fans": 8000,
+   "stars": 2
+  },
+  {
+   "name": "CONTEST_TIER_4",
+   "min_rank": 5,
+   "opponent": 8.3,
+   "money": 40000,
+   "fans": 60000,
+   "stars": 3
+  },
+  {
+   "name": "CONTEST_TIER_5",
+   "min_rank": 7,
+   "opponent": 8.9,
+   "money": 250000,
+   "fans": 400000,
+   "stars": 5
+  }
+ ],
+ "judges": [
+  "JUDGE_1",
+  "JUDGE_2",
+  "JUDGE_3"
+ ]
+}

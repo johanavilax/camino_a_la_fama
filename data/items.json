@@ -1,0 +1,1903 @@
+[
+ {
+  "id": "hair_long_brown",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_BROWN_NAME",
+  "style": "casual",
+  "price": 0,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#5b3a29",
+   "art": "pelo_largo"
+  }
+ },
+ {
+  "id": "hair_long_black",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_BLACK_NAME",
+  "style": "elegante",
+  "price": 300,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#1d1514",
+   "art": "pelo_largo_negro"
+  }
+ },
+ {
+  "id": "hair_bob_blonde",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BOB_BLONDE_NAME",
+  "style": "fiesta",
+  "price": 400,
+  "currency": "money",
+  "garment": {
+   "shape": "bob",
+   "color": "#e3bf6a"
+  }
+ },
+ {
+  "id": "hair_pony_brown",
+  "slot": "hair",
+  "name": "ITEM_HAIR_PONY_BROWN_NAME",
+  "style": "deportivo",
+  "price": 250,
+  "currency": "money",
+  "garment": {
+   "shape": "ponytail",
+   "color": "#5b3a29"
+  }
+ },
+ {
+  "id": "hair_pony_blonde",
+  "slot": "hair",
+  "name": "ITEM_HAIR_PONY_BLONDE_NAME",
+  "style": "playa",
+  "price": 350,
+  "currency": "money",
+  "garment": {
+   "shape": "ponytail",
+   "color": "#e3bf6a"
+  }
+ },
+ {
+  "id": "hair_bun_black",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BUN_BLACK_NAME",
+  "style": "elegante",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "bun",
+   "color": "#1d1514"
+  }
+ },
+ {
+  "id": "hair_curly_red",
+  "slot": "hair",
+  "name": "ITEM_HAIR_CURLY_RED_NAME",
+  "style": "playa",
+  "price": 500,
+  "currency": "money",
+  "garment": {
+   "shape": "curly",
+   "color": "#b8452a"
+  }
+ },
+ {
+  "id": "hair_long_pink",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_PINK_NAME",
+  "style": "fiesta",
+  "price": 3,
+  "currency": "stars",
+  "garment": {
+   "shape": "long",
+   "color": "#ff7eb6",
+   "art": "pelo_largo_rosa"
+  }
+ },
+ {
+  "id": "top_tshirt_white",
+  "slot": "top",
+  "name": "ITEM_TOP_TSHIRT_WHITE_NAME",
+  "style": "casual",
+  "price": 0,
+  "currency": "money",
+  "garment": {
+   "shape": "tshirt",
+   "color": "#f5f5f5",
+   "art": "camiseta_estrella",
+   "accent": "#e8b730"
+  }
+ },
+ {
+  "id": "top_tshirt_sport",
+  "slot": "top",
+  "name": "ITEM_TOP_TSHIRT_SPORT_NAME",
+  "style": "deportivo",
+  "price": 200,
+  "currency": "money",
+  "garment": {
+   "shape": "tshirt",
+   "color": "#3fa7ff",
+   "art": "top_deportivo"
+  }
+ },
+ {
+  "id": "top_tank_coral",
+  "slot": "top",
+  "name": "ITEM_TOP_TANK_CORAL_NAME",
+  "style": "playa",
+  "price": 150,
+  "currency": "money",
+  "garment": {
+   "shape": "tank",
+   "color": "#ff7f6e",
+   "art": "top_tirantes_coral"
+  }
+ },
+ {
+  "id": "top_crop_black",
+  "slot": "top",
+  "name": "ITEM_TOP_CROP_BLACK_NAME",
+  "style": "fiesta",
+  "price": 300,
+  "currency": "money",
+  "garment": {
+   "shape": "crop",
+   "color": "#26222b",
+   "art": "top_crop_negro"
+  }
+ },
+ {
+  "id": "top_blouse_silk",
+  "slot": "top",
+  "name": "ITEM_TOP_BLOUSE_SILK_NAME",
+  "style": "elegante",
+  "price": 500,
+  "currency": "money",
+  "garment": {
+   "shape": "blouse",
+   "color": "#f3e5d0",
+   "art": "top_blusa_seda"
+  }
+ },
+ {
+  "id": "top_jacket_pink",
+  "slot": "outer",
+  "name": "ITEM_TOP_JACKET_PINK_NAME",
+  "style": "elegante",
+  "price": 900,
+  "currency": "money",
+  "garment": {
+   "shape": "jacket",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "dress_beach",
+  "slot": "dress",
+  "name": "ITEM_DRESS_BEACH_NAME",
+  "style": "playa",
+  "price": 700,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#8fe3ff",
+   "art": "vestido_playa_flores"
+  }
+ },
+ {
+  "id": "dress_red",
+  "slot": "dress",
+  "name": "ITEM_DRESS_RED_NAME",
+  "style": "fiesta",
+  "price": 1200,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#d7263d",
+   "art": "vestido_coctel_rojo"
+  }
+ },
+ {
+  "id": "gown_black",
+  "slot": "dress",
+  "name": "ITEM_GOWN_BLACK_NAME",
+  "style": "elegante",
+  "price": 4000,
+  "currency": "money",
+  "garment": {
+   "shape": "gown",
+   "color": "#1f1a24",
+   "art": "vestido_gala_negro"
+  }
+ },
+ {
+  "id": "gown_gold",
+  "slot": "dress",
+  "name": "ITEM_GOWN_GOLD_NAME",
+  "style": "elegante",
+  "price": 5,
+  "currency": "stars",
+  "garment": {
+   "shape": "gown",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "bottom_jeans_blue",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_JEANS_BLUE_NAME",
+  "style": "casual",
+  "price": 0,
+  "currency": "money",
+  "garment": {
+   "shape": "jeans",
+   "color": "#1f8a8c",
+   "art": "jeans_turquesa"
+  }
+ },
+ {
+  "id": "bottom_leggings",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_LEGGINGS_NAME",
+  "style": "deportivo",
+  "price": 200,
+  "currency": "money",
+  "garment": {
+   "shape": "leggings",
+   "color": "#2a2a2a",
+   "art": "leggings_negros"
+  }
+ },
+ {
+  "id": "bottom_shorts_denim",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_SHORTS_DENIM_NAME",
+  "style": "playa",
+  "price": 250,
+  "currency": "money",
+  "garment": {
+   "shape": "shorts",
+   "color": "#6d8fc9",
+   "art": "shorts_mezclilla"
+  }
+ },
+ {
+  "id": "bottom_skirt_white",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_SKIRT_WHITE_NAME",
+  "style": "elegante",
+  "price": 400,
+  "currency": "money",
+  "garment": {
+   "shape": "skirt",
+   "color": "#fafafa",
+   "art": "falda_blanca"
+  }
+ },
+ {
+  "id": "bottom_mini_sequin",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_MINI_SEQUIN_NAME",
+  "style": "fiesta",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "mini",
+   "color": "#9b8cff",
+   "art": "mini_lentejuelas"
+  }
+ },
+ {
+  "id": "shoes_sneakers_white",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_SNEAKERS_WHITE_NAME",
+  "style": "casual",
+  "price": 0,
+  "currency": "money",
+  "garment": {
+   "shape": "sneakers",
+   "color": "#ffffff",
+   "art": "tenis_blancos"
+  }
+ },
+ {
+  "id": "shoes_running",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_RUNNING_NAME",
+  "style": "deportivo",
+  "price": 300,
+  "currency": "money",
+  "garment": {
+   "shape": "sneakers",
+   "color": "#ff5c8a"
+  }
+ },
+ {
+  "id": "shoes_sandals",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_SANDALS_NAME",
+  "style": "playa",
+  "price": 150,
+  "currency": "money",
+  "garment": {
+   "shape": "sandals",
+   "color": "#c98a5a",
+   "art": "sandalias"
+  }
+ },
+ {
+  "id": "shoes_heels_black",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_HEELS_BLACK_NAME",
+  "style": "elegante",
+  "price": 500,
+  "currency": "money",
+  "garment": {
+   "shape": "heels",
+   "color": "#16131a",
+   "art": "tacones_negros"
+  }
+ },
+ {
+  "id": "shoes_heels_gold",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_HEELS_GOLD_NAME",
+  "style": "fiesta",
+  "price": 800,
+  "currency": "money",
+  "garment": {
+   "shape": "heels",
+   "color": "#e7b84a",
+   "art": "tacones_dorados"
+  }
+ },
+ {
+  "id": "shoes_boots",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_BOOTS_NAME",
+  "style": "fiesta",
+  "price": 900,
+  "currency": "money",
+  "garment": {
+   "shape": "boots",
+   "color": "#5a3525"
+  }
+ },
+ {
+  "id": "acc_sunglasses",
+  "slot": "glasses",
+  "name": "ITEM_ACC_SUNGLASSES_NAME",
+  "style": "playa",
+  "price": 300,
+  "currency": "money",
+  "garment": {
+   "shape": "sunglasses",
+   "color": "#15121a"
+  }
+ },
+ {
+  "id": "acc_hat_sun",
+  "slot": "hat",
+  "name": "ITEM_ACC_HAT_SUN_NAME",
+  "style": "playa",
+  "price": 350,
+  "currency": "money",
+  "garment": {
+   "shape": "hat",
+   "color": "#e9d3a0"
+  }
+ },
+ {
+  "id": "acc_earrings_pearl",
+  "slot": "earrings",
+  "name": "ITEM_ACC_EARRINGS_PEARL_NAME",
+  "style": "elegante",
+  "price": 400,
+  "currency": "money",
+  "garment": {
+   "shape": "earrings",
+   "color": "#fffdf5"
+  }
+ },
+ {
+  "id": "acc_bag_pink",
+  "slot": "bag",
+  "name": "ITEM_ACC_BAG_PINK_NAME",
+  "style": "fiesta",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "bag",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "acc_necklace_gold",
+  "slot": "necklace",
+  "name": "ITEM_ACC_NECKLACE_GOLD_NAME",
+  "style": "elegante",
+  "price": 700,
+  "currency": "money",
+  "garment": {
+   "shape": "necklace",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "hair_long_caramel",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_CARAMEL_NAME",
+  "style": "casual",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#a8652e",
+   "art": "pelo_largo_caramelo"
+  }
+ },
+ {
+  "id": "hair_curly_black",
+  "slot": "hair",
+  "name": "ITEM_HAIR_CURLY_BLACK_NAME",
+  "style": "fiesta",
+  "price": 6000,
+  "currency": "money",
+  "garment": {
+   "shape": "curly",
+   "color": "#1d1514"
+  }
+ },
+ {
+  "id": "hair_bob_silver",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BOB_SILVER_NAME",
+  "style": "fiesta",
+  "price": 25000,
+  "currency": "money",
+  "garment": {
+   "shape": "bob",
+   "color": "#c9c6d6"
+  }
+ },
+ {
+  "id": "hair_bun_blonde",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BUN_BLONDE_NAME",
+  "style": "elegante",
+  "price": 40000,
+  "currency": "money",
+  "garment": {
+   "shape": "bun",
+   "color": "#e3bf6a"
+  }
+ },
+ {
+  "id": "hair_pony_lilac",
+  "slot": "hair",
+  "name": "ITEM_HAIR_PONY_LILAC_NAME",
+  "style": "deportivo",
+  "price": 8,
+  "currency": "stars",
+  "garment": {
+   "shape": "ponytail",
+   "color": "#b79cff"
+  }
+ },
+ {
+  "id": "top_tank_turquoise",
+  "slot": "top",
+  "name": "ITEM_TOP_TANK_TURQUOISE_NAME",
+  "style": "playa",
+  "price": 2500,
+  "currency": "money",
+  "garment": {
+   "shape": "tank",
+   "color": "#1fc4c9",
+   "art": "top_tirantes_turquesa"
+  }
+ },
+ {
+  "id": "top_crop_gold",
+  "slot": "top",
+  "name": "ITEM_TOP_CROP_GOLD_NAME",
+  "style": "fiesta",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "crop",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "top_blouse_black",
+  "slot": "top",
+  "name": "ITEM_TOP_BLOUSE_BLACK_NAME",
+  "style": "elegante",
+  "price": 12000,
+  "currency": "money",
+  "garment": {
+   "shape": "blouse",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "top_jacket_white",
+  "slot": "outer",
+  "name": "ITEM_TOP_JACKET_WHITE_NAME",
+  "style": "elegante",
+  "price": 30000,
+  "currency": "money",
+  "garment": {
+   "shape": "jacket",
+   "color": "#f7f4ef"
+  }
+ },
+ {
+  "id": "top_tshirt_neon",
+  "slot": "top",
+  "name": "ITEM_TOP_TSHIRT_NEON_NAME",
+  "style": "deportivo",
+  "price": 5000,
+  "currency": "money",
+  "garment": {
+   "shape": "tshirt",
+   "color": "#c6ff3d"
+  }
+ },
+ {
+  "id": "dress_tropical",
+  "slot": "dress",
+  "name": "ITEM_DRESS_TROPICAL_NAME",
+  "style": "playa",
+  "price": 8000,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#ff8a3d"
+  }
+ },
+ {
+  "id": "dress_silver",
+  "slot": "dress",
+  "name": "ITEM_DRESS_SILVER_NAME",
+  "style": "fiesta",
+  "price": 45000,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#c9c6d6"
+  }
+ },
+ {
+  "id": "dress_navy",
+  "slot": "dress",
+  "name": "ITEM_DRESS_NAVY_NAME",
+  "style": "elegante",
+  "price": 70000,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#24306e",
+   "art": "vestido_azul"
+  }
+ },
+ {
+  "id": "dress_sequin_pink",
+  "slot": "dress",
+  "name": "ITEM_DRESS_SEQUIN_PINK_NAME",
+  "style": "fiesta",
+  "price": 45000,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#f2a7b8",
+   "accent": "#e8b730",
+   "art": "vestido_rosa"
+  }
+ },
+ {
+  "id": "gown_red_gold",
+  "slot": "dress",
+  "name": "ITEM_GOWN_RED_GOLD_NAME",
+  "style": "elegante",
+  "price": 5,
+  "currency": "stars",
+  "garment": {
+   "shape": "gown",
+   "color": "#c4161c",
+   "accent": "#e8b730",
+   "art": "vestido_rojo"
+  }
+ },
+ {
+  "id": "gown_emerald",
+  "slot": "dress",
+  "name": "ITEM_GOWN_EMERALD_NAME",
+  "style": "elegante",
+  "price": 150000,
+  "currency": "money",
+  "garment": {
+   "shape": "gown",
+   "color": "#1f9d6b"
+  }
+ },
+ {
+  "id": "gown_rose",
+  "slot": "dress",
+  "name": "ITEM_GOWN_ROSE_NAME",
+  "style": "elegante",
+  "price": 400000,
+  "currency": "money",
+  "garment": {
+   "shape": "gown",
+   "color": "#ff8fbf"
+  }
+ },
+ {
+  "id": "gown_white",
+  "slot": "dress",
+  "name": "ITEM_GOWN_WHITE_NAME",
+  "style": "elegante",
+  "price": 25,
+  "currency": "stars",
+  "garment": {
+   "shape": "gown",
+   "color": "#fbfbff"
+  }
+ },
+ {
+  "id": "bottom_jeans_white",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_JEANS_WHITE_NAME",
+  "style": "casual",
+  "price": 3500,
+  "currency": "money",
+  "garment": {
+   "shape": "jeans",
+   "color": "#f2f2f2",
+   "art": "jeans_blancos"
+  }
+ },
+ {
+  "id": "bottom_skirt_black",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_SKIRT_BLACK_NAME",
+  "style": "elegante",
+  "price": 15000,
+  "currency": "money",
+  "garment": {
+   "shape": "skirt",
+   "color": "#1f1a24",
+   "art": "falda_negra"
+  }
+ },
+ {
+  "id": "bottom_mini_gold",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_MINI_GOLD_NAME",
+  "style": "fiesta",
+  "price": 20000,
+  "currency": "money",
+  "garment": {
+   "shape": "mini",
+   "color": "#e7b84a",
+   "art": "mini_dorada"
+  }
+ },
+ {
+  "id": "bottom_shorts_white",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_SHORTS_WHITE_NAME",
+  "style": "playa",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "shorts",
+   "color": "#f7f4ef",
+   "art": "shorts_blancos"
+  }
+ },
+ {
+  "id": "bottom_leggings_pink",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_LEGGINGS_PINK_NAME",
+  "style": "deportivo",
+  "price": 4000,
+  "currency": "money",
+  "garment": {
+   "shape": "leggings",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "shoes_heels_red",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_HEELS_RED_NAME",
+  "style": "fiesta",
+  "price": 18000,
+  "currency": "money",
+  "garment": {
+   "shape": "heels",
+   "color": "#d7263d",
+   "art": "tacones_rojos"
+  }
+ },
+ {
+  "id": "shoes_heels_silver",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_HEELS_SILVER_NAME",
+  "style": "elegante",
+  "price": 60000,
+  "currency": "money",
+  "garment": {
+   "shape": "heels",
+   "color": "#c9c6d6",
+   "art": "tacones_plateados"
+  }
+ },
+ {
+  "id": "shoes_boots_white",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_BOOTS_WHITE_NAME",
+  "style": "fiesta",
+  "price": 35000,
+  "currency": "money",
+  "garment": {
+   "shape": "boots",
+   "color": "#f7f4ef"
+  }
+ },
+ {
+  "id": "shoes_sandals_gold",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_SANDALS_GOLD_NAME",
+  "style": "playa",
+  "price": 6000,
+  "currency": "money",
+  "garment": {
+   "shape": "sandals",
+   "color": "#e7b84a",
+   "art": "sandalias_doradas"
+  }
+ },
+ {
+  "id": "acc_sunglasses_pink",
+  "slot": "glasses",
+  "name": "ITEM_ACC_SUNGLASSES_PINK_NAME",
+  "style": "fiesta",
+  "price": 7000,
+  "currency": "money",
+  "garment": {
+   "shape": "sunglasses",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "acc_necklace_diamond",
+  "slot": "necklace",
+  "name": "ITEM_ACC_NECKLACE_DIAMOND_NAME",
+  "style": "elegante",
+  "price": 250000,
+  "currency": "money",
+  "garment": {
+   "shape": "necklace",
+   "color": "#e8f6ff"
+  }
+ },
+ {
+  "id": "acc_bag_gold",
+  "slot": "bag",
+  "name": "ITEM_ACC_BAG_GOLD_NAME",
+  "style": "elegante",
+  "price": 50000,
+  "currency": "money",
+  "garment": {
+   "shape": "bag",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_hat_black",
+  "slot": "hat",
+  "name": "ITEM_ACC_HAT_BLACK_NAME",
+  "style": "elegante",
+  "price": 22000,
+  "currency": "money",
+  "garment": {
+   "shape": "hat",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_earrings_gold",
+  "slot": "earrings",
+  "name": "ITEM_ACC_EARRINGS_GOLD_NAME",
+  "style": "fiesta",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "earrings",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "top_offshoulder_white",
+  "slot": "top",
+  "name": "ITEM_TOP_OFFSHOULDER_WHITE_NAME",
+  "style": "playa",
+  "price": 900,
+  "currency": "money",
+  "garment": {
+   "shape": "offshoulder",
+   "color": "#fbf6ef",
+   "art": "top_hombros_blanco"
+  }
+ },
+ {
+  "id": "top_offshoulder_red",
+  "slot": "top",
+  "name": "ITEM_TOP_OFFSHOULDER_RED_NAME",
+  "style": "fiesta",
+  "price": 14000,
+  "currency": "money",
+  "garment": {
+   "shape": "offshoulder",
+   "color": "#d7263d",
+   "art": "top_hombros_rojo"
+  }
+ },
+ {
+  "id": "top_corset_black",
+  "slot": "top",
+  "name": "ITEM_TOP_CORSET_BLACK_NAME",
+  "style": "fiesta",
+  "price": 2200,
+  "currency": "money",
+  "garment": {
+   "shape": "corset",
+   "color": "#1f1a24",
+   "art": "top_corset_negro"
+  }
+ },
+ {
+  "id": "top_corset_pink",
+  "slot": "top",
+  "name": "ITEM_TOP_CORSET_PINK_NAME",
+  "style": "fiesta",
+  "price": 28000,
+  "currency": "money",
+  "garment": {
+   "shape": "corset",
+   "color": "#ff8fbf"
+  }
+ },
+ {
+  "id": "top_sweater_cream",
+  "slot": "top",
+  "name": "ITEM_TOP_SWEATER_CREAM_NAME",
+  "style": "casual",
+  "price": 1200,
+  "currency": "money",
+  "garment": {
+   "shape": "sweater",
+   "color": "#efe3cf",
+   "art": "top_sueter_crema"
+  }
+ },
+ {
+  "id": "top_sweater_lilac",
+  "slot": "top",
+  "name": "ITEM_TOP_SWEATER_LILAC_NAME",
+  "style": "casual",
+  "price": 11000,
+  "currency": "money",
+  "garment": {
+   "shape": "sweater",
+   "color": "#c7b2ff",
+   "art": "top_sueter_lila"
+  }
+ },
+ {
+  "id": "top_halter_gold",
+  "slot": "top",
+  "name": "ITEM_TOP_HALTER_GOLD_NAME",
+  "style": "elegante",
+  "price": 16000,
+  "currency": "money",
+  "garment": {
+   "shape": "halter",
+   "color": "#e7b84a",
+   "art": "top_halter_dorado"
+  }
+ },
+ {
+  "id": "top_halter_turq",
+  "slot": "top",
+  "name": "ITEM_TOP_HALTER_TURQ_NAME",
+  "style": "playa",
+  "price": 4500,
+  "currency": "money",
+  "garment": {
+   "shape": "halter",
+   "color": "#1fc4c9",
+   "art": "top_halter_turquesa"
+  }
+ },
+ {
+  "id": "top_tank_sport",
+  "slot": "top",
+  "name": "ITEM_TOP_TANK_SPORT_NAME",
+  "style": "deportivo",
+  "price": 1800,
+  "currency": "money",
+  "garment": {
+   "shape": "tank",
+   "color": "#2fbf71",
+   "art": "top_tirantes_verde"
+  }
+ },
+ {
+  "id": "bottom_wide_white",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_WIDE_WHITE_NAME",
+  "style": "elegante",
+  "price": 6500,
+  "currency": "money",
+  "garment": {
+   "shape": "wide",
+   "color": "#f5f1ea",
+   "art": "palazzo_blanco"
+  }
+ },
+ {
+  "id": "bottom_wide_black",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_WIDE_BLACK_NAME",
+  "style": "elegante",
+  "price": 32000,
+  "currency": "money",
+  "garment": {
+   "shape": "wide",
+   "color": "#1f1a24",
+   "art": "palazzo_negro"
+  }
+ },
+ {
+  "id": "bottom_pencil_black",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_PENCIL_BLACK_NAME",
+  "style": "elegante",
+  "price": 2600,
+  "currency": "money",
+  "garment": {
+   "shape": "pencil",
+   "color": "#26222b",
+   "art": "falda_lapiz_negra"
+  }
+ },
+ {
+  "id": "bottom_pencil_red",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_PENCIL_RED_NAME",
+  "style": "fiesta",
+  "price": 19000,
+  "currency": "money",
+  "garment": {
+   "shape": "pencil",
+   "color": "#b51f3a"
+  }
+ },
+ {
+  "id": "bottom_pleated_pink",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_PLEATED_PINK_NAME",
+  "style": "deportivo",
+  "price": 1600,
+  "currency": "money",
+  "garment": {
+   "shape": "pleated",
+   "color": "#ff9ec7",
+   "art": "falda_plisada_rosa"
+  }
+ },
+ {
+  "id": "bottom_pleated_plaid",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_PLEATED_PLAID_NAME",
+  "style": "casual",
+  "price": 7000,
+  "currency": "money",
+  "garment": {
+   "shape": "pleated",
+   "color": "#8a5a8f",
+   "art": "falda_plisada_lila"
+  }
+ },
+ {
+  "id": "bottom_cargo_olive",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_CARGO_OLIVE_NAME",
+  "style": "casual",
+  "price": 2400,
+  "currency": "money",
+  "garment": {
+   "shape": "cargo",
+   "color": "#6b6a3f",
+   "art": "cargo_oliva"
+  }
+ },
+ {
+  "id": "bottom_cargo_sand",
+  "slot": "bottom",
+  "name": "ITEM_BOTTOM_CARGO_SAND_NAME",
+  "style": "deportivo",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "cargo",
+   "color": "#cdb48a",
+   "art": "cargo_arena"
+  }
+ },
+ {
+  "id": "dress_slip_champagne",
+  "slot": "dress",
+  "name": "ITEM_DRESS_SLIP_CHAMPAGNE_NAME",
+  "style": "elegante",
+  "price": 9500,
+  "currency": "money",
+  "garment": {
+   "shape": "slip",
+   "color": "#ecd3b0",
+   "art": "vestido_satin_champan"
+  }
+ },
+ {
+  "id": "dress_slip_lilac",
+  "slot": "dress",
+  "name": "ITEM_DRESS_SLIP_LILAC_NAME",
+  "style": "fiesta",
+  "price": 26000,
+  "currency": "money",
+  "garment": {
+   "shape": "slip",
+   "color": "#b79cff",
+   "art": "vestido_satin_lila"
+  }
+ },
+ {
+  "id": "dress_bodycon_black",
+  "slot": "dress",
+  "name": "ITEM_DRESS_BODYCON_BLACK_NAME",
+  "style": "fiesta",
+  "price": 3500,
+  "currency": "money",
+  "garment": {
+   "shape": "bodycon",
+   "color": "#1f1a24",
+   "art": "vestido_ajustado_negro"
+  }
+ },
+ {
+  "id": "dress_bodycon_hot",
+  "slot": "dress",
+  "name": "ITEM_DRESS_BODYCON_HOT_NAME",
+  "style": "fiesta",
+  "price": 38000,
+  "currency": "money",
+  "garment": {
+   "shape": "bodycon",
+   "color": "#ff3d8b",
+   "art": "vestido_ajustado_fucsia"
+  }
+ },
+ {
+  "id": "dress_bodycon_white",
+  "slot": "dress",
+  "name": "ITEM_DRESS_BODYCON_WHITE_NAME",
+  "style": "playa",
+  "price": 12000,
+  "currency": "money",
+  "garment": {
+   "shape": "bodycon",
+   "color": "#fbfbff",
+   "art": "vestido_ajustado_blanco"
+  }
+ },
+ {
+  "id": "gown_mermaid_red",
+  "slot": "dress",
+  "name": "ITEM_GOWN_MERMAID_RED_NAME",
+  "style": "elegante",
+  "price": 90000,
+  "currency": "money",
+  "garment": {
+   "shape": "mermaid",
+   "color": "#c41e3a"
+  }
+ },
+ {
+  "id": "gown_mermaid_silver",
+  "slot": "dress",
+  "name": "ITEM_GOWN_MERMAID_SILVER_NAME",
+  "style": "elegante",
+  "price": 12,
+  "currency": "stars",
+  "garment": {
+   "shape": "mermaid",
+   "color": "#d9d6e6",
+   "art": "vestido_sirena_plata"
+  }
+ },
+ {
+  "id": "outer_leather_black",
+  "slot": "outer",
+  "name": "ITEM_OUTER_LEATHER_BLACK_NAME",
+  "style": "fiesta",
+  "price": 3800,
+  "currency": "money",
+  "garment": {
+   "shape": "leather",
+   "color": "#1c1a20"
+  }
+ },
+ {
+  "id": "outer_leather_wine",
+  "slot": "outer",
+  "name": "ITEM_OUTER_LEATHER_WINE_NAME",
+  "style": "fiesta",
+  "price": 24000,
+  "currency": "money",
+  "garment": {
+   "shape": "leather",
+   "color": "#6b1f33"
+  }
+ },
+ {
+  "id": "outer_denim_blue",
+  "slot": "outer",
+  "name": "ITEM_OUTER_DENIM_BLUE_NAME",
+  "style": "casual",
+  "price": 1500,
+  "currency": "money",
+  "garment": {
+   "shape": "denim",
+   "color": "#6d8fc9"
+  }
+ },
+ {
+  "id": "outer_denim_white",
+  "slot": "outer",
+  "name": "ITEM_OUTER_DENIM_WHITE_NAME",
+  "style": "playa",
+  "price": 8500,
+  "currency": "money",
+  "garment": {
+   "shape": "denim",
+   "color": "#f2f2f2"
+  }
+ },
+ {
+  "id": "outer_coat_camel",
+  "slot": "outer",
+  "name": "ITEM_OUTER_COAT_CAMEL_NAME",
+  "style": "elegante",
+  "price": 20000,
+  "currency": "money",
+  "garment": {
+   "shape": "coat",
+   "color": "#c19a6b"
+  }
+ },
+ {
+  "id": "outer_coat_black",
+  "slot": "outer",
+  "name": "ITEM_OUTER_COAT_BLACK_NAME",
+  "style": "elegante",
+  "price": 65000,
+  "currency": "money",
+  "garment": {
+   "shape": "coat",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "outer_fur_white",
+  "slot": "outer",
+  "name": "ITEM_OUTER_FUR_WHITE_NAME",
+  "style": "elegante",
+  "price": 120000,
+  "currency": "money",
+  "garment": {
+   "shape": "fur",
+   "color": "#f7f4ef"
+  }
+ },
+ {
+  "id": "outer_fur_pink",
+  "slot": "outer",
+  "name": "ITEM_OUTER_FUR_PINK_NAME",
+  "style": "fiesta",
+  "price": 15,
+  "currency": "stars",
+  "garment": {
+   "shape": "fur",
+   "color": "#ffb3d1"
+  }
+ },
+ {
+  "id": "outer_track_pink",
+  "slot": "outer",
+  "name": "ITEM_OUTER_TRACK_PINK_NAME",
+  "style": "deportivo",
+  "price": 2000,
+  "currency": "money",
+  "garment": {
+   "shape": "track",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "outer_track_navy",
+  "slot": "outer",
+  "name": "ITEM_OUTER_TRACK_NAVY_NAME",
+  "style": "deportivo",
+  "price": 10000,
+  "currency": "money",
+  "garment": {
+   "shape": "track",
+   "color": "#2c3e66"
+  }
+ },
+ {
+  "id": "shoes_platforms_black",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_PLATFORMS_BLACK_NAME",
+  "style": "fiesta",
+  "price": 4200,
+  "currency": "money",
+  "garment": {
+   "shape": "platforms",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "shoes_platforms_pink",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_PLATFORMS_PINK_NAME",
+  "style": "fiesta",
+  "price": 27000,
+  "currency": "money",
+  "garment": {
+   "shape": "platforms",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "shoes_flats_nude",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_FLATS_NUDE_NAME",
+  "style": "casual",
+  "price": 900,
+  "currency": "money",
+  "garment": {
+   "shape": "flats",
+   "color": "#e8c4a8"
+  }
+ },
+ {
+  "id": "shoes_flats_red",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_FLATS_RED_NAME",
+  "style": "elegante",
+  "price": 7500,
+  "currency": "money",
+  "garment": {
+   "shape": "flats",
+   "color": "#c41e3a"
+  }
+ },
+ {
+  "id": "shoes_strappy_gold",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_STRAPPY_GOLD_NAME",
+  "style": "elegante",
+  "price": 42000,
+  "currency": "money",
+  "garment": {
+   "shape": "strappy",
+   "color": "#e7b84a",
+   "art": "sandalias_tacon_doradas"
+  }
+ },
+ {
+  "id": "shoes_strappy_silver",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_STRAPPY_SILVER_NAME",
+  "style": "fiesta",
+  "price": 11000,
+  "currency": "money",
+  "garment": {
+   "shape": "strappy",
+   "color": "#d9d6e6",
+   "art": "sandalias_tacon_plateadas"
+  }
+ },
+ {
+  "id": "shoes_kneeboots_black",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_KNEEBOOTS_BLACK_NAME",
+  "style": "fiesta",
+  "price": 16000,
+  "currency": "money",
+  "garment": {
+   "shape": "kneeboots",
+   "color": "#1f1a24",
+   "art": "botas_negras"
+  }
+ },
+ {
+  "id": "shoes_kneeboots_white",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_KNEEBOOTS_WHITE_NAME",
+  "style": "fiesta",
+  "price": 55000,
+  "currency": "money",
+  "garment": {
+   "shape": "kneeboots",
+   "color": "#f7f4ef"
+  }
+ },
+ {
+  "id": "shoes_sneakers_platform",
+  "slot": "shoes",
+  "name": "ITEM_SHOES_SNEAKERS_PLATFORM_NAME",
+  "style": "deportivo",
+  "price": 3200,
+  "currency": "money",
+  "garment": {
+   "shape": "sneakers",
+   "color": "#c7b2ff"
+  }
+ },
+ {
+  "id": "acc_hoops_gold",
+  "slot": "earrings",
+  "name": "ITEM_ACC_HOOPS_GOLD_NAME",
+  "style": "fiesta",
+  "price": 1200,
+  "currency": "money",
+  "garment": {
+   "shape": "hoops",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_hoops_silver",
+  "slot": "earrings",
+  "name": "ITEM_ACC_HOOPS_SILVER_NAME",
+  "style": "casual",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "hoops",
+   "color": "#d9d6e6"
+  }
+ },
+ {
+  "id": "acc_studs_diamond",
+  "slot": "earrings",
+  "name": "ITEM_ACC_STUDS_DIAMOND_NAME",
+  "style": "elegante",
+  "price": 30000,
+  "currency": "money",
+  "garment": {
+   "shape": "studs",
+   "color": "#e8f6ff"
+  }
+ },
+ {
+  "id": "acc_studs_pink",
+  "slot": "earrings",
+  "name": "ITEM_ACC_STUDS_PINK_NAME",
+  "style": "deportivo",
+  "price": 500,
+  "currency": "money",
+  "garment": {
+   "shape": "studs",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "acc_choker_black",
+  "slot": "necklace",
+  "name": "ITEM_ACC_CHOKER_BLACK_NAME",
+  "style": "fiesta",
+  "price": 800,
+  "currency": "money",
+  "garment": {
+   "shape": "choker",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_choker_gold",
+  "slot": "necklace",
+  "name": "ITEM_ACC_CHOKER_GOLD_NAME",
+  "style": "elegante",
+  "price": 14000,
+  "currency": "money",
+  "garment": {
+   "shape": "choker",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_pearls",
+  "slot": "necklace",
+  "name": "ITEM_ACC_PEARLS_NAME",
+  "style": "elegante",
+  "price": 45000,
+  "currency": "money",
+  "garment": {
+   "shape": "pearls",
+   "color": "#fffdf5"
+  }
+ },
+ {
+  "id": "acc_shell_necklace",
+  "slot": "necklace",
+  "name": "ITEM_ACC_SHELL_NECKLACE_NAME",
+  "style": "playa",
+  "price": 700,
+  "currency": "money",
+  "garment": {
+   "shape": "pearls",
+   "color": "#f2d6b8"
+  }
+ },
+ {
+  "id": "acc_cateye_black",
+  "slot": "glasses",
+  "name": "ITEM_ACC_CATEYE_BLACK_NAME",
+  "style": "fiesta",
+  "price": 2500,
+  "currency": "money",
+  "garment": {
+   "shape": "cateye",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_cateye_white",
+  "slot": "glasses",
+  "name": "ITEM_ACC_CATEYE_WHITE_NAME",
+  "style": "playa",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "cateye",
+   "color": "#fbfbff"
+  }
+ },
+ {
+  "id": "acc_round_gold",
+  "slot": "glasses",
+  "name": "ITEM_ACC_ROUND_GOLD_NAME",
+  "style": "casual",
+  "price": 1400,
+  "currency": "money",
+  "garment": {
+   "shape": "round",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_sport_shades",
+  "slot": "glasses",
+  "name": "ITEM_ACC_SPORT_SHADES_NAME",
+  "style": "deportivo",
+  "price": 2000,
+  "currency": "money",
+  "garment": {
+   "shape": "sunglasses",
+   "color": "#3fa7ff"
+  }
+ },
+ {
+  "id": "acc_beret_red",
+  "slot": "hat",
+  "name": "ITEM_ACC_BERET_RED_NAME",
+  "style": "elegante",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "beret",
+   "color": "#c41e3a"
+  }
+ },
+ {
+  "id": "acc_beret_black",
+  "slot": "hat",
+  "name": "ITEM_ACC_BERET_BLACK_NAME",
+  "style": "casual",
+  "price": 1000,
+  "currency": "money",
+  "garment": {
+   "shape": "beret",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_cap_white",
+  "slot": "hat",
+  "name": "ITEM_ACC_CAP_WHITE_NAME",
+  "style": "deportivo",
+  "price": 700,
+  "currency": "money",
+  "garment": {
+   "shape": "cap",
+   "color": "#ffffff"
+  }
+ },
+ {
+  "id": "acc_cap_pink",
+  "slot": "hat",
+  "name": "ITEM_ACC_CAP_PINK_NAME",
+  "style": "deportivo",
+  "price": 6000,
+  "currency": "money",
+  "garment": {
+   "shape": "cap",
+   "color": "#ff6fa8"
+  }
+ },
+ {
+  "id": "acc_tiara",
+  "slot": "hat",
+  "name": "ITEM_ACC_TIARA_NAME",
+  "style": "fiesta",
+  "price": 20,
+  "currency": "stars",
+  "garment": {
+   "shape": "tiara",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_clutch_silver",
+  "slot": "bag",
+  "name": "ITEM_ACC_CLUTCH_SILVER_NAME",
+  "style": "fiesta",
+  "price": 5000,
+  "currency": "money",
+  "garment": {
+   "shape": "clutch",
+   "color": "#d9d6e6"
+  }
+ },
+ {
+  "id": "acc_clutch_black",
+  "slot": "bag",
+  "name": "ITEM_ACC_CLUTCH_BLACK_NAME",
+  "style": "elegante",
+  "price": 16000,
+  "currency": "money",
+  "garment": {
+   "shape": "clutch",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_tote_straw",
+  "slot": "bag",
+  "name": "ITEM_ACC_TOTE_STRAW_NAME",
+  "style": "playa",
+  "price": 1100,
+  "currency": "money",
+  "garment": {
+   "shape": "tote",
+   "color": "#e3c27a"
+  }
+ },
+ {
+  "id": "acc_tote_brown",
+  "slot": "bag",
+  "name": "ITEM_ACC_TOTE_BROWN_NAME",
+  "style": "casual",
+  "price": 2800,
+  "currency": "money",
+  "garment": {
+   "shape": "tote",
+   "color": "#8a5a3c"
+  }
+ },
+ {
+  "id": "acc_bag_sport",
+  "slot": "bag",
+  "name": "ITEM_ACC_BAG_SPORT_NAME",
+  "style": "deportivo",
+  "price": 1500,
+  "currency": "money",
+  "garment": {
+   "shape": "bag",
+   "color": "#2fbf71"
+  }
+ },
+ {
+  "id": "acc_bracelet_gold",
+  "slot": "wrist",
+  "name": "ITEM_ACC_BRACELET_GOLD_NAME",
+  "style": "elegante",
+  "price": 4000,
+  "currency": "money",
+  "garment": {
+   "shape": "bracelet",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_bracelet_beads",
+  "slot": "wrist",
+  "name": "ITEM_ACC_BRACELET_BEADS_NAME",
+  "style": "playa",
+  "price": 400,
+  "currency": "money",
+  "garment": {
+   "shape": "bangles",
+   "color": "#ff8a3d"
+  }
+ },
+ {
+  "id": "acc_bangles_gold",
+  "slot": "wrist",
+  "name": "ITEM_ACC_BANGLES_GOLD_NAME",
+  "style": "fiesta",
+  "price": 12000,
+  "currency": "money",
+  "garment": {
+   "shape": "bangles",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_watch_silver",
+  "slot": "wrist",
+  "name": "ITEM_ACC_WATCH_SILVER_NAME",
+  "style": "casual",
+  "price": 2200,
+  "currency": "money",
+  "garment": {
+   "shape": "watch",
+   "color": "#d9d6e6"
+  }
+ },
+ {
+  "id": "acc_watch_sport",
+  "slot": "wrist",
+  "name": "ITEM_ACC_WATCH_SPORT_NAME",
+  "style": "deportivo",
+  "price": 1300,
+  "currency": "money",
+  "garment": {
+   "shape": "watch",
+   "color": "#25202e"
+  }
+ },
+ {
+  "id": "acc_watch_gold",
+  "slot": "wrist",
+  "name": "ITEM_ACC_WATCH_GOLD_NAME",
+  "style": "elegante",
+  "price": 80000,
+  "currency": "money",
+  "garment": {
+   "shape": "watch",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_belt_black",
+  "slot": "belt",
+  "name": "ITEM_ACC_BELT_BLACK_NAME",
+  "style": "casual",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "belt",
+   "color": "#1f1a24"
+  }
+ },
+ {
+  "id": "acc_belt_gold",
+  "slot": "belt",
+  "name": "ITEM_ACC_BELT_GOLD_NAME",
+  "style": "elegante",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "belt",
+   "color": "#e7b84a"
+  }
+ },
+ {
+  "id": "acc_chain_belt",
+  "slot": "belt",
+  "name": "ITEM_ACC_CHAIN_BELT_NAME",
+  "style": "fiesta",
+  "price": 6000,
+  "currency": "money",
+  "garment": {
+   "shape": "chain",
+   "color": "#d9d6e6"
+  }
+ },
+ {
+  "id": "acc_belt_white",
+  "slot": "belt",
+  "name": "ITEM_ACC_BELT_WHITE_NAME",
+  "style": "playa",
+  "price": 1800,
+  "currency": "money",
+  "garment": {
+   "shape": "belt",
+   "color": "#f7f4ef"
+  }
+ },
+ {
+  "id": "hair_afro_black",
+  "slot": "hair",
+  "name": "ITEM_HAIR_AFRO_BLACK_NAME",
+  "style": "casual",
+  "price": 450,
+  "currency": "money",
+  "garment": {
+   "shape": "afro",
+   "color": "#1d1514"
+  }
+ },
+ {
+  "id": "hair_pixie_brown",
+  "slot": "hair",
+  "name": "ITEM_HAIR_PIXIE_BROWN_NAME",
+  "style": "deportivo",
+  "price": 400,
+  "currency": "money",
+  "garment": {
+   "shape": "pixie",
+   "color": "#5b3a29"
+  }
+ },
+ {
+  "id": "hair_twintails_pink",
+  "slot": "hair",
+  "name": "ITEM_HAIR_TWINTAILS_PINK_NAME",
+  "style": "fiesta",
+  "price": 8,
+  "currency": "stars",
+  "garment": {
+   "shape": "twintails",
+   "color": "#ff8fc4"
+  }
+ },
+ {
+  "id": "hair_beehive_blonde",
+  "slot": "hair",
+  "name": "ITEM_HAIR_BEEHIVE_BLONDE_NAME",
+  "style": "elegante",
+  "price": 10,
+  "currency": "stars",
+  "garment": {
+   "shape": "beehive",
+   "color": "#e3bf6a"
+  }
+ },
+ {
+  "id": "hair_waves_caramel",
+  "slot": "hair",
+  "name": "ITEM_HAIR_WAVES_CARAMEL_NAME",
+  "style": "elegante",
+  "price": 600,
+  "currency": "money",
+  "garment": {
+   "shape": "waves",
+   "color": "#a0673a"
+  }
+ },
+ {
+  "id": "dress_wedding_white",
+  "slot": "dress",
+  "name": "ITEM_DRESS_WEDDING_WHITE_NAME",
+  "style": "elegante",
+  "price": 9000,
+  "currency": "money",
+  "garment": {
+   "shape": "gown",
+   "color": "#fbf8f2"
+  }
+ },
+ {
+  "id": "evt_gown_stars",
+  "slot": "dress",
+  "name": "ITEM_EVT_GOWN_STARS_NAME",
+  "style": "fiesta",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "mermaid",
+   "color": "#ffc94d"
+  }
+ },
+ {
+  "id": "evt_glasses_sun",
+  "slot": "glasses",
+  "name": "ITEM_EVT_GLASSES_SUN_NAME",
+  "style": "playa",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "cateye",
+   "color": "#ff4f9a"
+  }
+ },
+ {
+  "id": "evt_necklace_heart",
+  "slot": "necklace",
+  "name": "ITEM_EVT_NECKLACE_HEART_NAME",
+  "style": "elegante",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "pearls",
+   "color": "#ffd0e6"
+  }
+ },
+ {
+  "id": "evt_tiara_star",
+  "slot": "hat",
+  "name": "ITEM_EVT_TIARA_STAR_NAME",
+  "style": "fiesta",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "tiara",
+   "color": "#ffc94d"
+  }
+ },
+ {
+  "id": "evt_clutch_gold",
+  "slot": "bag",
+  "name": "ITEM_EVT_CLUTCH_GOLD_NAME",
+  "style": "elegante",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "clutch",
+   "color": "#e8b84a"
+  }
+ },
+ {
+  "id": "evt_coat_pink",
+  "slot": "outer",
+  "name": "ITEM_EVT_COAT_PINK_NAME",
+  "style": "casual",
+  "price": 0,
+  "exclusive": true,
+  "currency": "money",
+  "garment": {
+   "shape": "fur",
+   "color": "#ff9fc6"
+  }
+ }
+]

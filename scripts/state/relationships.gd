@@ -1,0 +1,81 @@
+class_name Relationships
+extends StatePart
+## El afecto con cada chico (0 a 100), el nivel de la relación y la pareja oficial:
+## noviazgo -> compromiso (con anillo) -> boda. Solo se puede tener una pareja.
+
+signal stage_reached(character_id: String, stage: int)
+
+enum Stage { NONE, DATING, ENGAGED, MARRIED }
+
+const PER_LEVEL := 25
+const MAX_AFFECTION := 100
+
+var affection := {}   # id de personaje -> 0..100
+var partner := ""     # id de la pareja oficial ("" = soltera)
+var stage := Stage.NONE
+
+
+func reset() -> void:
+	affection.clear()
+	partner = ""
+	stage = Stage.NONE
+
+
+func of(id: String) -> int:
+	return int(affection.get(id, 0))
+
+
+func best() -> int:
+	var b := 0
+	for k in affection:
+		b = maxi(b, int(affection[k]))
+	return b
+
+
+func level(id: String) -> int:
+	return mini(of(id) / PER_LEVEL, Db.relation_keys.size() - 1)
+
+
+## El nombre de la relación: la etapa oficial si es su pareja, si no el nivel de afecto.
+func level_name(id: String) -> String:
+	if id == partner and stage != Stage.NONE:
+		return TranslationServer.translate("STAGE_%d" % stage)
+	return TranslationServer.translate(Db.relation_keys[level(id)])
+
+
+func stage_of(id: String) -> Stage:
+	return stage if id == partner else Stage.NONE
+
+
+## Suma afecto y devuelve el nuevo nivel si subió, o -1.
+func add(id: String, amount: int) -> int:
+	var before := level(id)
+	affection[id] = mini(MAX_AFFECTION, of(id) + amount)
+	changed.emit()
+	var after := level(id)
+	return after if after > before else -1
+
+
+## Pasa a la siguiente etapa con alguien (las reglas y premios están en GameState).
+func advance(id: String) -> void:
+	partner = id
+	stage = mini(stage + 1, Stage.MARRIED) as Stage
+	changed.emit()
+	stage_reached.emit(id, stage)
+
+
+func save_into(d: Dictionary) -> void:
+	d["affection"] = affection.duplicate()
+	d["partner"] = partner
+	d["stage"] = stage
+
+
+func load_from(d: Dictionary) -> void:
+	var saved: Dictionary = d.get("affection", {})
+	for k in saved:
+		affection[k] = int(saved[k])
+	partner = str(d.get("partner", ""))
+	stage = clampi(int(d.get("stage", 0)), 0, Stage.MARRIED) as Stage
+	if Db.character(partner) == null:
+		partner = ""
+		stage = Stage.NONE

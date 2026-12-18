@@ -1,0 +1,6 @@
+.aider*
+.godot/
+*.import
+*.translation
+__pycache__/
+graphify-out/

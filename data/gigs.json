@@ -1,0 +1,85 @@
+{
+ "kinds": [
+  {
+   "name": "GIG_KIND_1",
+   "style": "casual"
+  },
+  {
+   "name": "GIG_KIND_2",
+   "style": "casual"
+  },
+  {
+   "name": "GIG_KIND_3",
+   "style": "fiesta"
+  },
+  {
+   "name": "GIG_KIND_4",
+   "style": "elegante"
+  },
+  {
+   "name": "GIG_KIND_5",
+   "style": "elegante"
+  },
+  {
+   "name": "GIG_KIND_6",
+   "style": "playa"
+  },
+  {
+   "name": "GIG_KIND_7",
+   "style": "fiesta"
+  },
+  {
+   "name": "GIG_KIND_8",
+   "style": "deportivo"
+  },
+  {
+   "name": "GIG_KIND_9",
+   "style": "elegante"
+  },
+  {
+   "name": "GIG_KIND_10",
+   "style": "deportivo"
+  }
+ ],
+ "brands": [
+  "BRAND_LUMEN",
+  "BRAND_ROSE_ATELIER",
+  "BRAND_MAREA_SWIM",
+  "BRAND_GLOW_COSMETICS",
+  "BRAND_NIMBUS",
+  "BRAND_VELA",
+  "BRAND_CASA_SEDA",
+  "BRAND_SOL_SAL",
+  "BRAND_AURUM",
+  "BRAND_BLOOM",
+  "BRAND_NOIR_PARIS",
+  "BRAND_PULSE_SPORT"
+ ],
+ "task_sets": [
+  [
+   "GIG_TASK_1_1",
+   "GIG_TASK_1_2",
+   "GIG_TASK_1_3"
+  ],
+  [
+   "GIG_TASK_2_1",
+   "GIG_TASK_2_2",
+   "GIG_TASK_2_3"
+  ],
+  [
+   "GIG_TASK_3_1",
+   "GIG_TASK_3_2",
+   "GIG_TASK_3_3"
+  ],
+  [
+   "GIG_TASK_4_1",
+   "GIG_TASK_4_2",
+   "GIG_TASK_4_3"
+  ],
+  [
+   "GIG_TASK_5_1",
+   "GIG_TASK_5_2",
+   "GIG_TASK_5_3"
+  ]
+ ]
+}

@@ -1,0 +1,907 @@
+keys,es
+CITY_BRILLO_NAME,Brillo Bay
+CITY_BRILLO_DESC,La ciudad costera donde empezó todo.
+CITY_ESMERALDA_NAME,Costa Esmeralda
+CITY_ESMERALDA_DESC,"Playas privadas, yates y festivales bajo las palmeras."
+CITY_AURORA_NAME,Ciudad Aurora
+CITY_AURORA_DESC,"La metrópoli que nunca duerme: rascacielos, estadios y cine."
+CITY_LUMIERE_NAME,Isla Lumière
+CITY_LUMIERE_DESC,"La capital de la moda: pasarelas, castillos y galerías."
+LOC_CAFE_NAME,Café Luna
+LOC_CAFE_SHORT,Donde todo empieza
+LOC_CAFE_DESC,Un café con terraza frente al mar. Aquí trabajas mientras llega tu gran oportunidad.
+LOC_ESTUDIO_NAME,Estudio Brillo
+LOC_ESTUDIO_SHORT,Sesiones de fotos
+LOC_ESTUDIO_DESC,"El estudio de fotografía más famoso de la ciudad. Luces, flashes y mucho glamour."
+LOC_PLAYA_NAME,Playa Dorada
+LOC_PLAYA_SHORT,Comerciales y videos
+LOC_PLAYA_DESC,"Arena blanca, agua turquesa y cámaras por todos lados."
+LOC_CLUB_NAME,Club Neón
+LOC_CLUB_SHORT,Fiestas y eventos
+LOC_CLUB_DESC,La discoteca donde se dejan ver los famosos cada fin de semana.
+LOC_BOUTIQUE_NAME,Boutique Seda
+LOC_BOUTIQUE_SHORT,Moda y desfiles
+LOC_BOUTIQUE_DESC,La casa de moda más exclusiva de Brillo Bay.
+LOC_TV_NAME,Canal 9
+LOC_TV_SHORT,Televisión
+LOC_TV_DESC,El canal de televisión de la ciudad. Programas en vivo todos los días.
+LOC_HOTEL_NAME,Hotel Mirador
+LOC_HOTEL_SHORT,Galas y alfombras rojas
+LOC_HOTEL_DESC,Un hotel de lujo en lo alto de la colina. Aquí se celebran las noches más importantes.
+LOC_YATE_NAME,Yate Marea Alta
+LOC_YATE_SHORT,Fiestas en altamar
+LOC_YATE_DESC,Un yate de lujo que recorre la costa con los invitados más exclusivos.
+LOC_RESORT_NAME,Resort Palmera
+LOC_RESORT_SHORT,Piscinas y sesiones
+LOC_RESORT_DESC,El resort de cinco estrellas donde se hospedan todos los famosos.
+LOC_MERCADO_NAME,Mercado del Puerto
+LOC_MERCADO_SHORT,Diseño local
+LOC_MERCADO_DESC,"Puestos de artesanos, colores y la mejor comida de la costa."
+LOC_FARO_NAME,Faro Esmeralda
+LOC_FARO_SHORT,Atardeceres
+LOC_FARO_DESC,El faro más fotografiado del país. Perfecto para campañas.
+LOC_FESTIVAL_NAME,Festival Ola Sonora
+LOC_FESTIVAL_SHORT,Música en vivo
+LOC_FESTIVAL_DESC,El festival de música más grande del verano.
+LOC_PLAZA_NAME,Plaza Aurora
+LOC_PLAZA_SHORT,Pantallas gigantes
+LOC_PLAZA_DESC,"Pantallas por todos lados. Si sales aquí, te ve el mundo."
+LOC_ROOFTOP_NAME,Rooftop Atelier
+LOC_ROOFTOP_SHORT,Fiestas en las alturas
+LOC_ROOFTOP_DESC,Una terraza en el piso 80 con vista a toda la ciudad.
+LOC_ESTADIO_NAME,Estadio Aurora
+LOC_ESTADIO_SHORT,Shows y deportes
+LOC_ESTADIO_DESC,Ochenta mil personas gritando tu nombre.
+LOC_MUSEO_NAME,Museo de Arte Moderno
+LOC_MUSEO_SHORT,Galas de arte
+LOC_MUSEO_DESC,"Galas, exposiciones y la élite de la ciudad."
+LOC_CINE_NAME,Estudios Horizonte
+LOC_CINE_SHORT,Películas
+LOC_CINE_DESC,El estudio de cine más grande del país.
+LOC_PASARELA_NAME,Semana de la Moda
+LOC_PASARELA_SHORT,Pasarelas
+LOC_PASARELA_DESC,La semana de la moda más importante del mundo.
+LOC_CASTILLO_NAME,Château Lumière
+LOC_CASTILLO_SHORT,Galas reales
+LOC_CASTILLO_DESC,Un castillo de cuento donde se celebran galas de la realeza.
+LOC_BISTRO_NAME,Café des Artistes
+LOC_BISTRO_SHORT,Revistas y entrevistas
+LOC_BISTRO_DESC,Donde los periodistas de moda toman su café.
+LOC_GALERIA_NAME,Galería Royale
+LOC_GALERIA_SHORT,Colecciones exclusivas
+LOC_GALERIA_DESC,Una galería de alta joyería y arte.
+LOC_CINEMAR_NAME,Festival de Cine del Mar
+LOC_CINEMAR_SHORT,Alfombra roja internacional
+LOC_CINEMAR_DESC,La alfombra roja más famosa del planeta.
+JOB_CAFE_BARISTA_TITLE,Turno de barista
+JOB_CAFE_BARISTA_CLIENT,Café Luna
+JOB_CAFE_BARISTA_TASK_1,Preparar lattes
+JOB_CAFE_BARISTA_TASK_2,Atender clientes
+JOB_CAFE_BARISTA_TASK_3,Sonreír para las fotos
+JOB_CAFE_MENU_TITLE,Fotos para el menú nuevo
+JOB_CAFE_MENU_CLIENT,Café Luna
+JOB_CAFE_MENU_TASK_1,Elegir el ángulo
+JOB_CAFE_MENU_TASK_2,Posar con el pastel
+JOB_CAFE_MENU_TASK_3,Revisar las fotos
+JOB_ESTUDIO_PRIMERA_TITLE,Primera sesión de fotos
+JOB_ESTUDIO_PRIMERA_CLIENT,Estudio Brillo
+JOB_ESTUDIO_PRIMERA_TASK_1,Maquillaje
+JOB_ESTUDIO_PRIMERA_TASK_2,Posar
+JOB_ESTUDIO_PRIMERA_TASK_3,Cambio de look
+JOB_ESTUDIO_CATALOGO_TITLE,Catálogo de verano
+JOB_ESTUDIO_CATALOGO_CLIENT,Tiendas Marea
+JOB_ESTUDIO_CATALOGO_TASK_1,Probarse la ropa
+JOB_ESTUDIO_CATALOGO_TASK_2,Posar
+JOB_ESTUDIO_CATALOGO_TASK_3,Fotos en grupo
+JOB_PLAYA_COMERCIAL_TITLE,Comercial de protector solar
+JOB_PLAYA_COMERCIAL_CLIENT,SolFresh
+JOB_PLAYA_COMERCIAL_TASK_1,Ensayar el guion
+JOB_PLAYA_COMERCIAL_TASK_2,Grabar escenas
+JOB_PLAYA_COMERCIAL_TASK_3,Toma final
+JOB_PLAYA_VIDEO_TITLE,Video viral en la playa
+JOB_PLAYA_VIDEO_CLIENT,Tu propia cuenta
+JOB_PLAYA_VIDEO_TASK_1,Buscar la luz perfecta
+JOB_PLAYA_VIDEO_TASK_2,Grabar el baile
+JOB_PLAYA_VIDEO_TASK_3,Editar y publicar
+JOB_CLUB_LANZAMIENTO_TITLE,Fiesta de lanzamiento
+JOB_CLUB_LANZAMIENTO_CLIENT,Club Neón
+JOB_CLUB_LANZAMIENTO_TASK_1,Llegar con estilo
+JOB_CLUB_LANZAMIENTO_TASK_2,Saludar a los invitados
+JOB_CLUB_LANZAMIENTO_TASK_3,Brindis en el escenario
+JOB_CLUB_VIP_TITLE,Anfitriona de la zona VIP
+JOB_CLUB_VIP_CLIENT,Club Neón
+JOB_CLUB_VIP_TASK_1,Revisar la lista
+JOB_CLUB_VIP_TASK_2,Atender a los VIP
+JOB_CLUB_VIP_TASK_3,Fotos con fans
+JOB_BOUTIQUE_DESFILE_TITLE,Desfile de temporada
+JOB_BOUTIQUE_DESFILE_CLIENT,Casa Seda
+JOB_BOUTIQUE_DESFILE_TASK_1,Prueba de vestuario
+JOB_BOUTIQUE_DESFILE_TASK_2,Ensayo en pasarela
+JOB_BOUTIQUE_DESFILE_TASK_3,Desfile final
+JOB_BOUTIQUE_JOYAS_TITLE,Campaña de joyas
+JOB_BOUTIQUE_JOYAS_CLIENT,Joyería Aurum
+JOB_BOUTIQUE_JOYAS_TASK_1,Elegir las joyas
+JOB_BOUTIQUE_JOYAS_TASK_2,Sesión de primer plano
+JOB_BOUTIQUE_JOYAS_TASK_3,Video de campaña
+JOB_TV_ENTREVISTA_TITLE,Entrevista en Buenos Días Brillo
+JOB_TV_ENTREVISTA_CLIENT,Canal 9
+JOB_TV_ENTREVISTA_TASK_1,Maquillaje y peinado
+JOB_TV_ENTREVISTA_TASK_2,Responder preguntas
+JOB_TV_ENTREVISTA_TASK_3,Saludar al público
+JOB_TV_JURADO_TITLE,Jurado invitada en Talento Brillo
+JOB_TV_JURADO_CLIENT,Canal 9
+JOB_TV_JURADO_TASK_1,Ver las audiciones
+JOB_TV_JURADO_TASK_2,Dar opiniones
+JOB_TV_JURADO_TASK_3,Anunciar al ganador
+JOB_HOTEL_ALFOMBRA_TITLE,Alfombra roja del Festival de Cine
+JOB_HOTEL_ALFOMBRA_CLIENT,Festival de Brillo Bay
+JOB_HOTEL_ALFOMBRA_TASK_1,Prepararse en la suite
+JOB_HOTEL_ALFOMBRA_TASK_2,Caminar la alfombra
+JOB_HOTEL_ALFOMBRA_TASK_3,Atender a la prensa
+JOB_HOTEL_GALA_TITLE,Gala benéfica
+JOB_HOTEL_GALA_CLIENT,Fundación Mar Azul
+JOB_HOTEL_GALA_TASK_1,Elegir el vestido
+JOB_HOTEL_GALA_TASK_2,Discurso
+JOB_HOTEL_GALA_TASK_3,Subasta
+JOB_HOTEL_PREMIOS_TITLE,Presentadora de los Premios Brillo
+JOB_HOTEL_PREMIOS_CLIENT,Premios Brillo
+JOB_HOTEL_PREMIOS_TASK_1,Ensayo general
+JOB_HOTEL_PREMIOS_TASK_2,Presentar en vivo
+JOB_HOTEL_PREMIOS_TASK_3,Entregar el gran premio
+JOB_BOUTIQUE_MARCA_TITLE,Lanzar tu propia marca de ropa
+JOB_BOUTIQUE_MARCA_CLIENT,Tu marca
+JOB_BOUTIQUE_MARCA_TASK_1,Diseñar la colección
+JOB_BOUTIQUE_MARCA_TASK_2,Sesión de campaña
+JOB_BOUTIQUE_MARCA_TASK_3,Fiesta de lanzamiento
+JOB_CAFE_INFLUENCER_TITLE,Reseña para una influencer
+JOB_CAFE_INFLUENCER_CLIENT,Blog Sabor Bay
+JOB_CAFE_INFLUENCER_TASK_1,Probar el menú
+JOB_CAFE_INFLUENCER_TASK_2,Grabar la reseña
+JOB_CAFE_INFLUENCER_TASK_3,Responder comentarios
+JOB_ESTUDIO_RETRATOS_TITLE,Retratos para tu portafolio
+JOB_ESTUDIO_RETRATOS_CLIENT,Estudio Brillo
+JOB_ESTUDIO_RETRATOS_TASK_1,Elegir el fondo
+JOB_ESTUDIO_RETRATOS_TASK_2,Retratos de perfil
+JOB_ESTUDIO_RETRATOS_TASK_3,Retocar fotos
+JOB_ESTUDIO_PORTADA_TITLE,Portada de revista local
+JOB_ESTUDIO_PORTADA_CLIENT,Revista Brillo
+JOB_ESTUDIO_PORTADA_TASK_1,Prueba de maquillaje
+JOB_ESTUDIO_PORTADA_TASK_2,Sesión de portada
+JOB_ESTUDIO_PORTADA_TASK_3,Entrevista para la revista
+JOB_PLAYA_VOLEY_TITLE,Torneo de vóley de famosos
+JOB_PLAYA_VOLEY_CLIENT,Deportes Bay
+JOB_PLAYA_VOLEY_TASK_1,Calentamiento
+JOB_PLAYA_VOLEY_TASK_2,Partido
+JOB_PLAYA_VOLEY_TASK_3,Fotos con el trofeo
+JOB_CLUB_CUMPLE_TITLE,Cumpleaños de una estrella
+JOB_CLUB_CUMPLE_CLIENT,Mía Castell
+JOB_CLUB_CUMPLE_TASK_1,Llegar a tiempo
+JOB_CLUB_CUMPLE_TASK_2,Bailar con la cumpleañera
+JOB_CLUB_CUMPLE_TASK_3,Foto grupal
+JOB_TV_COCINA_TITLE,Invitada en programa de cocina
+JOB_TV_COCINA_CLIENT,Canal 9
+JOB_TV_COCINA_TASK_1,Ponerse el delantal
+JOB_TV_COCINA_TASK_2,Cocinar en vivo
+JOB_TV_COCINA_TASK_3,Probar el platillo
+JOB_TV_REALITY_TITLE,Episodio especial de reality
+JOB_TV_REALITY_CLIENT,Canal 9
+JOB_TV_REALITY_TASK_1,Confesionario
+JOB_TV_REALITY_TASK_2,Reto del episodio
+JOB_TV_REALITY_TASK_3,Gran final
+JOB_HOTEL_BODA_TITLE,Madrina en la boda del año
+JOB_HOTEL_BODA_CLIENT,Familia Castell
+JOB_HOTEL_BODA_TASK_1,Prueba del vestido
+JOB_HOTEL_BODA_TASK_2,Ceremonia
+JOB_HOTEL_BODA_TASK_3,Primer baile
+JOB_YATE_FIESTA_TITLE,Fiesta en altamar
+JOB_YATE_FIESTA_CLIENT,Club Náutico
+JOB_YATE_FIESTA_TASK_1,Subir a bordo
+JOB_YATE_FIESTA_TASK_2,Bailar en cubierta
+JOB_YATE_FIESTA_TASK_3,Fotos al atardecer
+JOB_YATE_CAMPANA_TITLE,Campaña de trajes de baño
+JOB_YATE_CAMPANA_CLIENT,Marea Swim
+JOB_YATE_CAMPANA_TASK_1,Maquillaje a prueba de agua
+JOB_YATE_CAMPANA_TASK_2,Sesión en la proa
+JOB_YATE_CAMPANA_TASK_3,Salto al mar
+JOB_RESORT_PISCINA_TITLE,Sesión en la piscina infinita
+JOB_RESORT_PISCINA_CLIENT,Resort Palmera
+JOB_RESORT_PISCINA_TASK_1,Elegir el traje
+JOB_RESORT_PISCINA_TASK_2,Posar en el agua
+JOB_RESORT_PISCINA_TASK_3,Brindis tropical
+JOB_RESORT_SPA_TITLE,Embajadora del spa
+JOB_RESORT_SPA_CLIENT,Palmera Spa
+JOB_RESORT_SPA_TASK_1,Probar tratamientos
+JOB_RESORT_SPA_TASK_2,Video de rutina
+JOB_RESORT_SPA_TASK_3,Reseña en redes
+JOB_MERCADO_DISENADORES_TITLE,Colección con artesanos
+JOB_MERCADO_DISENADORES_CLIENT,Hecho en Esmeralda
+JOB_MERCADO_DISENADORES_TASK_1,Conocer a los artesanos
+JOB_MERCADO_DISENADORES_TASK_2,Elegir telas
+JOB_MERCADO_DISENADORES_TASK_3,Sesión en el mercado
+JOB_MERCADO_COMIDA_TITLE,Tour gastronómico en video
+JOB_MERCADO_COMIDA_CLIENT,Sabor Costa
+JOB_MERCADO_COMIDA_TASK_1,Probar platillos
+JOB_MERCADO_COMIDA_TASK_2,Grabar el tour
+JOB_MERCADO_COMIDA_TASK_3,Editar el video
+JOB_FARO_CAMPANA_TITLE,Campaña de perfume al atardecer
+JOB_FARO_CAMPANA_CLIENT,Brisa Eterna
+JOB_FARO_CAMPANA_TASK_1,Vestido de seda
+JOB_FARO_CAMPANA_TASK_2,Toma en el faro
+JOB_FARO_CAMPANA_TASK_3,Primer plano final
+JOB_FARO_PROPUESTA_TITLE,Video musical romántico
+JOB_FARO_PROPUESTA_CLIENT,Rafael Costa
+JOB_FARO_PROPUESTA_TASK_1,Ensayar la escena
+JOB_FARO_PROPUESTA_TASK_2,Grabar al atardecer
+JOB_FARO_PROPUESTA_TASK_3,Toma final
+JOB_FESTIVAL_ESCENARIO_TITLE,Presentadora del escenario principal
+JOB_FESTIVAL_ESCENARIO_CLIENT,Ola Sonora
+JOB_FESTIVAL_ESCENARIO_TASK_1,Prueba de sonido
+JOB_FESTIVAL_ESCENARIO_TASK_2,Presentar a los artistas
+JOB_FESTIVAL_ESCENARIO_TASK_3,Cierre del festival
+JOB_FESTIVAL_BACKSTAGE_TITLE,Contenido detrás de cámaras
+JOB_FESTIVAL_BACKSTAGE_CLIENT,Ola Sonora
+JOB_FESTIVAL_BACKSTAGE_TASK_1,Entrevistar artistas
+JOB_FESTIVAL_BACKSTAGE_TASK_2,Grabar el backstage
+JOB_FESTIVAL_BACKSTAGE_TASK_3,Publicar el resumen
+JOB_PLAZA_PANTALLA_TITLE,Anuncio en las pantallas gigantes
+JOB_PLAZA_PANTALLA_CLIENT,Glow Cosmetics
+JOB_PLAZA_PANTALLA_TASK_1,Sesión de maquillaje
+JOB_PLAZA_PANTALLA_TASK_2,Grabar el anuncio
+JOB_PLAZA_PANTALLA_TASK_3,Lanzamiento en la plaza
+JOB_PLAZA_FIRMA_TITLE,Firma de autógrafos
+JOB_PLAZA_FIRMA_CLIENT,Tienda Aurora
+JOB_PLAZA_FIRMA_TASK_1,Llegar entre la multitud
+JOB_PLAZA_FIRMA_TASK_2,Firmar autógrafos
+JOB_PLAZA_FIRMA_TASK_3,Selfies con fans
+JOB_ROOFTOP_LANZAMIENTO_TITLE,Lanzamiento de una app
+JOB_ROOFTOP_LANZAMIENTO_CLIENT,Nimbus Tech
+JOB_ROOFTOP_LANZAMIENTO_TASK_1,Ensayar el discurso
+JOB_ROOFTOP_LANZAMIENTO_TASK_2,Presentación
+JOB_ROOFTOP_LANZAMIENTO_TASK_3,Brindis en la terraza
+JOB_ROOFTOP_FIESTA_TITLE,Fiesta de año nuevo en las alturas
+JOB_ROOFTOP_FIESTA_CLIENT,Rooftop Atelier
+JOB_ROOFTOP_FIESTA_TASK_1,Elegir el look
+JOB_ROOFTOP_FIESTA_TASK_2,Cuenta regresiva
+JOB_ROOFTOP_FIESTA_TASK_3,Fuegos artificiales
+JOB_ESTADIO_MEDIO_TITLE,Show del medio tiempo
+JOB_ESTADIO_MEDIO_CLIENT,Liga Aurora
+JOB_ESTADIO_MEDIO_TASK_1,Ensayo con bailarines
+JOB_ESTADIO_MEDIO_TASK_2,Entrada triunfal
+JOB_ESTADIO_MEDIO_TASK_3,Gran final
+JOB_ESTADIO_HIMNO_TITLE,Cantar el himno en la final
+JOB_ESTADIO_HIMNO_CLIENT,Liga Aurora
+JOB_ESTADIO_HIMNO_TASK_1,Calentar la voz
+JOB_ESTADIO_HIMNO_TASK_2,Salir al campo
+JOB_ESTADIO_HIMNO_TASK_3,Cantar el himno
+JOB_MUSEO_GALA_TITLE,Gala del Museo
+JOB_MUSEO_GALA_CLIENT,Museo de Arte Moderno
+JOB_MUSEO_GALA_TASK_1,Llegada en limusina
+JOB_MUSEO_GALA_TASK_2,Recorrer la exposición
+JOB_MUSEO_GALA_TASK_3,Subasta benéfica
+JOB_MUSEO_PORTADA_TITLE,Portada de revista de arte
+JOB_MUSEO_PORTADA_CLIENT,Revista Lienzo
+JOB_MUSEO_PORTADA_TASK_1,Prueba de vestuario
+JOB_MUSEO_PORTADA_TASK_2,Sesión entre cuadros
+JOB_MUSEO_PORTADA_TASK_3,Entrevista
+JOB_CINE_CASTING_TITLE,Casting para una película
+JOB_CINE_CASTING_CLIENT,Estudios Horizonte
+JOB_CINE_CASTING_TASK_1,Leer el guion
+JOB_CINE_CASTING_TASK_2,Audición
+JOB_CINE_CASTING_TASK_3,Prueba de cámara
+JOB_CINE_RODAJE_TITLE,Rodaje de tu primera película
+JOB_CINE_RODAJE_CLIENT,Estudios Horizonte
+JOB_CINE_RODAJE_TASK_1,Escena de acción
+JOB_CINE_RODAJE_TASK_2,Escena romántica
+JOB_CINE_RODAJE_TASK_3,Escena final
+JOB_PASARELA_ABRIR_TITLE,Abrir el desfile principal
+JOB_PASARELA_ABRIR_CLIENT,Maison Céleste
+JOB_PASARELA_ABRIR_TASK_1,Prueba de vestuario
+JOB_PASARELA_ABRIR_TASK_2,Ensayo en pasarela
+JOB_PASARELA_ABRIR_TASK_3,Abrir el desfile
+JOB_PASARELA_CERRAR_TITLE,Cerrar el desfile con vestido de novia
+JOB_PASARELA_CERRAR_CLIENT,Maison Céleste
+JOB_PASARELA_CERRAR_TASK_1,Ajuste del vestido
+JOB_PASARELA_CERRAR_TASK_2,Ensayo final
+JOB_PASARELA_CERRAR_TASK_3,Gran cierre
+JOB_CASTILLO_GALA_TITLE,Gala real en el castillo
+JOB_CASTILLO_GALA_CLIENT,Familia Lumière
+JOB_CASTILLO_GALA_TASK_1,Aprender el protocolo
+JOB_CASTILLO_GALA_TASK_2,Baile de gala
+JOB_CASTILLO_GALA_TASK_3,Brindis con la realeza
+JOB_CASTILLO_SESION_TITLE,Sesión de cuento de hadas
+JOB_CASTILLO_SESION_CLIENT,Revista Corona
+JOB_CASTILLO_SESION_TASK_1,Vestido de princesa
+JOB_CASTILLO_SESION_TASK_2,Sesión en los jardines
+JOB_CASTILLO_SESION_TASK_3,Retrato en el salón
+JOB_BISTRO_ENTREVISTA_TITLE,Entrevista para revista internacional
+JOB_BISTRO_ENTREVISTA_CLIENT,Vogue Lumière
+JOB_BISTRO_ENTREVISTA_TASK_1,Elegir el look
+JOB_BISTRO_ENTREVISTA_TASK_2,Entrevista
+JOB_BISTRO_ENTREVISTA_TASK_3,Fotos en la terraza
+JOB_BISTRO_LIBRO_TITLE,Presentar tu libro de estilo
+JOB_BISTRO_LIBRO_CLIENT,Editorial Pluma
+JOB_BISTRO_LIBRO_TASK_1,Firmar ejemplares
+JOB_BISTRO_LIBRO_TASK_2,Leer un capítulo
+JOB_BISTRO_LIBRO_TASK_3,Preguntas del público
+JOB_GALERIA_JOYAS_TITLE,Embajadora de alta joyería
+JOB_GALERIA_JOYAS_CLIENT,Royale Joyas
+JOB_GALERIA_JOYAS_TASK_1,Probar los diamantes
+JOB_GALERIA_JOYAS_TASK_2,Sesión de campaña
+JOB_GALERIA_JOYAS_TASK_3,Gala de lanzamiento
+JOB_GALERIA_COLECCION_TITLE,Tu colección de alta costura
+JOB_GALERIA_COLECCION_CLIENT,Tu marca
+JOB_GALERIA_COLECCION_TASK_1,Diseñar la colección
+JOB_GALERIA_COLECCION_TASK_2,Desfile privado
+JOB_GALERIA_COLECCION_TASK_3,Venta exclusiva
+JOB_CINEMAR_ALFOMBRA_TITLE,Alfombra roja internacional
+JOB_CINEMAR_ALFOMBRA_CLIENT,Festival de Cine del Mar
+JOB_CINEMAR_ALFOMBRA_TASK_1,Prepararte en la suite
+JOB_CINEMAR_ALFOMBRA_TASK_2,Caminar la alfombra
+JOB_CINEMAR_ALFOMBRA_TASK_3,Rueda de prensa
+JOB_CINEMAR_PREMIO_TITLE,Recibir el premio a Mejor Actriz
+JOB_CINEMAR_PREMIO_CLIENT,Festival de Cine del Mar
+JOB_CINEMAR_PREMIO_TASK_1,Escribir el discurso
+JOB_CINEMAR_PREMIO_TASK_2,Subir al escenario
+JOB_CINEMAR_PREMIO_TASK_3,Fiesta de ganadores
+DATE_DATE_MARCO_TITLE,Cena después del cierre
+DATE_DATE_MARCO_CLIENT,Cita
+DATE_DATE_MARCO_TASK_1,Elegir la mesa
+DATE_DATE_MARCO_TASK_2,Probar sus platillos
+DATE_DATE_MARCO_TASK_3,Platicar bajo las luces
+DATE_DATE_LEO_TITLE,Atardecer en Playa Dorada
+DATE_DATE_LEO_CLIENT,Cita
+DATE_DATE_LEO_TASK_1,Caminar por la orilla
+DATE_DATE_LEO_TASK_2,Clase de surf
+DATE_DATE_LEO_TASK_3,Fotos al atardecer
+DATE_DATE_NICO_TITLE,Noche en la cabina del DJ
+DATE_DATE_NICO_CLIENT,Cita
+DATE_DATE_NICO_TASK_1,Elegir canciones
+DATE_DATE_NICO_TASK_2,Bailar en la pista
+DATE_DATE_NICO_TASK_3,Última canción
+DATE_DATE_ADRIAN_TITLE,Cena en la terraza del Mirador
+DATE_DATE_ADRIAN_CLIENT,Cita
+DATE_DATE_ADRIAN_TASK_1,Brindis
+DATE_DATE_ADRIAN_TASK_2,Cena a la luz de las velas
+DATE_DATE_ADRIAN_TASK_3,Baile lento
+DATE_DATE_MATEO_TITLE,Atardecer en el yate
+DATE_DATE_MATEO_CLIENT,Cita
+DATE_DATE_MATEO_TASK_1,Zarpar
+DATE_DATE_MATEO_TASK_2,Nadar en una cala
+DATE_DATE_MATEO_TASK_3,Cena en cubierta
+DATE_DATE_RAFAEL_TITLE,Concierto privado
+DATE_DATE_RAFAEL_CLIENT,Cita
+DATE_DATE_RAFAEL_TASK_1,Sentarte en primera fila
+DATE_DATE_RAFAEL_TASK_2,Cantar a dúo
+DATE_DATE_RAFAEL_TASK_3,Caminata por la playa
+DATE_DATE_ETHAN_TITLE,Cena en el piso 80
+DATE_DATE_ETHAN_CLIENT,Cita
+DATE_DATE_ETHAN_TASK_1,Elegir el vino
+DATE_DATE_ETHAN_TASK_2,Platicar de sueños
+DATE_DATE_ETHAN_TASK_3,Mirar la ciudad
+DATE_DATE_DANTE_TITLE,Picnic en el estadio vacío
+DATE_DATE_DANTE_CLIENT,Cita
+DATE_DATE_DANTE_TASK_1,Penales
+DATE_DATE_DANTE_TASK_2,Picnic en el césped
+DATE_DATE_DANTE_TASK_3,Ver las estrellas
+DATE_DATE_JULIEN_TITLE,Paseo por el atelier
+DATE_DATE_JULIEN_CLIENT,Cita
+DATE_DATE_JULIEN_TASK_1,Probar su diseño
+DATE_DATE_JULIEN_TASK_2,Cena en el río
+DATE_DATE_JULIEN_TASK_3,Baile bajo la torre
+DATE_DATE_LUCA_TITLE,Baile en el castillo
+DATE_DATE_LUCA_CLIENT,Cita
+DATE_DATE_LUCA_TASK_1,Paseo en carruaje
+DATE_DATE_LUCA_TASK_2,Baile de salón
+DATE_DATE_LUCA_TASK_3,Fuegos en el jardín
+ITEM_HAIR_LONG_BROWN_NAME,Largo castaño
+ITEM_HAIR_LONG_BLACK_NAME,Largo negro
+ITEM_HAIR_BOB_BLONDE_NAME,Bob rubio
+ITEM_HAIR_PONY_BROWN_NAME,Coleta castaña
+ITEM_HAIR_PONY_BLONDE_NAME,Coleta rubia
+ITEM_HAIR_BUN_BLACK_NAME,Moño elegante
+ITEM_HAIR_CURLY_RED_NAME,Rizos pelirrojos
+ITEM_HAIR_LONG_PINK_NAME,Largo rosa
+ITEM_TOP_TSHIRT_WHITE_NAME,Camiseta blanca con estrella
+ITEM_TOP_TSHIRT_SPORT_NAME,Camiseta deportiva
+ITEM_TOP_TANK_CORAL_NAME,Top coral
+ITEM_TOP_CROP_BLACK_NAME,Crop top negro
+ITEM_TOP_BLOUSE_SILK_NAME,Blusa de seda
+ITEM_TOP_JACKET_PINK_NAME,Blazer rosa
+ITEM_DRESS_BEACH_NAME,Vestido de playa
+ITEM_DRESS_RED_NAME,Vestido rojo de cóctel
+ITEM_GOWN_BLACK_NAME,Vestido de gala negro
+ITEM_GOWN_GOLD_NAME,Vestido de gala dorado
+ITEM_BOTTOM_JEANS_BLUE_NAME,Jeans turquesa
+ITEM_BOTTOM_LEGGINGS_NAME,Leggings negros
+ITEM_BOTTOM_SHORTS_DENIM_NAME,Shorts de mezclilla
+ITEM_BOTTOM_SKIRT_WHITE_NAME,Falda blanca
+ITEM_BOTTOM_MINI_SEQUIN_NAME,Minifalda de lentejuelas
+ITEM_SHOES_SNEAKERS_WHITE_NAME,Tenis blancos
+ITEM_SHOES_RUNNING_NAME,Tenis para correr
+ITEM_SHOES_SANDALS_NAME,Sandalias
+ITEM_SHOES_HEELS_BLACK_NAME,Tacones negros
+ITEM_SHOES_HEELS_GOLD_NAME,Tacones dorados
+ITEM_SHOES_BOOTS_NAME,Botas altas
+ITEM_ACC_SUNGLASSES_NAME,Lentes de sol
+ITEM_ACC_HAT_SUN_NAME,Sombrero de playa
+ITEM_ACC_EARRINGS_PEARL_NAME,Aretes de perla
+ITEM_ACC_BAG_PINK_NAME,Bolso rosa
+ITEM_ACC_NECKLACE_GOLD_NAME,Collar dorado
+ITEM_HAIR_LONG_CARAMEL_NAME,Largo caramelo
+ITEM_HAIR_CURLY_BLACK_NAME,Rizos negros
+ITEM_HAIR_BOB_SILVER_NAME,Bob plateado
+ITEM_HAIR_BUN_BLONDE_NAME,Moño rubio de gala
+ITEM_HAIR_PONY_LILAC_NAME,Coleta lila
+ITEM_TOP_TANK_TURQUOISE_NAME,Top turquesa
+ITEM_TOP_CROP_GOLD_NAME,Crop top dorado
+ITEM_TOP_BLOUSE_BLACK_NAME,Blusa negra de seda
+ITEM_TOP_JACKET_WHITE_NAME,Blazer blanco
+ITEM_TOP_TSHIRT_NEON_NAME,Camiseta neón
+ITEM_DRESS_TROPICAL_NAME,Vestido tropical
+ITEM_DRESS_SILVER_NAME,Vestido plateado
+ITEM_DRESS_NAVY_NAME,Vestido azul noche
+ITEM_DRESS_SEQUIN_PINK_NAME,Vestido rosa de lentejuelas
+ITEM_GOWN_RED_GOLD_NAME,Vestido rojo y oro
+ITEM_GOWN_EMERALD_NAME,Gala esmeralda
+ITEM_GOWN_ROSE_NAME,Gala rosa de alta costura
+ITEM_GOWN_WHITE_NAME,Vestido de novia de pasarela
+ITEM_BOTTOM_JEANS_WHITE_NAME,Jeans blancos
+ITEM_BOTTOM_SKIRT_BLACK_NAME,Falda negra
+ITEM_BOTTOM_MINI_GOLD_NAME,Minifalda dorada
+ITEM_BOTTOM_SHORTS_WHITE_NAME,Shorts blancos
+ITEM_BOTTOM_LEGGINGS_PINK_NAME,Leggings rosas
+ITEM_SHOES_HEELS_RED_NAME,Tacones rojos
+ITEM_SHOES_HEELS_SILVER_NAME,Tacones plateados
+ITEM_SHOES_BOOTS_WHITE_NAME,Botas blancas
+ITEM_SHOES_SANDALS_GOLD_NAME,Sandalias doradas
+ITEM_ACC_SUNGLASSES_PINK_NAME,Lentes rosas
+ITEM_ACC_NECKLACE_DIAMOND_NAME,Collar de diamantes
+ITEM_ACC_BAG_GOLD_NAME,Bolso dorado
+ITEM_ACC_HAT_BLACK_NAME,Sombrero negro
+ITEM_ACC_EARRINGS_GOLD_NAME,Aretes dorados
+CHAR_MARCO_NAME,Marco
+CHAR_MARCO_DESC,El chef del Café Luna. Cocina mejor de lo que coquetea.
+CHAR_LEO_NAME,Leo
+CHAR_LEO_DESC,Fotógrafo y surfista de Playa Dorada. Siempre está buscando la luz perfecta.
+CHAR_NICO_NAME,Nico
+CHAR_NICO_DESC,"El DJ del Club Neón. De noche brilla, de día duerme."
+CHAR_ADRIAN_NAME,Adrián
+CHAR_ADRIAN_DESC,"Actor de cine, elegante y un poco misterioso. Vive en el Hotel Mirador."
+CHAR_MATEO_NAME,Mateo
+CHAR_MATEO_DESC,Capitán del yate Marea Alta. Conoce cada rincón del mar.
+CHAR_RAFAEL_NAME,Rafael
+CHAR_RAFAEL_DESC,Cantante y guitarrista. Sus canciones suenan en toda la costa.
+CHAR_ETHAN_NAME,Ethan
+CHAR_ETHAN_DESC,Fundador de una empresa de tecnología. Brillante y un poco tímido.
+CHAR_DANTE_NAME,Dante
+CHAR_DANTE_DESC,Estrella de fútbol de Ciudad Aurora. Encantador y competitivo.
+CHAR_JULIEN_NAME,Julien
+CHAR_JULIEN_DESC,Diseñador de moda de Isla Lumière. Elegante y apasionado.
+CHAR_LUCA_NAME,Luca
+CHAR_LUCA_DESC,Heredero de una familia noble de Isla Lumière. Romántico de corazón.
+RANK_0_NAME,Desconocida
+RANK_1_NAME,Local
+RANK_2_NAME,Promesa
+RANK_3_NAME,Famosa
+RANK_4_NAME,Estrella
+RANK_5_NAME,Celebridad
+RANK_6_NAME,Ícono
+RANK_7_NAME,Superestrella
+RANK_8_NAME,Leyenda
+RANK_9_NAME,Mito
+CELEB_MIA_CASTELL,Mía Castell
+CELEB_SIENNA_VALE,Sienna Vale
+CELEB_RAFA_MONTERDE,Rafa Monterde
+CELEB_IVY_DALLOWAY,Ivy Dalloway
+CELEB_BRUNO_SOL,Bruno Sol
+CELEB_CAMILA_FERRE,Camila Ferré
+CELEB_NICO_ARDEN,Nico Arden
+CELEB_ZOE_KINGSLEY,Zoe Kingsley
+CELEB_LEO_NAVARRO,Leo Navarro
+CELEB_AMBAR_RUIZ,Ámbar Ruiz
+CELEB_TEO_BLANC,Teo Blanc
+CELEB_GALA_MENDEZ,Gala Méndez
+CELEB_MARCO_VIEL,Marco Viel
+CELEB_LUNA_ORTEGA,Luna Ortega
+CELEB_DANI_PRIETO,Dani Prieto
+CELEB_SOFI_LARA,Sofi Lara
+CELEB_HUGO_REYES,Hugo Reyes
+CELEB_VERA_QUINTANA,Vera Quintana
+CELEB_PAU_RIBERA,Pau Ribera
+CELEB_NOA_ESTEVE,Noa Esteve
+CELEB_IKER_SOLIS,Iker Solís
+CELEB_MAYA_TORRES,Maya Torres
+CELEB_ALEX_DUARTE,Alex Duarte
+CELEB_LIA_CAMPOS,Lía Campos
+CELEB_OSCAR_VIDAL,Óscar Vidal
+CELEB_ARIA_MONTEVAL,Aria Monteval
+CELEB_KAI_ORSINI,Kai Orsini
+CELEB_SELENE_WARD,Selene Ward
+CELEB_BIANCA_LUX,Bianca Lux
+CELEB_TOMAS_REY,Tomás Rey
+CELEB_NADIA_BELLE,Nadia Belle
+CELEB_OLIVER_CREST,Óliver Crest
+CELEB_RENATA_VOX,Renata Vox
+STYLE_CASUAL,Casual
+STYLE_ELEGANTE,Elegante
+STYLE_FIESTA,Fiesta
+STYLE_PLAYA,Playa
+STYLE_DEPORTIVO,Deportivo
+POSE_FRONT_NAME,De frente
+POSE_TIPTOE_NAME,De puntitas
+POSE_HIP_NAME,Mano en la cadera
+POSE_RUNWAY_NAME,Pasarela
+POSE_GLAM_NAME,Glam de lado
+SLOT_HAIR,Peinado
+SLOT_TOP,Parte de arriba
+SLOT_BOTTOM,Parte de abajo
+SLOT_SHOES,Zapatos
+RELATION_0,Recién conocidos
+RELATION_1,Amigos
+RELATION_2,Coqueteo
+RELATION_3,Saliendo
+RELATION_4,Almas gemelas
+CONTEST_THEME_1,Domingo casual
+CONTEST_THEME_2,Día de playa
+CONTEST_THEME_3,Noche de fiesta
+CONTEST_THEME_4,Cena elegante
+CONTEST_THEME_5,Deportivo chic
+CONTEST_TIER_1,Duelo de barrio
+CONTEST_TIER_2,Duelo de la ciudad
+CONTEST_TIER_3,Duelo de gala
+CONTEST_TIER_4,Duelo internacional
+CONTEST_TIER_5,Duelo de leyendas
+JUDGE_1,Vivienne Roux
+JUDGE_2,Gio Bellini
+JUDGE_3,Tamara Sky
+GIG_KIND_1,Sesión de fotos
+GIG_KIND_2,Comercial
+GIG_KIND_3,Evento VIP
+GIG_KIND_4,Desfile
+GIG_KIND_5,Entrevista
+GIG_KIND_6,Video para redes
+GIG_KIND_7,Fiesta de lanzamiento
+GIG_KIND_8,Clase de baile en video
+GIG_KIND_9,Gala benéfica
+GIG_KIND_10,Campaña deportiva
+BRAND_LUMEN,Lumen
+BRAND_ROSE_ATELIER,Rosé Atelier
+BRAND_MAREA_SWIM,Marea Swim
+BRAND_GLOW_COSMETICS,Glow Cosmetics
+BRAND_NIMBUS,Nimbus
+BRAND_VELA,Vela
+BRAND_CASA_SEDA,Casa Seda
+BRAND_SOL_SAL,Sol & Sal
+BRAND_AURUM,Aurum
+BRAND_BLOOM,Bloom
+BRAND_NOIR_PARIS,Noir Paris
+BRAND_PULSE_SPORT,Pulse Sport
+GIG_TASK_1_1,Maquillaje
+GIG_TASK_1_2,Posar
+GIG_TASK_1_3,Toma final
+GIG_TASK_2_1,Ensayo
+GIG_TASK_2_2,Grabación
+GIG_TASK_2_3,Publicar
+GIG_TASK_3_1,Llegar con estilo
+GIG_TASK_3_2,Saludar
+GIG_TASK_3_3,Fotos
+GIG_TASK_4_1,Prueba de vestuario
+GIG_TASK_4_2,Pasarela
+GIG_TASK_4_3,Cierre
+GIG_TASK_5_1,Prepararte
+GIG_TASK_5_2,Responder preguntas
+GIG_TASK_5_3,Fotos
+ITEM_TOP_OFFSHOULDER_WHITE_NAME,Blusa hombros descubiertos
+ITEM_TOP_OFFSHOULDER_RED_NAME,Top hombros fuera rojo
+ITEM_TOP_CORSET_BLACK_NAME,Corsé negro
+ITEM_TOP_CORSET_PINK_NAME,Corsé rosa satinado
+ITEM_TOP_SWEATER_CREAM_NAME,Suéter crema
+ITEM_TOP_SWEATER_LILAC_NAME,Suéter lila
+ITEM_TOP_HALTER_GOLD_NAME,Top halter dorado
+ITEM_TOP_HALTER_TURQ_NAME,Top halter turquesa
+ITEM_TOP_TANK_SPORT_NAME,Top deportivo verde
+ITEM_BOTTOM_WIDE_WHITE_NAME,Pantalón palazzo blanco
+ITEM_BOTTOM_WIDE_BLACK_NAME,Pantalón palazzo negro
+ITEM_BOTTOM_PENCIL_BLACK_NAME,Falda lápiz negra
+ITEM_BOTTOM_PENCIL_RED_NAME,Falda lápiz roja
+ITEM_BOTTOM_PLEATED_PINK_NAME,Falda plisada rosa
+ITEM_BOTTOM_PLEATED_PLAID_NAME,Falda plisada lila
+ITEM_BOTTOM_CARGO_OLIVE_NAME,Pantalón cargo oliva
+ITEM_BOTTOM_CARGO_SAND_NAME,Pantalón cargo arena
+ITEM_DRESS_SLIP_CHAMPAGNE_NAME,Vestido satinado champán
+ITEM_DRESS_SLIP_LILAC_NAME,Vestido satinado lila
+ITEM_DRESS_BODYCON_BLACK_NAME,Vestido ajustado negro
+ITEM_DRESS_BODYCON_HOT_NAME,Vestido ajustado fucsia
+ITEM_DRESS_BODYCON_WHITE_NAME,Vestido corto blanco
+ITEM_GOWN_MERMAID_RED_NAME,Vestido sirena rojo
+ITEM_GOWN_MERMAID_SILVER_NAME,Vestido sirena plateado
+ITEM_OUTER_LEATHER_BLACK_NAME,Chaqueta de cuero
+ITEM_OUTER_LEATHER_WINE_NAME,Chaqueta de cuero vino
+ITEM_OUTER_DENIM_BLUE_NAME,Chaqueta de mezclilla
+ITEM_OUTER_DENIM_WHITE_NAME,Chaqueta de mezclilla blanca
+ITEM_OUTER_COAT_CAMEL_NAME,Abrigo camel
+ITEM_OUTER_COAT_BLACK_NAME,Abrigo largo negro
+ITEM_OUTER_FUR_WHITE_NAME,Estola blanca
+ITEM_OUTER_FUR_PINK_NAME,Estola rosa
+ITEM_OUTER_TRACK_PINK_NAME,Chaqueta deportiva rosa
+ITEM_OUTER_TRACK_NAVY_NAME,Chaqueta deportiva azul
+ITEM_SHOES_PLATFORMS_BLACK_NAME,Plataformas negras
+ITEM_SHOES_PLATFORMS_PINK_NAME,Plataformas rosas
+ITEM_SHOES_FLATS_NUDE_NAME,Bailarinas nude
+ITEM_SHOES_FLATS_RED_NAME,Bailarinas rojas
+ITEM_SHOES_STRAPPY_GOLD_NAME,Sandalias de tacón doradas
+ITEM_SHOES_STRAPPY_SILVER_NAME,Sandalias de tacón plateadas
+ITEM_SHOES_KNEEBOOTS_BLACK_NAME,Botas altas negras
+ITEM_SHOES_KNEEBOOTS_WHITE_NAME,Botas altas blancas
+ITEM_SHOES_SNEAKERS_PLATFORM_NAME,Tenis lila
+ITEM_ACC_HOOPS_GOLD_NAME,Aros dorados
+ITEM_ACC_HOOPS_SILVER_NAME,Aros plateados
+ITEM_ACC_STUDS_DIAMOND_NAME,Aretes de diamante
+ITEM_ACC_STUDS_PINK_NAME,Aretes pequeños rosas
+ITEM_ACC_CHOKER_BLACK_NAME,Gargantilla negra
+ITEM_ACC_CHOKER_GOLD_NAME,Gargantilla dorada
+ITEM_ACC_PEARLS_NAME,Collar de perlas
+ITEM_ACC_SHELL_NECKLACE_NAME,Collar de conchas
+ITEM_ACC_CATEYE_BLACK_NAME,Lentes ojo de gato
+ITEM_ACC_CATEYE_WHITE_NAME,Lentes ojo de gato blancos
+ITEM_ACC_ROUND_GOLD_NAME,Lentes redondos
+ITEM_ACC_SPORT_SHADES_NAME,Lentes deportivos
+ITEM_ACC_BERET_RED_NAME,Boina roja
+ITEM_ACC_BERET_BLACK_NAME,Boina negra
+ITEM_ACC_CAP_WHITE_NAME,Gorra blanca
+ITEM_ACC_CAP_PINK_NAME,Gorra rosa
+ITEM_ACC_TIARA_NAME,Tiara de reina
+ITEM_ACC_CLUTCH_SILVER_NAME,Bolso de mano plateado
+ITEM_ACC_CLUTCH_BLACK_NAME,Bolso de mano negro
+ITEM_ACC_TOTE_STRAW_NAME,Bolso de playa
+ITEM_ACC_TOTE_BROWN_NAME,Bolso grande café
+ITEM_ACC_BAG_SPORT_NAME,Bolso deportivo
+ITEM_ACC_BRACELET_GOLD_NAME,Pulsera dorada
+ITEM_ACC_BRACELET_BEADS_NAME,Pulseras de colores
+ITEM_ACC_BANGLES_GOLD_NAME,Brazaletes dorados
+ITEM_ACC_WATCH_SILVER_NAME,Reloj plateado
+ITEM_ACC_WATCH_SPORT_NAME,Reloj deportivo
+ITEM_ACC_WATCH_GOLD_NAME,Reloj de oro
+ITEM_ACC_BELT_BLACK_NAME,Cinturón negro
+ITEM_ACC_BELT_GOLD_NAME,Cinturón dorado
+ITEM_ACC_CHAIN_BELT_NAME,Cinturón de cadena
+ITEM_ACC_BELT_WHITE_NAME,Cinturón blanco
+SLOT_DRESS,Vestidos
+SLOT_OUTER,Chaquetas
+SLOT_EARRINGS,Aretes
+SLOT_NECKLACE,Collares
+SLOT_GLASSES,Lentes
+SLOT_HAT,Sombreros
+SLOT_BAG,Bolsos
+SLOT_WRIST,Pulseras
+SLOT_BELT,Cinturones
+GROUP_HAIR,Peinado
+GROUP_CLOTHES,Ropa
+GROUP_SHOES,Zapatos
+GROUP_ACC,Accesorios
+CHAR_DEX_DESC,Tu representante. Siempre tiene el teléfono en la mano y un plan nuevo.
+CHAR_DEX_HI_1,¡{name}! Justo a tiempo. Tengo tres llamadas y un café frío.
+CHAR_DEX_HI_2,"La tarde es para las entrevistas. Sonríe, que hoy te ve todo el mundo."
+CHAR_DEX_HI_3,¿Cansada? Una foto más en el hotel y nos vamos. Lo prometo.
+CHAR_VALENTINA_DESC,"Leyenda de la moda y tu mentora. Lo ha visto todo, dos veces."
+CHAR_VALENTINA_HI_1,"La elegancia empieza temprano, querida. ¿Ya desayunaste?"
+CHAR_VALENTINA_HI_2,Mira bien a la gente que entra. Cada look cuenta una historia.
+CHAR_VALENTINA_HI_3,De noche se ve quién de verdad sabe vestir.
+CHAR_SIENNA_DESC,La influencer más seguida de Brillo Bay. No le gusta compartir el brillo.
+CHAR_SIENNA_HI_1,"Ay, {name}. ¿Ese look es a propósito?"
+CHAR_SIENNA_HI_2,"No tengo tiempo, tengo una transmisión en vivo en diez minutos."
+CHAR_SIENNA_HI_3,La noche es mía. Tú puedes mirar desde la fila de atrás.
+CHAR_VERA_NAME,Vera Solís
+CHAR_VERA_DESC,Estilista sin título y amiga de la escuela. Nunca falla un consejo.
+CHAR_VERA_HI_1,¡Amiga! Te guardé la mesa de siempre.
+CHAR_VERA_HI_2,"Llegó ropa nueva a la tienda. Necesito tu opinión, ya."
+CHAR_VERA_HI_3,¿Bailamos o qué? El DJ está imparable hoy.
+CHAR_ROSA_NAME,Doña Rosa
+CHAR_ROSA_DESC,La dueña del Café Luna. Conoce todos los chismes de la bahía antes que nadie.
+CHAR_ROSA_HI_1,"Pasa, mi niña, que el pan está recién salido."
+CHAR_ROSA_HI_2,"Voy al mercado por fruta. ¡Si ves a Marco, dile que no se duerma!"
+CHAR_ROSA_HI_3,"Ya cerramos, pero para ti siempre hay un chocolate caliente."
+CHAR_SOFIA_NAME,Sofía Paz
+CHAR_SOFIA_DESC,"Periodista de Canal Brillo. Si ella lo cuenta, es noticia."
+CHAR_SOFIA_HI_1,"Buenos días, {name}. ¿Tienes un minuto para Canal Brillo?"
+CHAR_SOFIA_HI_2,Estoy siguiendo una historia. Te va a interesar.
+CHAR_SOFIA_HI_3,"El festival no duerme, y yo tampoco."
+CHAR_IRIS_NAME,Iris Moon
+CHAR_IRIS_DESC,Cantante pop que acaba de llegar a la bahía. Tímida fuera del escenario.
+CHAR_IRIS_HI_1,Estoy ensayando... ¿se escuchó muy feo?
+CHAR_IRIS_HI_2,Necesitaba ver el mar para escribir.
+CHAR_IRIS_HI_3,Hoy estreno el video en la pantalla grande. ¡Qué nervios!
+CHAR_NINA_NAME,Nina Vega
+CHAR_NINA_DESC,Entrenadora de estrellas. Dice que la fama también se entrena.
+CHAR_NINA_HI_1,¡Diez sentadillas y después hablamos!
+CHAR_NINA_HI_2,"Hidrátate, {name}. Las estrellas también sudan."
+CHAR_NINA_HI_3,Una vuelta más a la plaza y te dejo ir.
+CHAR_COCO_NAME,Coco
+CHAR_COCO_DESC,El peluquero de los famosos. Habla rápido y peina más rápido.
+CHAR_COCO_HI_1,¡Ese pelo me está llamando a gritos!
+CHAR_COCO_HI_2,Tengo cinco cabezas antes de la sesión. Habla mientras peino.
+CHAR_COCO_HI_3,Detrás de cada pasarela hay un peine. El mío.
+CHAR_OLIVIA_NAME,Olivia Brandt
+CHAR_OLIVIA_DESC,Productora de cine. Busca caras nuevas para su próxima película.
+CHAR_OLIVIA_HI_1,El cine se hace de madrugada y con mucho café.
+CHAR_OLIVIA_HI_2,Estoy viendo lugares para filmar. Este me gusta.
+CHAR_OLIVIA_HI_3,Una buena escena necesita buena luz. Y buenos secretos.
+CHAR_LUPE_NAME,Lupe Marín
+CHAR_LUPE_DESC,Presidenta de tu club de fans. Tiene un álbum con todas tus fotos.
+CHAR_LUPE_HI_1,¡¡{name}!! ¿Me firmas la camiseta? ¡Otra vez!
+CHAR_LUPE_HI_2,El club de fans tiene reunión hoy. ¡Somos cuarenta!
+CHAR_LUPE_HI_3,¡Te vi en la tele! Grité tanto que mi mamá se asustó.
+FACE_CLASICA,Clásica
+FACE_DULCE,Dulce
+FACE_FELINA,Felina
+FACE_SOLEADA,Soleada
+FACE_GLAM,Glam
+FACE_LUNA,Luna
+FACE_PORCELANA,Porcelana
+FACE_CANELA,Canela
+ITEM_HAIR_AFRO_BLACK_NAME,Afro negro
+ITEM_HAIR_PIXIE_BROWN_NAME,Pixie castaño
+ITEM_HAIR_TWINTAILS_PINK_NAME,Dos colas rosas
+ITEM_HAIR_BEEHIVE_BLONDE_NAME,Moño alto rubio
+ITEM_HAIR_WAVES_CARAMEL_NAME,Ondas caramelo
+STAGE_1,Novios
+STAGE_2,Comprometidos
+STAGE_3,Casados
+HOME_STUDIO,Estudio rosa
+HOME_STUDIO_DESC,"Pequeño, con vista a la ciudad. Tu primer hogar."
+HOME_LOFT,Loft de ladrillo
+HOME_LOFT_DESC,Ventanal enorme y estilo de artista.
+HOME_VILLA,Villa frente al mar
+HOME_VILLA_DESC,"Arcos blancos, palmeras y olas."
+HOME_PENTHOUSE,Penthouse de cristal
+HOME_PENTHOUSE_DESC,"Toda la ciudad a tus pies, con candelabro."
+DECOR_SLOT_SOFA,Sofá
+DECOR_SLOT_RUG,Alfombra
+DECOR_SLOT_PLANT,Planta
+DECOR_SLOT_LAMP,Lámpara
+DECOR_SLOT_ART,Pared
+DECOR_SLOT_SPECIAL,Especial
+DECOR_SOFA_PINK,Sofá rosa chicle
+DECOR_SOFA_TEAL,Sofá turquesa
+DECOR_SOFA_VELVET,Sofá de terciopelo
+DECOR_RUG_PINK,Alfombra redonda
+DECOR_RUG_STAR,Alfombra estrella
+DECOR_PLANT_MONSTERA,Monstera
+DECOR_PLANT_PALM,Palmera en maceta
+DECOR_LAMP_FLOOR,Lámpara de pie
+DECOR_LAMP_STAR,Lámpara estrella
+DECOR_ART_POSTER,Cuadro de estrella
+DECOR_ART_MIRROR,Espejo dorado
+DECOR_ART_NEON,Neón de corazón
+DECOR_SPECIAL_VANITY,Tocador con luces
+DECOR_SPECIAL_AQUARIUM,Acuario
+DECOR_SPECIAL_PIANO,Piano blanco
+PET_CAT,Gatita Nube
+PET_CAT_DESC,Tranquila y elegante.
+PET_BUNNY,Conejita Algodón
+PET_BUNNY_DESC,Suave y curiosa.
+PET_DOG,Pomerania Canela
+PET_DOG_DESC,Una bolita de energía.
+PET_PARROT,Loro Mango
+PET_PARROT_DESC,Repite tu nombre.
+PET_PIG,Mini cerdita Rosi
+PET_PIG_DESC,La más famosa de la bahía.
+EVT_GLAM,Semana Glam
+EVT_GLAM_DESC,Gana Duelos de Estilo esta semana. El premio final es un vestido sirena de estrellas.
+EVT_SUMMER,Fiesta de verano
+EVT_SUMMER_DESC,Termina trabajos esta semana y llévate unos lentes de verano exclusivos.
+EVT_LOVE,Semana del amor
+EVT_LOVE_DESC,Sal a citas esta semana. Premio final: perlas rosa del amor.
+EVT_INFLUENCER,Reto influencer
+EVT_INFLUENCER_DESC,Publica selfies en Redes. Premio final: la tiara influencer.
+EVT_SHOPPING,Maratón de compras
+EVT_SHOPPING_DESC,Compra ropa nueva esta semana y gana un clutch dorado.
+EVT_GOSSIP,Chismes de la bahía
+EVT_GOSSIP_DESC,Termina historias de la bahía. Premio final: un abrigo rosa exclusivo.
+ITEM_DRESS_WEDDING_WHITE_NAME,Vestido de novia
+ITEM_EVT_GOWN_STARS_NAME,Sirena de estrellas
+ITEM_EVT_GLASSES_SUN_NAME,Lentes de verano
+ITEM_EVT_NECKLACE_HEART_NAME,Perlas rosa del amor
+ITEM_EVT_TIARA_STAR_NAME,Tiara influencer
+ITEM_EVT_CLUTCH_GOLD_NAME,Clutch dorado
+ITEM_EVT_COAT_PINK_NAME,Abrigo rosa de chisme
+FEED_POST_SELFIE,Look de hoy en clave %s. ¿Qué opinan?
+FEED_POST_JOB,"Día de trabajo en %s. ¡Gracias, equipo!"
+FEED_POST_DATE,Una tarde increíble con %s...
+FEED_POST_CONTEST,¡Gané el Duelo de Estilo! Gracias por votar.
+FEED_POST_TRAVEL,"¡Hola, %s! Recién llegada."
+FEED_POST_HOME,¡Casa nueva! Bienvenidos a mi %s.
+FEED_POST_PET,"Les presento a %s, el nuevo amor de mi vida."
+FEED_POST_STAGE_1,Es oficial: %s y yo somos novios.
+FEED_POST_STAGE_2,¡Dije que sí! Comprometida con %s.
+FEED_POST_STAGE_3,"¡Nos casamos! Gracias, %s, por todo."
+FEED_C_ANY_1,¡Reina!
+FEED_C_ANY_2,"Te amo, {name}"
+FEED_C_ANY_3,Ese look es todo
+FEED_C_ANY_4,¿Dónde compraste eso?
+FEED_C_ANY_5,Mi inspiración diaria
+FEED_C_ANY_6,Primera en comentar
+FEED_C_ANY_7,Brillas siempre
+FEED_C_ANY_8,Ícono total
+FEED_C_ANY_9,Quiero tu vida
+FEED_C_ANY_10,Saludos desde Aurora
+FEED_C_ANY_11,No puedo con tanta belleza
+FEED_C_ANY_12,Te sigo desde el día uno
+FEED_C_ANY_13,¡Más fotos así!
+FEED_C_ANY_14,La más guapa de la bahía
+FEED_C_SELFIE_1,Ese color te queda perfecto
+FEED_C_SELFIE_2,"Tutorial de maquillaje, porfa"
+FEED_C_SELFIE_3,La moda eres tú
+FEED_C_SELFIE_4,Copiando este look mañana
+FEED_C_JOB_1,Qué trabajadora
+FEED_C_JOB_2,Quiero ese trabajo
+FEED_C_JOB_3,Imparable
+FEED_C_DATE_1,¿Quién es él?
+FEED_C_DATE_2,Hacen linda pareja
+FEED_C_DATE_3,"Ay, el amor"
+FEED_C_CONTEST_1,Merecido
+FEED_C_CONTEST_2,Los jueces tenían razón
+FEED_C_CONTEST_3,Campeona de estilo
+FEED_C_TRAVEL_1,Llévame contigo
+FEED_C_TRAVEL_2,Qué lugar tan bonito
+FEED_C_TRAVEL_3,Disfruta el viaje
+FEED_C_HOME_1,Qué casa tan linda
+FEED_C_HOME_2,"Haz un tour, porfa"
+FEED_C_HOME_3,"Ese sofá, por favor"
+FEED_C_PET_1,¡Qué ternura!
+FEED_C_PET_2,Más fotos de la mascota
+FEED_C_PET_3,Lo amo
+FEED_C_ROMANCE_1,Lloré de emoción
+FEED_C_ROMANCE_2,Felicidades a los dos
+FEED_C_ROMANCE_3,La pareja del año
+FEED_C_ROMANCE_4,Los shippeo desde siempre
+CHAR_JOHAN_NAME,Johan
+CHAR_JOHAN_DESC,"Programa videojuegos en el Estudio Brillo y lee cómics en el Café Luna. Tímido, divertido y muy, muy nerd."
+CHAR_MAFE_NAME,Mafe
+CHAR_MAFE_DESC,Tu mejor amiga de toda la vida. Sabe todos tus secretos y siempre tiene un plan.
+CHAR_MAFE_HI_1,"¡Amigaaa! Te pedí tu café de siempre, hoy invito yo."
+CHAR_MAFE_HI_2,"Vamos de compras, necesito tu ojo de estrella."
+CHAR_MAFE_HI_3,"Esta noche se baila, no acepto un no."
+CHAR_ISABELA_NAME,Isabela
+CHAR_ISABELA_DESC,Elegante hasta en pijama. Te presta sus tacones y sus mejores consejos.
+CHAR_ISABELA_HI_1,"Buenos días, estrella. ¿Desayuno elegante en el hotel?"
+CHAR_ISABELA_HI_2,Este vestido grita tu nombre. Pruébatelo.
+CHAR_ISABELA_HI_3,Mira esa vista. Esta ciudad es nuestra.
+CHAR_ANDREA_NAME,Andrea
+CHAR_ANDREA_DESC,Pura energía. Te lleva a correr al amanecer y a gritar en el estadio.
+CHAR_ANDREA_HI_1,"¡Vamos, una vuelta más por la playa!"
+CHAR_ANDREA_HI_2,"¡Gol! Bueno, casi. ¡Pero qué emoción!"
+CHAR_ANDREA_HI_3,Helado en la plaza. Nos lo ganamos.
+CHAR_ALEJANDRA_NAME,Alejandra
+CHAR_ALEJANDRA_DESC,La reina de la noche. Conoce a todos los DJ y todas las listas VIP.
+CHAR_ALEJANDRA_HI_1,"¡Te vi en la tele, saliste divina!"
+CHAR_ALEJANDRA_HI_2,En la pasarela todos te miraban a ti.
+CHAR_ALEJANDRA_HI_3,"Estás en la lista VIP, obvio."
+CHAR_ALEJANDRA_S_NAME,Alejandra S.
+CHAR_ALEJANDRA_S_DESC,La artista del grupo. Lleva un cuaderno y te dibuja en todas partes.
+CHAR_ALEJANDRA_S_HI_1,Te dibujé junto a este cuadro. Quedaste mejor que la obra.
+CHAR_ALEJANDRA_S_HI_2,¿Un café y unos bocetos? Te guardé silla.
+CHAR_ALEJANDRA_S_HI_3,Película romántica y palomitas. Yo invito.
+CHAR_SAM_NAME,Sam
+CHAR_SAM_DESC,"El rebelde alternativo del grupo. Hace música, edita tus videos y casi nunca duerme."
+CHAR_SAM_HI_1,Grabé una pista nueva. Le falta tu voz.
+CHAR_SAM_HI_2,"¡Este festival es lo máximo, ven al escenario!"
+CHAR_SAM_HI_3,Te edité un video y ya es viral.
+CHAR_VALEN_NAME,Valentina
+CHAR_VALEN_DESC,"Siempre bronceada y feliz. Si hay sol, música o mar, ahí está Valentina."
+CHAR_VALEN_HI_1,¡Qué sol! Ponte bloqueador y vamos al mar.
+CHAR_VALEN_HI_2,"Piscina, jugo de coco y chismes. El plan perfecto."
+CHAR_VALEN_HI_3,¡A bailar bajo las estrellas!
+DATE_DATE_JOHAN_TITLE,Estrellas y videojuegos
+DATE_DATE_JOHAN_CLIENT,Cita
+DATE_DATE_JOHAN_TASK_1,Contar estrellas fugaces
+DATE_DATE_JOHAN_TASK_2,Jugar su videojuego
+DATE_DATE_JOHAN_TASK_3,Compartir audífonos
+PET_ZEUS,Schnauzer Zeus
+PET_ZEUS_DESC,"Barbudo, valiente y el guardián de la casa."
+PET_PANELITA,Gatita Panelita
+PET_PANELITA_DESC,Dulce como la panela y dormilona.
+PET_MADRIGAL,Gata Madrigal
+PET_MADRIGAL_DESC,Elegante y misteriosa. Canta a su manera.
+PET_SARA,Gatita Sara
+PET_SARA_DESC,"Traviesa, cariñosa y de tres colores."

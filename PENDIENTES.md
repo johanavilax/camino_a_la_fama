@@ -1,0 +1,47 @@
+# Camino a la Fama: pendientes (actualizado 18 dic 2026)
+
+Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió de esta lista
+(queda en la historia de git y en el resumen del final).
+
+## Falta
+
+1. **Laura por piezas: terminar el armario.** Ya funciona en Armario, Tienda, Creador, lugares y
+   escenas con 4 pelos, 14 partes de arriba, 16 de abajo, 12 vestidos y 10 zapatos, mezclables en
+   tiempo real (ver README, "Laura por piezas"). Falta:
+   - chaquetas y accesorios por capas (con eso puesto vuelve la muñeca vieja);
+   - otros peinados (bob, cola, rizos, pixie, trenza, moño bajo): el prompt ya se le dio a Johan.
+     Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
+   - el resto de la ropa de la tienda sin dibujo (aparece en `items.json` sin `"art"`);
+   - poses 2 a 5 (`data/poses.json`) para el concurso de modelaje, con su ropa por pose.
+2. **Tono de piel y caras de Laura por piezas.** El tono de piel se puede sacar por código (ya
+   probado: falta pulir manchitas en el cuello en los tonos oscuros) y conectarlo con la cara que se
+   elige al crear. Las formas de cara necesitan una hoja de IA de 4 a 6 cabezas.
+3. **Salón de belleza con la Laura nueva.** Maquillaje (labios, sombra, rubor) y tinte de pelo como
+   cambios de color sobre las capas. El tinte ya se puede: `tools/recolor_layers.py`.
+4. **Personajes con el arte nuevo.** Prompts entregados: amigas + Johan + Sam en una imagen, y las
+   rivales del Duelo de Estilo (Sienna Vale, Mía Castell, Ivy Dalloway, Camila Ferré) con 5 looks,
+   uno por estilo, para usar en las batallas de outfits. Faltan sus imágenes y meterlas al juego.
+   También falta saber cómo son de verdad Johan y las amigas (hoy son una suposición).
+5. **Vestir a Johan para la boda** (elegir traje entre 3 o 4 dibujos, guardado en `relationships`).
+6. **Escenas por zona** (`art/bg/<lugar>_1..3`): las tienen Café Luna, Estudio, Playa y Club.
+   Los 22 fondos principales ya son nuevos; faltan escenas por zona de los otros 18 lugares.
+7. **Más minijuegos**: más variedad de poses de pasarela.
+8. **Parpadeo** de los personajes (la respiración ya está).
+9. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
+   Detalle menor: si la energía se llena en una pantalla completa y se cierra la partida, el aviso
+   puede salir en la partida siguiente.
+10. **Detalles de mascotas**: el conejo tiene un borde oscuro y el loro una rama suelta.
+11. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).
+
+## Por confirmar con Johan
+
+- Balance: el último rango bajó de 10 a 8 millones de fans; dinero y tiempos sin cambios.
+- Dedicatoria de Johan para ella (se lee desde el Perfil).
+- Minijuegos «Foto con encuadre» y «Maquillaje rápido».
+
+## Ya hecho (resumen)
+
+Laura por piezas en el Armario y la ciudad; 22 fondos nuevos; tutorial corto; muebles arrastrables;
+citas con minijuegos románticos; respiración; arte IA de personajes, clientes y mascotas; Johan como
+novio final; historia con Marco, Johan y el final en Australis; amigas y sus historias; 8 minijuegos;
+esperas entre trabajos y citas; graphify para IAs (`AGENTS.md`, `tools/gd_graph.py`).

@@ -1,0 +1,278 @@
+{
+ "styles": {
+  "casual": "STYLE_CASUAL",
+  "elegante": "STYLE_ELEGANTE",
+  "fiesta": "STYLE_FIESTA",
+  "playa": "STYLE_PLAYA",
+  "deportivo": "STYLE_DEPORTIVO"
+ },
+ "slots": [
+  {
+   "id": "hair",
+   "name": "SLOT_HAIR",
+   "group": "hair",
+   "optional": false
+  },
+  {
+   "id": "top",
+   "name": "SLOT_TOP",
+   "group": "clothes",
+   "optional": false
+  },
+  {
+   "id": "bottom",
+   "name": "SLOT_BOTTOM",
+   "group": "clothes",
+   "optional": false
+  },
+  {
+   "id": "dress",
+   "name": "SLOT_DRESS",
+   "group": "clothes",
+   "optional": true
+  },
+  {
+   "id": "outer",
+   "name": "SLOT_OUTER",
+   "group": "clothes",
+   "optional": true
+  },
+  {
+   "id": "shoes",
+   "name": "SLOT_SHOES",
+   "group": "shoes",
+   "optional": false
+  },
+  {
+   "id": "earrings",
+   "name": "SLOT_EARRINGS",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "necklace",
+   "name": "SLOT_NECKLACE",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "glasses",
+   "name": "SLOT_GLASSES",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "hat",
+   "name": "SLOT_HAT",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "bag",
+   "name": "SLOT_BAG",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "wrist",
+   "name": "SLOT_WRIST",
+   "group": "acc",
+   "optional": true
+  },
+  {
+   "id": "belt",
+   "name": "SLOT_BELT",
+   "group": "acc",
+   "optional": true
+  }
+ ],
+ "relation_levels": [
+  "RELATION_0",
+  "RELATION_1",
+  "RELATION_2",
+  "RELATION_3",
+  "RELATION_4"
+ ],
+ "start_outfit": {
+  "hair": "hair_long_brown",
+  "top": "top_tshirt_white",
+  "bottom": "bottom_jeans_blue",
+  "dress": "",
+  "outer": "",
+  "shoes": "shoes_sneakers_white",
+  "earrings": "",
+  "necklace": "",
+  "glasses": "",
+  "hat": "",
+  "bag": "",
+  "wrist": "",
+  "belt": ""
+ },
+ "start_city": "brillo",
+ "slot_groups": [
+  {
+   "id": "hair",
+   "name": "GROUP_HAIR"
+  },
+  {
+   "id": "clothes",
+   "name": "GROUP_CLOTHES"
+  },
+  {
+   "id": "shoes",
+   "name": "GROUP_SHOES"
+  },
+  {
+   "id": "acc",
+   "name": "GROUP_ACC"
+  }
+ ],
+ "faces": [
+  {
+   "id": "clasica",
+   "name": "FACE_CLASICA",
+   "skin": "#e8b08b",
+   "eyes": "#6b3f22",
+   "lips": "#c8466a",
+   "shadow": "#c75c9e73",
+   "brows": "#4a2c1c",
+   "eye_scale": 1.32,
+   "eye_tilt": 0,
+   "freckles": false,
+   "mole": false
+  },
+  {
+   "id": "dulce",
+   "name": "FACE_DULCE",
+   "skin": "#f3d0b5",
+   "eyes": "#4a7fb0",
+   "lips": "#e07a8a",
+   "shadow": "#e8a0c880",
+   "brows": "#6b4a2b",
+   "eye_scale": 1.42,
+   "eye_tilt": 0,
+   "freckles": true,
+   "mole": false
+  },
+  {
+   "id": "felina",
+   "name": "FACE_FELINA",
+   "skin": "#c88a5e",
+   "eyes": "#3f6e5a",
+   "lips": "#9a2f4f",
+   "shadow": "#7a4a9a80",
+   "brows": "#2a1a12",
+   "eye_scale": 1.24,
+   "eye_tilt": 2.6,
+   "freckles": false,
+   "mole": false
+  },
+  {
+   "id": "soleada",
+   "name": "FACE_SOLEADA",
+   "skin": "#d9a07a",
+   "eyes": "#8a5a2b",
+   "lips": "#ff6f61",
+   "shadow": "#ffb36b80",
+   "brows": "#5b3a29",
+   "eye_scale": 1.36,
+   "eye_tilt": 0.6,
+   "freckles": true,
+   "mole": false
+  },
+  {
+   "id": "glam",
+   "name": "FACE_GLAM",
+   "skin": "#8a5a3c",
+   "eyes": "#3d2516",
+   "lips": "#b5442e",
+   "shadow": "#d4a01780",
+   "brows": "#1d1514",
+   "eye_scale": 1.3,
+   "eye_tilt": 1.4,
+   "freckles": false,
+   "mole": true
+  },
+  {
+   "id": "luna",
+   "name": "FACE_LUNA",
+   "skin": "#a8704a",
+   "eyes": "#5a3a22",
+   "lips": "#c8466a",
+   "shadow": "#b05cff73",
+   "brows": "#2a1a12",
+   "eye_scale": 1.38,
+   "eye_tilt": 0.8,
+   "freckles": false,
+   "mole": false
+  },
+  {
+   "id": "porcelana",
+   "name": "FACE_PORCELANA",
+   "skin": "#f7dcc8",
+   "eyes": "#3d5a80",
+   "lips": "#d7263d",
+   "shadow": "#8aa6d680",
+   "brows": "#3a2418",
+   "eye_scale": 1.4,
+   "eye_tilt": 0.4,
+   "freckles": false,
+   "mole": true
+  },
+  {
+   "id": "canela",
+   "name": "FACE_CANELA",
+   "skin": "#6e4630",
+   "eyes": "#2b1a10",
+   "lips": "#9a2f4f",
+   "shadow": "#e7b84a80",
+   "brows": "#120c08",
+   "eye_scale": 1.3,
+   "eye_tilt": 1.8,
+   "freckles": false,
+   "mole": false
+  }
+ ],
+ "creator": {
+  "hair": [
+   "hair_long_brown",
+   "hair_long_black",
+   "hair_bob_blonde",
+   "hair_pony_brown",
+   "hair_curly_red",
+   "hair_pony_blonde",
+   "hair_bun_black",
+   "hair_long_caramel",
+   "hair_afro_black",
+   "hair_pixie_brown",
+   "hair_waves_caramel"
+  ],
+  "top": [
+   "top_tshirt_white",
+   "top_tank_coral",
+   "top_crop_black",
+   "top_sweater_cream",
+   "top_offshoulder_white",
+   "top_tshirt_sport"
+  ],
+  "bottom": [
+   "bottom_jeans_blue",
+   "bottom_shorts_denim",
+   "bottom_leggings",
+   "bottom_skirt_white",
+   "bottom_pleated_pink",
+   "bottom_cargo_olive"
+  ],
+  "shoes": [
+   "shoes_sneakers_white",
+   "shoes_sandals",
+   "shoes_flats_nude",
+   "shoes_heels_black",
+   "shoes_running"
+  ]
+ },
+ "repeat_hours": {
+  "job": 4,
+  "date": 8
+ }
+}

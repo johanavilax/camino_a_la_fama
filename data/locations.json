@@ -1,0 +1,408 @@
+[
+ {
+  "id": "cafe",
+  "city": "brillo",
+  "name": "LOC_CAFE_NAME",
+  "short": "LOC_CAFE_SHORT",
+  "desc": "LOC_CAFE_DESC",
+  "color": "#c9785b",
+  "min_rank": 0,
+  "bg": "cafe",
+  "map": [
+   0.1979,
+   0.5185
+  ],
+  "jobs": [
+   "cafe_barista",
+   "cafe_menu",
+   "cafe_influencer"
+  ]
+ },
+ {
+  "id": "estudio",
+  "city": "brillo",
+  "name": "LOC_ESTUDIO_NAME",
+  "short": "LOC_ESTUDIO_SHORT",
+  "desc": "LOC_ESTUDIO_DESC",
+  "color": "#7a5cff",
+  "min_rank": 0,
+  "bg": "estudio",
+  "map": [
+   0.3958,
+   0.2778
+  ],
+  "jobs": [
+   "estudio_primera",
+   "estudio_catalogo",
+   "estudio_retratos",
+   "estudio_portada"
+  ]
+ },
+ {
+  "id": "playa",
+  "city": "brillo",
+  "name": "LOC_PLAYA_NAME",
+  "short": "LOC_PLAYA_SHORT",
+  "desc": "LOC_PLAYA_DESC",
+  "color": "#1fb5c9",
+  "min_rank": 1,
+  "bg": "playa",
+  "map": [
+   0.6771,
+   0.787
+  ],
+  "jobs": [
+   "playa_comercial",
+   "playa_video",
+   "playa_voley"
+  ]
+ },
+ {
+  "id": "club",
+  "city": "brillo",
+  "name": "LOC_CLUB_NAME",
+  "short": "LOC_CLUB_SHORT",
+  "desc": "LOC_CLUB_DESC",
+  "color": "#e0338a",
+  "min_rank": 1,
+  "bg": "club",
+  "map": [
+   0.5625,
+   0.5185
+  ],
+  "jobs": [
+   "club_lanzamiento",
+   "club_vip",
+   "club_cumple"
+  ]
+ },
+ {
+  "id": "boutique",
+  "city": "brillo",
+  "name": "LOC_BOUTIQUE_NAME",
+  "short": "LOC_BOUTIQUE_SHORT",
+  "desc": "LOC_BOUTIQUE_DESC",
+  "color": "#d4a017",
+  "min_rank": 2,
+  "bg": "boutique",
+  "map": [
+   0.2917,
+   0.7685
+  ],
+  "jobs": [
+   "boutique_desfile",
+   "boutique_joyas",
+   "boutique_marca"
+  ]
+ },
+ {
+  "id": "tv",
+  "city": "brillo",
+  "name": "LOC_TV_NAME",
+  "short": "LOC_TV_SHORT",
+  "desc": "LOC_TV_DESC",
+  "color": "#3c7be0",
+  "min_rank": 2,
+  "bg": "tv",
+  "map": [
+   0.6979,
+   0.213
+  ],
+  "jobs": [
+   "tv_entrevista",
+   "tv_jurado",
+   "tv_cocina",
+   "tv_reality"
+  ]
+ },
+ {
+  "id": "hotel",
+  "city": "brillo",
+  "name": "LOC_HOTEL_NAME",
+  "short": "LOC_HOTEL_SHORT",
+  "desc": "LOC_HOTEL_DESC",
+  "color": "#a23a4f",
+  "min_rank": 3,
+  "bg": "hotel",
+  "map": [
+   0.7812,
+   0.4815
+  ],
+  "jobs": [
+   "hotel_alfombra",
+   "hotel_gala",
+   "hotel_premios",
+   "hotel_boda"
+  ]
+ },
+ {
+  "id": "yate",
+  "city": "esmeralda",
+  "name": "LOC_YATE_NAME",
+  "short": "LOC_YATE_SHORT",
+  "desc": "LOC_YATE_DESC",
+  "color": "#14a3b8",
+  "min_rank": 3,
+  "bg": "yate",
+  "map": [
+   0.7812,
+   0.6481
+  ],
+  "jobs": [
+   "yate_fiesta",
+   "yate_campana"
+  ]
+ },
+ {
+  "id": "resort",
+  "city": "esmeralda",
+  "name": "LOC_RESORT_NAME",
+  "short": "LOC_RESORT_SHORT",
+  "desc": "LOC_RESORT_DESC",
+  "color": "#2fbf71",
+  "min_rank": 3,
+  "bg": "resort",
+  "map": [
+   0.3229,
+   0.7037
+  ],
+  "jobs": [
+   "resort_piscina",
+   "resort_spa"
+  ]
+ },
+ {
+  "id": "mercado",
+  "city": "esmeralda",
+  "name": "LOC_MERCADO_NAME",
+  "short": "LOC_MERCADO_SHORT",
+  "desc": "LOC_MERCADO_DESC",
+  "color": "#f28c28",
+  "min_rank": 3,
+  "bg": "mercado",
+  "map": [
+   0.1562,
+   0.3889
+  ],
+  "jobs": [
+   "mercado_disenadores",
+   "mercado_comida"
+  ]
+ },
+ {
+  "id": "faro",
+  "city": "esmeralda",
+  "name": "LOC_FARO_NAME",
+  "short": "LOC_FARO_SHORT",
+  "desc": "LOC_FARO_DESC",
+  "color": "#e8566c",
+  "min_rank": 4,
+  "bg": "faro",
+  "map": [
+   0.8438,
+   0.2593
+  ],
+  "jobs": [
+   "faro_campana",
+   "faro_propuesta"
+  ]
+ },
+ {
+  "id": "festival",
+  "city": "esmeralda",
+  "name": "LOC_FESTIVAL_NAME",
+  "short": "LOC_FESTIVAL_SHORT",
+  "desc": "LOC_FESTIVAL_DESC",
+  "color": "#b05cff",
+  "min_rank": 4,
+  "bg": "festival",
+  "map": [
+   0.4688,
+   0.2778
+  ],
+  "jobs": [
+   "festival_escenario",
+   "festival_backstage"
+  ]
+ },
+ {
+  "id": "plaza",
+  "city": "aurora",
+  "name": "LOC_PLAZA_NAME",
+  "short": "LOC_PLAZA_SHORT",
+  "desc": "LOC_PLAZA_DESC",
+  "color": "#3c7be0",
+  "min_rank": 5,
+  "bg": "plaza",
+  "map": [
+   0.4792,
+   0.5185
+  ],
+  "jobs": [
+   "plaza_pantalla",
+   "plaza_firma"
+  ]
+ },
+ {
+  "id": "rooftop",
+  "city": "aurora",
+  "name": "LOC_ROOFTOP_NAME",
+  "short": "LOC_ROOFTOP_SHORT",
+  "desc": "LOC_ROOFTOP_DESC",
+  "color": "#7a5cff",
+  "min_rank": 5,
+  "bg": "rooftop",
+  "map": [
+   0.2917,
+   0.3056
+  ],
+  "jobs": [
+   "rooftop_lanzamiento",
+   "rooftop_fiesta"
+  ]
+ },
+ {
+  "id": "estadio",
+  "city": "aurora",
+  "name": "LOC_ESTADIO_NAME",
+  "short": "LOC_ESTADIO_SHORT",
+  "desc": "LOC_ESTADIO_DESC",
+  "color": "#e0338a",
+  "min_rank": 6,
+  "bg": "estadio",
+  "map": [
+   0.7708,
+   0.7222
+  ],
+  "jobs": [
+   "estadio_medio",
+   "estadio_himno"
+  ]
+ },
+ {
+  "id": "museo",
+  "city": "aurora",
+  "name": "LOC_MUSEO_NAME",
+  "short": "LOC_MUSEO_SHORT",
+  "desc": "LOC_MUSEO_DESC",
+  "color": "#d4a017",
+  "min_rank": 5,
+  "bg": "museo",
+  "map": [
+   0.6771,
+   0.2778
+  ],
+  "jobs": [
+   "museo_gala",
+   "museo_portada"
+  ]
+ },
+ {
+  "id": "cine",
+  "city": "aurora",
+  "name": "LOC_CINE_NAME",
+  "short": "LOC_CINE_SHORT",
+  "desc": "LOC_CINE_DESC",
+  "color": "#a23a4f",
+  "min_rank": 6,
+  "bg": "cine",
+  "map": [
+   0.2188,
+   0.7963
+  ],
+  "jobs": [
+   "cine_casting",
+   "cine_rodaje"
+  ]
+ },
+ {
+  "id": "pasarela",
+  "city": "lumiere",
+  "name": "LOC_PASARELA_NAME",
+  "short": "LOC_PASARELA_SHORT",
+  "desc": "LOC_PASARELA_DESC",
+  "color": "#ff4f9a",
+  "min_rank": 7,
+  "bg": "pasarela",
+  "map": [
+   0.5,
+   0.4815
+  ],
+  "jobs": [
+   "pasarela_abrir",
+   "pasarela_cerrar"
+  ]
+ },
+ {
+  "id": "castillo",
+  "city": "lumiere",
+  "name": "LOC_CASTILLO_NAME",
+  "short": "LOC_CASTILLO_SHORT",
+  "desc": "LOC_CASTILLO_DESC",
+  "color": "#8a6bd1",
+  "min_rank": 7,
+  "bg": "castillo",
+  "map": [
+   0.7604,
+   0.3333
+  ],
+  "jobs": [
+   "castillo_gala",
+   "castillo_sesion"
+  ]
+ },
+ {
+  "id": "bistro",
+  "city": "lumiere",
+  "name": "LOC_BISTRO_NAME",
+  "short": "LOC_BISTRO_SHORT",
+  "desc": "LOC_BISTRO_DESC",
+  "color": "#c9785b",
+  "min_rank": 7,
+  "bg": "bistro",
+  "map": [
+   0.2917,
+   0.3333
+  ],
+  "jobs": [
+   "bistro_entrevista",
+   "bistro_libro"
+  ]
+ },
+ {
+  "id": "galeria",
+  "city": "lumiere",
+  "name": "LOC_GALERIA_NAME",
+  "short": "LOC_GALERIA_SHORT",
+  "desc": "LOC_GALERIA_DESC",
+  "color": "#e7b84a",
+  "min_rank": 8,
+  "bg": "galeria",
+  "map": [
+   0.375,
+   0.7222
+  ],
+  "jobs": [
+   "galeria_joyas",
+   "galeria_coleccion"
+  ]
+ },
+ {
+  "id": "cinemar",
+  "city": "lumiere",
+  "name": "LOC_CINEMAR_NAME",
+  "short": "LOC_CINEMAR_SHORT",
+  "desc": "LOC_CINEMAR_DESC",
+  "color": "#b3122e",
+  "min_rank": 8,
+  "bg": "cinemar",
+  "map": [
+   0.7188,
+   0.7593
+  ],
+  "jobs": [
+   "cinemar_alfombra",
+   "cinemar_premio"
+  ]
+ }
+]

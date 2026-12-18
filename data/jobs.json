@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "cafe_barista",
+  "location": "cafe",
+  "title": "JOB_CAFE_BARISTA_TITLE",
+  "client": "JOB_CAFE_BARISTA_CLIENT",
+  "min_rank": 0,
+  "money": 120,
+  "fans": 60,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_CAFE_BARISTA_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "JOB_CAFE_BARISTA_TASK_2",
+    "taps": 3
+   },
+   {
+    "name": "JOB_CAFE_BARISTA_TASK_3",
+    "taps": 3
+   }
+  ]
+ },
+ {
+  "id": "cafe_menu",
+  "location": "cafe",
+  "title": "JOB_CAFE_MENU_TITLE",
+  "client": "JOB_CAFE_MENU_CLIENT",
+  "min_rank": 0,
+  "money": 180,
+  "fans": 90,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_CAFE_MENU_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "JOB_CAFE_MENU_TASK_2",
+    "taps": 4
+   },
+   {
+    "name": "JOB_CAFE_MENU_TASK_3",
+    "taps": 3
+   }
+  ]
+ },
+ {
+  "id": "estudio_primera",
+  "location": "estudio",
+  "title": "JOB_ESTUDIO_PRIMERA_TITLE",
+  "client": "JOB_ESTUDIO_PRIMERA_CLIENT",
+  "min_rank": 0,
+  "money": 250,
+  "fans": 140,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_ESTUDIO_PRIMERA_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "JOB_ESTUDIO_PRIMERA_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "JOB_ESTUDIO_PRIMERA_TASK_3",
+    "taps": 4
+   }
+  ]
+ },
+ {
+  "id": "estudio_catalogo",
+  "location": "estudio",
+  "title": "JOB_ESTUDIO_CATALOGO_TITLE",
+  "client": "JOB_ESTUDIO_CATALOGO_CLIENT",
+  "min_rank": 0,
+  "money": 320,
+  "fans": 170,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_ESTUDIO_CATALOGO_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "JOB_ESTUDIO_CATALOGO_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "JOB_ESTUDIO_CATALOGO_TASK_3",
+    "taps": 4
+   }
+  ]
+ },
+ {
+  "id": "playa_comercial",
+  "location": "playa",
+  "title": "JOB_PLAYA_COMERCIAL_TITLE",
+  "client": "JOB_PLAYA_COMERCIAL_CLIENT",
+  "min_rank": 1,
+  "money": 600,
+  "fans": 380,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_PLAYA_COMERCIAL_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_PLAYA_COMERCIAL_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "JOB_PLAYA_COMERCIAL_TASK_3",
+    "taps": 4
+   }
+  ]
+ },
+ {
+  "id": "playa_video",
+  "location": "playa",
+  "title": "JOB_PLAYA_VIDEO_TITLE",
+  "client": "JOB_PLAYA_VIDEO_CLIENT",
+  "min_rank": 1,
+  "money": 200,
+  "fans": 520,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_PLAYA_VIDEO_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "JOB_PLAYA_VIDEO_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "JOB_PLAYA_VIDEO_TASK_3",
+    "taps": 5
+   }
+  ]
+ },
+ {
+  "id": "club_lanzamiento",
+  "location": "club",
+  "title": "JOB_CLUB_LANZAMIENTO_TITLE",
+  "client": "JOB_CLUB_LANZAMIENTO_CLIENT",
+  "min_rank": 1,
+  "money": 700,
+  "fans": 450,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_CLUB_LANZAMIENTO_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_CLUB_LANZAMIENTO_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "JOB_CLUB_LANZAMIENTO_TASK_3",
+    "taps": 6
+   }
+  ]
+ },
+ {
+  "id": "club_vip",
+  "location": "club",
+  "title": "JOB_CLUB_VIP_TITLE",
+  "client": "JOB_CLUB_VIP_CLIENT",
+  "min_rank": 1,
+  "money": 900,
+  "fans": 420,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_CLUB_VIP_TASK_1",
+    "taps": 6
+   },
+   {
+    "name": "JOB_CLUB_VIP_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "JOB_CLUB_VIP_TASK_3",
+    "taps": 6
+   }
+  ]
+ },
+ {
+  "id": "boutique_desfile",
+  "location": "boutique",
+  "title": "JOB_BOUTIQUE_DESFILE_TITLE",
+  "client": "JOB_BOUTIQUE_DESFILE_CLIENT",
+  "min_rank": 2,
+  "money": 1800,
+  "fans": 1500,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_BOUTIQUE_DESFILE_TASK_1",
+    "taps": 6
+   },
+   {
+    "name": "JOB_BOUTIQUE_DESFILE_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_BOUTIQUE_DESFILE_TASK_3",
+    "taps": 7
+   }
+  ]
+ },
+ {
+  "id": "boutique_joyas",
+  "location": "boutique",
+  "title": "JOB_BOUTIQUE_JOYAS_TITLE",
+  "client": "JOB_BOUTIQUE_JOYAS_CLIENT",
+  "min_rank": 2,
+  "money": 2500,
+  "fans": 1300,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_BOUTIQUE_JOYAS_TASK_1",
+    "taps": 6
+   },
+   {
+    "name": "JOB_BOUTIQUE_JOYAS_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "JOB_BOUTIQUE_JOYAS_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "tv_entrevista",
+  "location": "tv",
+  "title": "JOB_TV_ENTREVISTA_TITLE",
+  "client": "JOB_TV_ENTREVISTA_CLIENT",
+  "min_rank": 2,
+  "money": 1200,
+  "fans": 1700,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_TV_ENTREVISTA_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_TV_ENTREVISTA_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_TV_ENTREVISTA_TASK_3",
+    "taps": 6
+   }
+  ]
+ },
+ {
+  "id": "tv_jurado",
+  "location": "tv",
+  "title": "JOB_TV_JURADO_TITLE",
+  "client": "JOB_TV_JURADO_CLIENT",
+  "min_rank": 3,
+  "money": 3500,
+  "fans": 6000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_TV_JURADO_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_TV_JURADO_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_TV_JURADO_TASK_3",
+    "taps": 7
+   }
+  ]
+ },
+ {
+  "id": "hotel_alfombra",
+  "location": "hotel",
+  "title": "JOB_HOTEL_ALFOMBRA_TITLE",
+  "client": "JOB_HOTEL_ALFOMBRA_CLIENT",
+  "min_rank": 3,
+  "money": 5000,
+  "fans": 6500,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_HOTEL_ALFOMBRA_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_HOTEL_ALFOMBRA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_HOTEL_ALFOMBRA_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "hotel_gala",
+  "location": "hotel",
+  "title": "JOB_HOTEL_GALA_TITLE",
+  "client": "JOB_HOTEL_GALA_CLIENT",
+  "min_rank": 3,
+  "money": 4000,
+  "fans": 7500,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_HOTEL_GALA_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_HOTEL_GALA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_HOTEL_GALA_TASK_3",
+    "taps": 9
+   }
+  ]
+ },
+ {
+  "id": "hotel_premios",
+  "location": "hotel",
+  "title": "JOB_HOTEL_PREMIOS_TITLE",
+  "client": "JOB_HOTEL_PREMIOS_CLIENT",
+  "min_rank": 4,
+  "money": 15000,
+  "fans": 30000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_HOTEL_PREMIOS_TASK_1",
+    "taps": 9
+   },
+   {
+    "name": "JOB_HOTEL_PREMIOS_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_HOTEL_PREMIOS_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "boutique_marca",
+  "location": "boutique",
+  "title": "JOB_BOUTIQUE_MARCA_TITLE",
+  "client": "JOB_BOUTIQUE_MARCA_CLIENT",
+  "min_rank": 4,
+  "money": 20000,
+  "fans": 25000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_BOUTIQUE_MARCA_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_BOUTIQUE_MARCA_TASK_2",
+    "taps": 10
+   },
+   {
+    "name": "JOB_BOUTIQUE_MARCA_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "cafe_influencer",
+  "location": "cafe",
+  "title": "JOB_CAFE_INFLUENCER_TITLE",
+  "client": "JOB_CAFE_INFLUENCER_CLIENT",
+  "min_rank": 0,
+  "money": 150,
+  "fans": 110,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_CAFE_INFLUENCER_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "JOB_CAFE_INFLUENCER_TASK_2",
+    "taps": 4
+   },
+   {
+    "name": "JOB_CAFE_INFLUENCER_TASK_3",
+    "taps": 3
+   }
+  ]
+ },
+ {
+  "id": "estudio_retratos",
+  "location": "estudio",
+  "title": "JOB_ESTUDIO_RETRATOS_TITLE",
+  "client": "JOB_ESTUDIO_RETRATOS_CLIENT",
+  "min_rank": 0,
+  "money": 100,
+  "fans": 200,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_ESTUDIO_RETRATOS_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "JOB_ESTUDIO_RETRATOS_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "JOB_ESTUDIO_RETRATOS_TASK_3",
+    "taps": 4
+   }
+  ]
+ },
+ {
+  "id": "estudio_portada",
+  "location": "estudio",
+  "title": "JOB_ESTUDIO_PORTADA_TITLE",
+  "client": "JOB_ESTUDIO_PORTADA_CLIENT",
+  "min_rank": 1,
+  "money": 800,
+  "fans": 600,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_ESTUDIO_PORTADA_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_ESTUDIO_PORTADA_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "JOB_ESTUDIO_PORTADA_TASK_3",
+    "taps": 5
+   }
+  ]
+ },
+ {
+  "id": "playa_voley",
+  "location": "playa",
+  "title": "JOB_PLAYA_VOLEY_TITLE",
+  "client": "JOB_PLAYA_VOLEY_CLIENT",
+  "min_rank": 1,
+  "money": 500,
+  "fans": 450,
+  "style": "deportivo",
+  "tasks": [
+   {
+    "name": "JOB_PLAYA_VOLEY_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "JOB_PLAYA_VOLEY_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "JOB_PLAYA_VOLEY_TASK_3",
+    "taps": 4
+   }
+  ]
+ },
+ {
+  "id": "club_cumple",
+  "location": "club",
+  "title": "JOB_CLUB_CUMPLE_TITLE",
+  "client": "JOB_CLUB_CUMPLE_CLIENT",
+  "min_rank": 2,
+  "money": 1500,
+  "fans": 1800,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_CLUB_CUMPLE_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_CLUB_CUMPLE_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_CLUB_CUMPLE_TASK_3",
+    "taps": 6
+   }
+  ]
+ },
+ {
+  "id": "tv_cocina",
+  "location": "tv",
+  "title": "JOB_TV_COCINA_TITLE",
+  "client": "JOB_TV_COCINA_CLIENT",
+  "min_rank": 2,
+  "money": 1100,
+  "fans": 1400,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_TV_COCINA_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "JOB_TV_COCINA_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_TV_COCINA_TASK_3",
+    "taps": 5
+   }
+  ]
+ },
+ {
+  "id": "tv_reality",
+  "location": "tv",
+  "title": "JOB_TV_REALITY_TITLE",
+  "client": "JOB_TV_REALITY_CLIENT",
+  "min_rank": 3,
+  "money": 4000,
+  "fans": 7000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_TV_REALITY_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_TV_REALITY_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_TV_REALITY_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "hotel_boda",
+  "location": "hotel",
+  "title": "JOB_HOTEL_BODA_TITLE",
+  "client": "JOB_HOTEL_BODA_CLIENT",
+  "min_rank": 4,
+  "money": 12000,
+  "fans": 26000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_HOTEL_BODA_TASK_1",
+    "taps": 9
+   },
+   {
+    "name": "JOB_HOTEL_BODA_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_HOTEL_BODA_TASK_3",
+    "taps": 9
+   }
+  ]
+ },
+ {
+  "id": "yate_fiesta",
+  "location": "yate",
+  "title": "JOB_YATE_FIESTA_TITLE",
+  "client": "JOB_YATE_FIESTA_CLIENT",
+  "min_rank": 3,
+  "money": 4000,
+  "fans": 9000,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_YATE_FIESTA_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_YATE_FIESTA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_YATE_FIESTA_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "yate_campana",
+  "location": "yate",
+  "title": "JOB_YATE_CAMPANA_TITLE",
+  "client": "JOB_YATE_CAMPANA_CLIENT",
+  "min_rank": 4,
+  "money": 9000,
+  "fans": 16000,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_YATE_CAMPANA_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_YATE_CAMPANA_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_YATE_CAMPANA_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "resort_piscina",
+  "location": "resort",
+  "title": "JOB_RESORT_PISCINA_TITLE",
+  "client": "JOB_RESORT_PISCINA_CLIENT",
+  "min_rank": 3,
+  "money": 3500,
+  "fans": 8000,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "JOB_RESORT_PISCINA_TASK_1",
+    "taps": 6
+   },
+   {
+    "name": "JOB_RESORT_PISCINA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_RESORT_PISCINA_TASK_3",
+    "taps": 7
+   }
+  ]
+ },
+ {
+  "id": "resort_spa",
+  "location": "resort",
+  "title": "JOB_RESORT_SPA_TITLE",
+  "client": "JOB_RESORT_SPA_CLIENT",
+  "min_rank": 3,
+  "money": 5000,
+  "fans": 7000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_RESORT_SPA_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_RESORT_SPA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_RESORT_SPA_TASK_3",
+    "taps": 7
+   }
+  ]
+ },
+ {
+  "id": "mercado_disenadores",
+  "location": "mercado",
+  "title": "JOB_MERCADO_DISENADORES_TITLE",
+  "client": "JOB_MERCADO_DISENADORES_CLIENT",
+  "min_rank": 3,
+  "money": 3000,
+  "fans": 10000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_MERCADO_DISENADORES_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_MERCADO_DISENADORES_TASK_2",
+    "taps": 7
+   },
+   {
+    "name": "JOB_MERCADO_DISENADORES_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "mercado_comida",
+  "location": "mercado",
+  "title": "JOB_MERCADO_COMIDA_TITLE",
+  "client": "JOB_MERCADO_COMIDA_CLIENT",
+  "min_rank": 3,
+  "money": 2500,
+  "fans": 9500,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_MERCADO_COMIDA_TASK_1",
+    "taps": 7
+   },
+   {
+    "name": "JOB_MERCADO_COMIDA_TASK_2",
+    "taps": 8
+   },
+   {
+    "name": "JOB_MERCADO_COMIDA_TASK_3",
+    "taps": 6
+   }
+  ]
+ },
+ {
+  "id": "faro_campana",
+  "location": "faro",
+  "title": "JOB_FARO_CAMPANA_TITLE",
+  "client": "JOB_FARO_CAMPANA_CLIENT",
+  "min_rank": 4,
+  "money": 12000,
+  "fans": 18000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_FARO_CAMPANA_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_FARO_CAMPANA_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_FARO_CAMPANA_TASK_3",
+    "taps": 9
+   }
+  ]
+ },
+ {
+  "id": "faro_propuesta",
+  "location": "faro",
+  "title": "JOB_FARO_PROPUESTA_TITLE",
+  "client": "JOB_FARO_PROPUESTA_CLIENT",
+  "min_rank": 4,
+  "money": 8000,
+  "fans": 22000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_FARO_PROPUESTA_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_FARO_PROPUESTA_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_FARO_PROPUESTA_TASK_3",
+    "taps": 9
+   }
+  ]
+ },
+ {
+  "id": "festival_escenario",
+  "location": "festival",
+  "title": "JOB_FESTIVAL_ESCENARIO_TITLE",
+  "client": "JOB_FESTIVAL_ESCENARIO_CLIENT",
+  "min_rank": 4,
+  "money": 10000,
+  "fans": 25000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_FESTIVAL_ESCENARIO_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_FESTIVAL_ESCENARIO_TASK_2",
+    "taps": 10
+   },
+   {
+    "name": "JOB_FESTIVAL_ESCENARIO_TASK_3",
+    "taps": 9
+   }
+  ]
+ },
+ {
+  "id": "festival_backstage",
+  "location": "festival",
+  "title": "JOB_FESTIVAL_BACKSTAGE_TITLE",
+  "client": "JOB_FESTIVAL_BACKSTAGE_CLIENT",
+  "min_rank": 4,
+  "money": 6000,
+  "fans": 20000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_FESTIVAL_BACKSTAGE_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "JOB_FESTIVAL_BACKSTAGE_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "JOB_FESTIVAL_BACKSTAGE_TASK_3",
+    "taps": 8
+   }
+  ]
+ },
+ {
+  "id": "plaza_pantalla",
+  "location": "plaza",
+  "title": "JOB_PLAZA_PANTALLA_TITLE",
+  "client": "JOB_PLAZA_PANTALLA_CLIENT",
+  "min_rank": 5,
+  "money": 30000,
+  "fans": 45000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_PLAZA_PANTALLA_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "JOB_PLAZA_PANTALLA_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_PLAZA_PANTALLA_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "plaza_firma",
+  "location": "plaza",
+  "title": "JOB_PLAZA_FIRMA_TITLE",
+  "client": "JOB_PLAZA_FIRMA_CLIENT",
+  "min_rank": 5,
+  "money": 15000,
+  "fans": 55000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_PLAZA_FIRMA_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "JOB_PLAZA_FIRMA_TASK_2",
+    "taps": 12
+   },
+   {
+    "name": "JOB_PLAZA_FIRMA_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "rooftop_lanzamiento",
+  "location": "rooftop",
+  "title": "JOB_ROOFTOP_LANZAMIENTO_TITLE",
+  "client": "JOB_ROOFTOP_LANZAMIENTO_CLIENT",
+  "min_rank": 5,
+  "money": 35000,
+  "fans": 40000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_ROOFTOP_LANZAMIENTO_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "JOB_ROOFTOP_LANZAMIENTO_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_ROOFTOP_LANZAMIENTO_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "rooftop_fiesta",
+  "location": "rooftop",
+  "title": "JOB_ROOFTOP_FIESTA_TITLE",
+  "client": "JOB_ROOFTOP_FIESTA_CLIENT",
+  "min_rank": 6,
+  "money": 40000,
+  "fans": 70000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_ROOFTOP_FIESTA_TASK_1",
+    "taps": 11
+   },
+   {
+    "name": "JOB_ROOFTOP_FIESTA_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_ROOFTOP_FIESTA_TASK_3",
+    "taps": 12
+   }
+  ]
+ },
+ {
+  "id": "estadio_medio",
+  "location": "estadio",
+  "title": "JOB_ESTADIO_MEDIO_TITLE",
+  "client": "JOB_ESTADIO_MEDIO_CLIENT",
+  "min_rank": 6,
+  "money": 80000,
+  "fans": 120000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_ESTADIO_MEDIO_TASK_1",
+    "taps": 12
+   },
+   {
+    "name": "JOB_ESTADIO_MEDIO_TASK_2",
+    "taps": 12
+   },
+   {
+    "name": "JOB_ESTADIO_MEDIO_TASK_3",
+    "taps": 13
+   }
+  ]
+ },
+ {
+  "id": "estadio_himno",
+  "location": "estadio",
+  "title": "JOB_ESTADIO_HIMNO_TITLE",
+  "client": "JOB_ESTADIO_HIMNO_CLIENT",
+  "min_rank": 6,
+  "money": 50000,
+  "fans": 90000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_ESTADIO_HIMNO_TASK_1",
+    "taps": 11
+   },
+   {
+    "name": "JOB_ESTADIO_HIMNO_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_ESTADIO_HIMNO_TASK_3",
+    "taps": 12
+   }
+  ]
+ },
+ {
+  "id": "museo_gala",
+  "location": "museo",
+  "title": "JOB_MUSEO_GALA_TITLE",
+  "client": "JOB_MUSEO_GALA_CLIENT",
+  "min_rank": 5,
+  "money": 45000,
+  "fans": 50000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_MUSEO_GALA_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "JOB_MUSEO_GALA_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_MUSEO_GALA_TASK_3",
+    "taps": 11
+   }
+  ]
+ },
+ {
+  "id": "museo_portada",
+  "location": "museo",
+  "title": "JOB_MUSEO_PORTADA_TITLE",
+  "client": "JOB_MUSEO_PORTADA_CLIENT",
+  "min_rank": 5,
+  "money": 30000,
+  "fans": 48000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_MUSEO_PORTADA_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "JOB_MUSEO_PORTADA_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "JOB_MUSEO_PORTADA_TASK_3",
+    "taps": 10
+   }
+  ]
+ },
+ {
+  "id": "cine_casting",
+  "location": "cine",
+  "title": "JOB_CINE_CASTING_TITLE",
+  "client": "JOB_CINE_CASTING_CLIENT",
+  "min_rank": 6,
+  "money": 20000,
+  "fans": 80000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_CINE_CASTING_TASK_1",
+    "taps": 11
+   },
+   {
+    "name": "JOB_CINE_CASTING_TASK_2",
+    "taps": 12
+   },
+   {
+    "name": "JOB_CINE_CASTING_TASK_3",
+    "taps": 11
+   }
+  ]
+ },
+ {
+  "id": "cine_rodaje",
+  "location": "cine",
+  "title": "JOB_CINE_RODAJE_TITLE",
+  "client": "JOB_CINE_RODAJE_CLIENT",
+  "min_rank": 6,
+  "money": 120000,
+  "fans": 150000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_CINE_RODAJE_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "JOB_CINE_RODAJE_TASK_2",
+    "taps": 13
+   },
+   {
+    "name": "JOB_CINE_RODAJE_TASK_3",
+    "taps": 13
+   }
+  ]
+ },
+ {
+  "id": "pasarela_abrir",
+  "location": "pasarela",
+  "title": "JOB_PASARELA_ABRIR_TITLE",
+  "client": "JOB_PASARELA_ABRIR_CLIENT",
+  "min_rank": 7,
+  "money": 200000,
+  "fans": 300000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_PASARELA_ABRIR_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "JOB_PASARELA_ABRIR_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "JOB_PASARELA_ABRIR_TASK_3",
+    "taps": 14
+   }
+  ]
+ },
+ {
+  "id": "pasarela_cerrar",
+  "location": "pasarela",
+  "title": "JOB_PASARELA_CERRAR_TITLE",
+  "client": "JOB_PASARELA_CERRAR_CLIENT",
+  "min_rank": 8,
+  "money": 400000,
+  "fans": 600000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_PASARELA_CERRAR_TASK_1",
+    "taps": 14
+   },
+   {
+    "name": "JOB_PASARELA_CERRAR_TASK_2",
+    "taps": 15
+   },
+   {
+    "name": "JOB_PASARELA_CERRAR_TASK_3",
+    "taps": 15
+   }
+  ]
+ },
+ {
+  "id": "castillo_gala",
+  "location": "castillo",
+  "title": "JOB_CASTILLO_GALA_TITLE",
+  "client": "JOB_CASTILLO_GALA_CLIENT",
+  "min_rank": 7,
+  "money": 250000,
+  "fans": 350000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_CASTILLO_GALA_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "JOB_CASTILLO_GALA_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "JOB_CASTILLO_GALA_TASK_3",
+    "taps": 14
+   }
+  ]
+ },
+ {
+  "id": "castillo_sesion",
+  "location": "castillo",
+  "title": "JOB_CASTILLO_SESION_TITLE",
+  "client": "JOB_CASTILLO_SESION_CLIENT",
+  "min_rank": 7,
+  "money": 180000,
+  "fans": 320000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_CASTILLO_SESION_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "JOB_CASTILLO_SESION_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "JOB_CASTILLO_SESION_TASK_3",
+    "taps": 13
+   }
+  ]
+ },
+ {
+  "id": "bistro_entrevista",
+  "location": "bistro",
+  "title": "JOB_BISTRO_ENTREVISTA_TITLE",
+  "client": "JOB_BISTRO_ENTREVISTA_CLIENT",
+  "min_rank": 7,
+  "money": 120000,
+  "fans": 380000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_BISTRO_ENTREVISTA_TASK_1",
+    "taps": 12
+   },
+   {
+    "name": "JOB_BISTRO_ENTREVISTA_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "JOB_BISTRO_ENTREVISTA_TASK_3",
+    "taps": 13
+   }
+  ]
+ },
+ {
+  "id": "bistro_libro",
+  "location": "bistro",
+  "title": "JOB_BISTRO_LIBRO_TITLE",
+  "client": "JOB_BISTRO_LIBRO_CLIENT",
+  "min_rank": 8,
+  "money": 300000,
+  "fans": 500000,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "JOB_BISTRO_LIBRO_TASK_1",
+    "taps": 14
+   },
+   {
+    "name": "JOB_BISTRO_LIBRO_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "JOB_BISTRO_LIBRO_TASK_3",
+    "taps": 14
+   }
+  ]
+ },
+ {
+  "id": "galeria_joyas",
+  "location": "galeria",
+  "title": "JOB_GALERIA_JOYAS_TITLE",
+  "client": "JOB_GALERIA_JOYAS_CLIENT",
+  "min_rank": 8,
+  "money": 600000,
+  "fans": 550000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_GALERIA_JOYAS_TASK_1",
+    "taps": 14
+   },
+   {
+    "name": "JOB_GALERIA_JOYAS_TASK_2",
+    "taps": 15
+   },
+   {
+    "name": "JOB_GALERIA_JOYAS_TASK_3",
+    "taps": 15
+   }
+  ]
+ },
+ {
+  "id": "galeria_coleccion",
+  "location": "galeria",
+  "title": "JOB_GALERIA_COLECCION_TITLE",
+  "client": "JOB_GALERIA_COLECCION_CLIENT",
+  "min_rank": 8,
+  "money": 800000,
+  "fans": 700000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "JOB_GALERIA_COLECCION_TASK_1",
+    "taps": 15
+   },
+   {
+    "name": "JOB_GALERIA_COLECCION_TASK_2",
+    "taps": 15
+   },
+   {
+    "name": "JOB_GALERIA_COLECCION_TASK_3",
+    "taps": 15
+   }
+  ]
+ },
+ {
+  "id": "cinemar_alfombra",
+  "location": "cinemar",
+  "title": "JOB_CINEMAR_ALFOMBRA_TITLE",
+  "client": "JOB_CINEMAR_ALFOMBRA_CLIENT",
+  "min_rank": 8,
+  "money": 500000,
+  "fans": 900000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_CINEMAR_ALFOMBRA_TASK_1",
+    "taps": 15
+   },
+   {
+    "name": "JOB_CINEMAR_ALFOMBRA_TASK_2",
+    "taps": 16
+   },
+   {
+    "name": "JOB_CINEMAR_ALFOMBRA_TASK_3",
+    "taps": 15
+   }
+  ]
+ },
+ {
+  "id": "cinemar_premio",
+  "location": "cinemar",
+  "title": "JOB_CINEMAR_PREMIO_TITLE",
+  "client": "JOB_CINEMAR_PREMIO_CLIENT",
+  "min_rank": 9,
+  "money": 1500000,
+  "fans": 2500000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "JOB_CINEMAR_PREMIO_TASK_1",
+    "taps": 16
+   },
+   {
+    "name": "JOB_CINEMAR_PREMIO_TASK_2",
+    "taps": 16
+   },
+   {
+    "name": "JOB_CINEMAR_PREMIO_TASK_3",
+    "taps": 16
+   }
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "name": "RANK_0_NAME",
+  "fans": 0
+ },
+ {
+  "name": "RANK_1_NAME",
+  "fans": 500
+ },
+ {
+  "name": "RANK_2_NAME",
+  "fans": 2500
+ },
+ {
+  "name": "RANK_3_NAME",
+  "fans": 10000
+ },
+ {
+  "name": "RANK_4_NAME",
+  "fans": 50000
+ },
+ {
+  "name": "RANK_5_NAME",
+  "fans": 150000
+ },
+ {
+  "name": "RANK_6_NAME",
+  "fans": 400000
+ },
+ {
+  "name": "RANK_7_NAME",
+  "fans": 1000000
+ },
+ {
+  "name": "RANK_8_NAME",
+  "fans": 3000000
+ },
+ {
+  "name": "RANK_9_NAME",
+  "fans": 8000000
+ }
+]

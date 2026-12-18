@@ -1,0 +1,277 @@
+[
+ {
+  "id": "date_johan",
+  "location": "playa",
+  "title": "DATE_DATE_JOHAN_TITLE",
+  "client": "DATE_DATE_JOHAN_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 60,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "DATE_DATE_JOHAN_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "DATE_DATE_JOHAN_TASK_2",
+    "taps": 4
+   },
+   {
+    "name": "DATE_DATE_JOHAN_TASK_3",
+    "taps": 4
+   }
+  ],
+  "character": "johan"
+ },
+ {
+  "id": "date_marco",
+  "location": "cafe",
+  "title": "DATE_DATE_MARCO_TITLE",
+  "client": "DATE_DATE_MARCO_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 40,
+  "style": "casual",
+  "tasks": [
+   {
+    "name": "DATE_DATE_MARCO_TASK_1",
+    "taps": 3
+   },
+   {
+    "name": "DATE_DATE_MARCO_TASK_2",
+    "taps": 4
+   },
+   {
+    "name": "DATE_DATE_MARCO_TASK_3",
+    "taps": 4
+   }
+  ],
+  "character": "marco"
+ },
+ {
+  "id": "date_leo",
+  "location": "playa",
+  "title": "DATE_DATE_LEO_TITLE",
+  "client": "DATE_DATE_LEO_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 120,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "DATE_DATE_LEO_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "DATE_DATE_LEO_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "DATE_DATE_LEO_TASK_3",
+    "taps": 4
+   }
+  ],
+  "character": "leo"
+ },
+ {
+  "id": "date_nico",
+  "location": "club",
+  "title": "DATE_DATE_NICO_TITLE",
+  "client": "DATE_DATE_NICO_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 150,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "DATE_DATE_NICO_TASK_1",
+    "taps": 4
+   },
+   {
+    "name": "DATE_DATE_NICO_TASK_2",
+    "taps": 5
+   },
+   {
+    "name": "DATE_DATE_NICO_TASK_3",
+    "taps": 4
+   }
+  ],
+  "character": "nico"
+ },
+ {
+  "id": "date_adrian",
+  "location": "hotel",
+  "title": "DATE_DATE_ADRIAN_TITLE",
+  "client": "DATE_DATE_ADRIAN_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 800,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "DATE_DATE_ADRIAN_TASK_1",
+    "taps": 5
+   },
+   {
+    "name": "DATE_DATE_ADRIAN_TASK_2",
+    "taps": 6
+   },
+   {
+    "name": "DATE_DATE_ADRIAN_TASK_3",
+    "taps": 6
+   }
+  ],
+  "character": "adrian"
+ },
+ {
+  "id": "date_mateo",
+  "location": "yate",
+  "title": "DATE_DATE_MATEO_TITLE",
+  "client": "DATE_DATE_MATEO_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 6000,
+  "style": "playa",
+  "tasks": [
+   {
+    "name": "DATE_DATE_MATEO_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "DATE_DATE_MATEO_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "DATE_DATE_MATEO_TASK_3",
+    "taps": 9
+   }
+  ],
+  "character": "mateo"
+ },
+ {
+  "id": "date_rafael",
+  "location": "festival",
+  "title": "DATE_DATE_RAFAEL_TITLE",
+  "client": "DATE_DATE_RAFAEL_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 7000,
+  "style": "fiesta",
+  "tasks": [
+   {
+    "name": "DATE_DATE_RAFAEL_TASK_1",
+    "taps": 8
+   },
+   {
+    "name": "DATE_DATE_RAFAEL_TASK_2",
+    "taps": 9
+   },
+   {
+    "name": "DATE_DATE_RAFAEL_TASK_3",
+    "taps": 9
+   }
+  ],
+  "character": "rafael"
+ },
+ {
+  "id": "date_ethan",
+  "location": "rooftop",
+  "title": "DATE_DATE_ETHAN_TITLE",
+  "client": "DATE_DATE_ETHAN_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 25000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "DATE_DATE_ETHAN_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "DATE_DATE_ETHAN_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "DATE_DATE_ETHAN_TASK_3",
+    "taps": 10
+   }
+  ],
+  "character": "ethan"
+ },
+ {
+  "id": "date_dante",
+  "location": "estadio",
+  "title": "DATE_DATE_DANTE_TITLE",
+  "client": "DATE_DATE_DANTE_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 28000,
+  "style": "deportivo",
+  "tasks": [
+   {
+    "name": "DATE_DATE_DANTE_TASK_1",
+    "taps": 10
+   },
+   {
+    "name": "DATE_DATE_DANTE_TASK_2",
+    "taps": 11
+   },
+   {
+    "name": "DATE_DATE_DANTE_TASK_3",
+    "taps": 10
+   }
+  ],
+  "character": "dante"
+ },
+ {
+  "id": "date_julien",
+  "location": "pasarela",
+  "title": "DATE_DATE_JULIEN_TITLE",
+  "client": "DATE_DATE_JULIEN_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 120000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "DATE_DATE_JULIEN_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "DATE_DATE_JULIEN_TASK_2",
+    "taps": 13
+   },
+   {
+    "name": "DATE_DATE_JULIEN_TASK_3",
+    "taps": 13
+   }
+  ],
+  "character": "julien"
+ },
+ {
+  "id": "date_luca",
+  "location": "castillo",
+  "title": "DATE_DATE_LUCA_TITLE",
+  "client": "DATE_DATE_LUCA_CLIENT",
+  "min_rank": 0,
+  "money": 0,
+  "fans": 140000,
+  "style": "elegante",
+  "tasks": [
+   {
+    "name": "DATE_DATE_LUCA_TASK_1",
+    "taps": 13
+   },
+   {
+    "name": "DATE_DATE_LUCA_TASK_2",
+    "taps": 14
+   },
+   {
+    "name": "DATE_DATE_LUCA_TASK_3",
+    "taps": 13
+   }
+  ],
+  "character": "luca"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "brillo",
+  "name": "CITY_BRILLO_NAME",
+  "desc": "CITY_BRILLO_DESC",
+  "min_rank": 0,
+  "cost": 0,
+  "bg": "ciudad"
+ },
+ {
+  "id": "esmeralda",
+  "name": "CITY_ESMERALDA_NAME",
+  "desc": "CITY_ESMERALDA_DESC",
+  "min_rank": 3,
+  "cost": 2000,
+  "bg": "esmeralda"
+ },
+ {
+  "id": "aurora",
+  "name": "CITY_AURORA_NAME",
+  "desc": "CITY_AURORA_DESC",
+  "min_rank": 5,
+  "cost": 15000,
+  "bg": "aurora"
+ },
+ {
+  "id": "lumiere",
+  "name": "CITY_LUMIERE_NAME",
+  "desc": "CITY_LUMIERE_DESC",
+  "min_rank": 7,
+  "cost": 60000,
+  "bg": "lumiere"
+ }
+]
