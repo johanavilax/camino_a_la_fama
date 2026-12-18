@@ -11,7 +11,9 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
    - chaquetas y accesorios por capas (con eso puesto vuelve la muñeca vieja);
    - otros peinados (bob, cola, rizos, pixie, trenza, moño bajo): el prompt ya se le dio a Johan.
      Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
-   - el resto de la ropa de la tienda sin dibujo (aparece en `items.json` sin `"art"`);
+   - el resto de la ropa de la tienda sin dibujo (aparece en `items.json` sin `"art"`; T1 añadió
+     capas a 10 prendas);
+   - otros colores de pelo largo: rubio, rojo y azul ya están añadidos; faltan otros peinados.
    - poses 2 a 5 (`data/poses.json`) para el concurso de modelaje, con su ropa por pose.
 2. **Tono de piel y caras de Laura por piezas.** El tono de piel se puede sacar por código (ya
    probado: falta pulir manchitas en el cuello en los tonos oscuros) y conectarlo con la cara que se
@@ -28,8 +30,6 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 7. **Más minijuegos**: más variedad de poses de pasarela.
 8. **Parpadeo** de los personajes (la respiración ya está).
 9. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
-   Detalle menor: si la energía se llena en una pantalla completa y se cierra la partida, el aviso
-   puede salir en la partida siguiente.
 10. **Detalles de mascotas**: el conejo tiene un borde oscuro y el loro una rama suelta.
 11. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).
 
@@ -37,11 +37,14 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 
 - Balance: el último rango bajó de 10 a 8 millones de fans; dinero y tiempos sin cambios.
 - Dedicatoria de Johan para ella (se lee desde el Perfil).
-- Minijuegos «Foto con encuadre» y «Maquillaje rápido».
+- Revisar los minijuegos «Foto con encuadre» y «Maquillaje rápido»; los tonos de maquillaje ahora
+  se distinguen claramente como rosa, coral y baya.
 
 ## Ya hecho (resumen)
 
-Laura por piezas en el Armario y la ciudad; 22 fondos nuevos; tutorial corto; muebles arrastrables;
+Laura por piezas en el Armario y la ciudad; 10 prendas con nuevas capas y tres colores de pelo largo;
+prueba de referencias de capas; aviso de energía ya no se hereda entre partidas; 22 fondos nuevos;
+tutorial corto; muebles arrastrables;
 citas con minijuegos románticos; respiración; arte IA de personajes, clientes y mascotas; Johan como
 novio final; historia con Marco, Johan y el final en Australis; amigas y sus historias; 8 minijuegos;
 esperas entre trabajos y citas; graphify para IAs (`AGENTS.md`, `tools/gd_graph.py`).

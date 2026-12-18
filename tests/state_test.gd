@@ -22,6 +22,7 @@ func _ready() -> void:
 	_test_person_art()
 	_test_minigames()
 	_test_location_scenes()
+	_test_wardrobe_layer_art()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -122,6 +123,19 @@ func _test_location_scenes() -> void:
 			check(FileAccess.file_exists("res://art/bg/%s_%d.png" % [location, scene]),
 				"existe la escena %d de %s" % [scene, location])
 	check(FileAccess.file_exists("res://tools/make_locations.py"), "existe el generador de escenas")
+
+
+func _test_wardrobe_layer_art() -> void:
+	for item in Db.items:
+		var art := item.garment.art
+		if art.is_empty():
+			continue
+		var layer_names: Array[String] = [art]
+		if item.slot == "hair":
+			layer_names = [art + "_atras", art + "_adelante"]
+		for layer_name in layer_names:
+			check(FileAccess.file_exists("res://art/doll/front/%s.png" % layer_name),
+				"existe la capa %s para %s" % [layer_name, item.id])
 
 
 func _test_save_round_trip() -> void:
