@@ -351,3 +351,6 @@ MINI_HEARTS_HINT,Toca o arrastra para mover la cesta. Atrapa los corazones y esq
 MINI_QUIZ_TITLE,Ojo de estilista
 MINI_QUIZ_HINT,Elige la prenda del estilo que te piden antes de que se acabe el tiempo.
 MINI_QUIZ_ASK,Ronda %d de %d: ¿cuál es %s?
+UI_DEDICATION_TITLE,Para Laura
+UI_DEDICATION_OPEN,Leer dedicatoria
+UI_DEDICATION_BODY,"Laura, este juego nació de todo lo que admiro de ti: tu alegría, tu fuerza y la forma en que haces especial hasta un día cualquiera. Ojalá cada estrella te recuerde cuánto te quiero. Con todo mi amor, Johan."

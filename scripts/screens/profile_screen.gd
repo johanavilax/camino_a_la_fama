@@ -46,6 +46,10 @@ func build() -> void:
 		rebuild(), 76, UI.TEAL))
 	arow.add_child(UI.button(UI.t("UI_MAIN_MENU"), app.main_menu, 76, UI.PURPLE))
 
+	var dedication := UI.card(right, UI.PAPER_GOLD)
+	dedication.add_child(UI.label(UI.t("UI_DEDICATION_TITLE"), 30, UI.GOLD))
+	dedication.add_child(UI.button(UI.t("UI_DEDICATION_OPEN"), _show_dedication, 76, UI.PINK))
+
 	var r := UI.card(right, UI.ROW)
 	r.add_child(UI.label(UI.t("UI_RESET_HINT"), 26, UI.SOFT))
 	r.add_child(UI.button(UI.t("UI_RESET"), _confirm_reset, 80))
@@ -59,6 +63,11 @@ func _save_name(edit: LineEdit) -> void:
 
 func _confirm_reset() -> void:
 	app.overlays.popup(UI.t("UI_RESET_Q"), UI.t("UI_RESET_BODY"), [[UI.t("UI_RESET_YES"), _do_reset], [UI.t("UI_CANCEL"), Callable()]])
+
+
+func _show_dedication() -> void:
+	app.overlays.popup(UI.t("UI_DEDICATION_TITLE"), UI.t("UI_DEDICATION_BODY"),
+		[[UI.t("UI_CONTINUE"), Callable()]])
 
 
 func _do_reset() -> void:
