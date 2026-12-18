@@ -25,7 +25,7 @@ func _ready() -> void:
 			"shoes_strappy_gold", "dress_bodycon_hot", "shoes_kneeboots_black",
 			"dress_wedding_white", "acc_tiara", "acc_pearls", "gown_mermaid_red", "acc_earrings_pearl", "acc_clutch_silver",
 			"top_jacket_pink", "acc_bag_pink", "acc_sunglasses_pink", "top_corset_pink", "bottom_pencil_red", "shoes_platforms_pink",
-			"outer_leather_wine", "acc_hoops_gold", "acc_hat_sun", "acc_tote_straw", "acc_belt_gold"]:
+			"outer_leather_wine", "acc_hoops_gold", "acc_beret_red", "acc_tote_straw", "acc_belt_gold"]:
 		GameState.buy_item(id)
 	var looks := [
 		["1_casual", ["top_tshirt_white", "bottom_jeans_blue", "shoes_heels_red"], "top"],
@@ -42,7 +42,7 @@ func _ready() -> void:
 		["9c_blazer", ["top_corset_pink", "bottom_pencil_red", "shoes_platforms_pink", "top_jacket_pink",
 				"acc_bag_pink", "acc_sunglasses_pink", "acc_belt_gold"], "outer"],
 		["9d_cuero", ["top_tshirt_white", "bottom_jeans_blue", "outer_leather_wine", "acc_hoops_gold",
-				"acc_hat_sun", "acc_tote_straw"], "outer"],
+				"acc_beret_red", "acc_tote_straw"], "outer"],
 	]
 	for l in looks:
 		for slot in Db.slots:  # sin chaquetas ni accesorios del look anterior

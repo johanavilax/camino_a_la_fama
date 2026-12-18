@@ -52,7 +52,6 @@ VARIANTS = {
     "gafas_deportivas_azules": ("gafas_rosas", "#3fa7ff", "hue"),
     "gafas_gato_negras": ("gafas_gato_blancas", "#2b2530", "light"),
     "boina_negra": ("boina_roja", "#2b2530", "hue"),
-    "gorra_blanca": ("gorra_rosa", "#f7f4ef", "hue"),
     "aros_plateados": ("aros_dorados", "#d9d6e6", "hue"),
     "gargantilla_negra": ("gargantilla_dorada", "#2b2530", "hue"),
     "bolso_dorado": ("bolso_rosa", "#e7b84a", "hue"),

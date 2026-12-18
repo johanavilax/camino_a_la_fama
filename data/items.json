@@ -394,8 +394,7 @@
   "currency": "money",
   "garment": {
    "shape": "hat",
-   "color": "#e9d3a0",
-   "art": "sombrero_playa"
+   "color": "#e9d3a0"
   }
  },
  {
@@ -1637,8 +1636,7 @@
   "currency": "money",
   "garment": {
    "shape": "cap",
-   "color": "#ffffff",
-   "art": "gorra_blanca"
+   "color": "#ffffff"
   }
  },
  {
@@ -1650,8 +1648,7 @@
   "currency": "money",
   "garment": {
    "shape": "cap",
-   "color": "#ff6fa8",
-   "art": "gorra_rosa"
+   "color": "#ff6fa8"
   }
  },
  {

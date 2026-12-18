@@ -10,7 +10,7 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
    46 accesorios, mezclables en tiempo real (ver README, "Laura por piezas"). Falta:
    - otros peinados (bob, cola, moño, rizos, afro, pixie, dos colitas, beehive, ondas): el prompt
      ya se le dio a Johan. Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
-   - 5 accesorios sin dibujo (no se ven al ponérselos): collar de diamantes, sombrero negro,
+   - accesorios sin dibujo (no se ven al ponérselos): collar de diamantes, sombrero de playa y gorras (los de la hoja 6 estaban de lado), sombrero negro,
      aretes rosa, pulsera de cuentas y reloj deportivo; y el clutch dorado del evento;
    - una blusa negra dibujada de verdad (la actual es recoloreada y tiene manchitas blancas);
    - poses 2 a 5 (`data/poses.json`) para el concurso de modelaje, con su ropa por pose.

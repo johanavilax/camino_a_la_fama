@@ -35,8 +35,8 @@ for c, name in ((5, 'gafas_rosas'), (6, 'gafas_gato_blancas'), (7, 'gafas_redond
 # Los sombreros se guardan HAT_LIFT px más abajo (LayeredFigure los sube al dibujar),
 # así la copa cabe aunque pase por arriba de la imagen.
 HAT_LIFT = 120
-put(1, bottom_center(1), (234, 96 + HAT_LIFT), width_k(1, 240), 'sombrero_playa')
-put(2, bottom_center(2), (240, 90 + HAT_LIFT), width_k(2, 178), 'gorra_rosa')
+# el sombrero de playa (1) y la gorra (2) de esta hoja están dibujados de lado / desde arriba:
+# Johan los descartó; esperan una hoja con sombreros de frente.
 put(4, bottom_center(4), (234, 66 + HAT_LIFT), width_k(4, 160), 'boina_roja')
 put(3, bottom_center(3), (232, 60 + HAT_LIFT), width_k(3, 84), 'tiara')
 # orejas
