@@ -17,12 +17,15 @@ func _ready() -> void:
 	(app.current as CreatorScreen)._start()
 	await _wait(5)
 	_close_all()
-	GameState.fame.money = 500000
-	GameState.fame.stars = 100
+	GameState.fame.money = 50000000
+	GameState.fame.stars = 10000
 	for id in ["shoes_heels_red", "dress_navy", "dress_sequin_pink", "gown_red_gold", "top_tank_coral", "top_crop_black",
 			"top_sweater_cream", "top_offshoulder_white", "top_tshirt_sport", "bottom_shorts_denim", "bottom_leggings",
 			"bottom_skirt_white", "bottom_pleated_pink", "bottom_cargo_olive", "shoes_sandals", "shoes_heels_black", "gown_black", "top_corset_black", "bottom_wide_white",
-			"shoes_strappy_gold", "dress_bodycon_hot", "shoes_kneeboots_black"]:
+			"shoes_strappy_gold", "dress_bodycon_hot", "shoes_kneeboots_black",
+			"dress_wedding_white", "acc_tiara", "acc_pearls", "gown_mermaid_red", "acc_earrings_pearl", "acc_clutch_silver",
+			"top_jacket_pink", "acc_bag_pink", "acc_sunglasses_pink", "top_corset_pink", "bottom_pencil_red", "shoes_platforms_pink",
+			"outer_leather_wine", "acc_hoops_gold", "acc_hat_sun", "acc_tote_straw", "acc_belt_gold"]:
 		GameState.buy_item(id)
 	var looks := [
 		["1_casual", ["top_tshirt_white", "bottom_jeans_blue", "shoes_heels_red"], "top"],
@@ -34,10 +37,19 @@ func _ready() -> void:
 		["7_crop_cargo", ["top_crop_black", "bottom_cargo_olive", "shoes_sneakers_white"], "top"],
 		["7b_corset_palazzo", ["top_corset_black", "bottom_wide_white", "shoes_strappy_gold"], "bottom"],
 		["7c_fucsia_botas", ["dress_bodycon_hot", "shoes_kneeboots_black"], "dress"],
+		["9_novia", ["dress_wedding_white", "acc_tiara", "acc_pearls", "shoes_heels_red"], "dress"],
+		["9b_sirena", ["gown_mermaid_red", "acc_earrings_pearl", "acc_clutch_silver"], "dress"],
+		["9c_blazer", ["top_corset_pink", "bottom_pencil_red", "shoes_platforms_pink", "top_jacket_pink",
+				"acc_bag_pink", "acc_sunglasses_pink", "acc_belt_gold"], "outer"],
+		["9d_cuero", ["top_tshirt_white", "bottom_jeans_blue", "outer_leather_wine", "acc_hoops_gold",
+				"acc_hat_sun", "acc_tote_straw"], "outer"],
 	]
 	for l in looks:
+		for slot in Db.slots:  # sin chaquetas ni accesorios del look anterior
+			if slot.optional:
+				GameState.wardrobe.outfit[slot.id] = ""
 		for id in l[1]:
-			if GameState.wardrobe.is_owned(id):
+			if GameState.wardrobe.is_owned(id) and not GameState.wardrobe.is_worn(id):
 				GameState.wardrobe.equip(id)
 		app.go(WardrobeScreen.new(false, l[2]))
 		await _wait(5)

@@ -6,14 +6,12 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 ## Falta
 
 1. **Laura por piezas: terminar el armario.** Ya funciona en Armario, Tienda, Creador, lugares y
-   escenas con 4 pelos, 14 partes de arriba, 16 de abajo, 12 vestidos y 10 zapatos, mezclables en
-   tiempo real (ver README, "Laura por piezas"). Falta:
-   - chaquetas y accesorios por capas (con eso puesto vuelve la muñeca vieja);
-   - otros peinados (bob, cola, rizos, pixie, trenza, moño bajo): el prompt ya se le dio a Johan.
-     Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
-   - el resto de la ropa de la tienda sin dibujo (aparece en `items.json` sin `"art"`; T1 añadió
-     capas a 10 prendas);
-   - otros colores de pelo largo: rubio, rojo y azul ya están añadidos; faltan otros peinados.
+   escenas con 7 pelos largos (colores), toda la ropa, chaquetas y zapatos de la tienda, y 41 de los
+   46 accesorios, mezclables en tiempo real (ver README, "Laura por piezas"). Falta:
+   - otros peinados (bob, cola, moño, rizos, afro, pixie, dos colitas, beehive, ondas): el prompt
+     ya se le dio a Johan. Para los cortos hay que borrar el moño dibujado en `art/doll/front/base.png`;
+   - accesorios sin dibujo (no se ven al ponérselos): collar de diamantes, aretes rosa, pulsera de cuentas y reloj deportivo; y el clutch dorado del evento;
+   - una blusa negra dibujada de verdad (la actual es recoloreada y tiene manchitas blancas);
    - poses 2 a 5 (`data/poses.json`) para el concurso de modelaje, con su ropa por pose.
 2. **Tono de piel y caras de Laura por piezas.** El tono de piel se puede sacar por código (ya
    probado: falta pulir manchitas en el cuello en los tonos oscuros) y conectarlo con la cara que se
