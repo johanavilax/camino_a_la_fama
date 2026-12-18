@@ -1870,19 +1870,6 @@
   }
  },
  {
-  "id": "hair_afro_black",
-  "slot": "hair",
-  "name": "ITEM_HAIR_AFRO_BLACK_NAME",
-  "style": "casual",
-  "price": 450,
-  "currency": "money",
-  "garment": {
-   "shape": "afro",
-   "color": "#1d1514",
-   "art": "afro_negro"
-  }
- },
- {
   "id": "hair_pixie_brown",
   "slot": "hair",
   "name": "ITEM_HAIR_PIXIE_BROWN_NAME",

@@ -66,7 +66,7 @@ wig(6, 'bob', face_w=84)
 wig(2, 'cola')
 wig(1, 'mono')
 wig(7, 'rizos')
-wig(3, 'afro', k=0.58, hairline=(1495, 163))
+# el afro (componente 3) quedó fuera: a Johan no le gustó
 wig(48, 'pixie')
 wig(50, 'colitas')
 wig(46, 'colmena')
