@@ -69,7 +69,10 @@ art/  fonts/  scenes/  tests/  tools/
   `data/poses.json`) con capas de 460 x 960 que se ponen una encima de otra: `base`, el peinado
   en dos capas (`<art>_atras` y `<art>_adelante`) y una por prenda. Para que una prenda use su
   dibujo, pon `"art": "<nombre del png>"` en su `garment`. Si algo de lo que lleva puesto no tiene
-  dibujo, la muñeca vuelve a la versión dibujada a mano (`LayeredFigure.can_draw`).
+  dibujo, la muñeca vuelve a la versión dibujada a mano (`LayeredFigure.can_draw`). Los
+  accesorios son la excepción: uno sin dibujo simplemente no se ve. Los de cintura y cuello van
+  bajo el pelo de adelante; pulsera, bolso, aretes, lentes y sombrero van encima
+  (`ACC_UNDER_HAIR` / `ACC_OVER_HAIR`).
   Herramientas: `tools/fit_clothes_sheet.py` acomoda una hoja de ropa de IA (fondo verde) al
   cuerpo, con los puntos de cada hoja en `tools/clothes_sheets/`; `tools/recolor_layers.py` saca
   colores nuevos sin IA; `tools/make_front_heels.py` dibuja los tacones de frente.

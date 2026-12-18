@@ -37,7 +37,32 @@ VARIANTS = {
     "vestido_gala_dorado": ("vestido_rojo", "#e7b84a", "hue", 0.035),
     "tenis_rosa": ("tenis_blancos", "#ff5c8a", "light"),
     "tenis_plataforma_lila": ("tenis_blancos", "#c7b2ff", "light"),
+    # hojas 4 y 5
+    "blazer_blanco": ("blazer_rosa", "#f7f4ef", "hue"),
+    "cuero_negro": ("cuero_vino", "#2a2630", "hue"),
+    "mezclilla_blanca": ("mezclilla_azul", "#f2f2f2", "hue"),
+    "abrigo_negro": ("abrigo_camel", "#2b2530", "hue"),
+    "estola_blanca": ("estola_rosa", "#f7f4ef", "hue"),
+    "deportiva_azul_marino": ("deportiva_rosa", "#2c3e66", "hue"),
+    "plataformas_negras": ("plataformas_rosas", "#2b2530", "hue"),
+    "bailarinas_nude": ("bailarinas_rojas", "#e8c4a8", "hue"),
+    "botines_blancos": ("botines_cafe", "#f7f4ef", "hue"),
+    # hoja 6: accesorios
+    "gafas_negras": ("gafas_rosas", "#2b2530", "hue"),
+    "gafas_deportivas_azules": ("gafas_rosas", "#3fa7ff", "hue"),
+    "gafas_gato_negras": ("gafas_gato_blancas", "#2b2530", "light"),
+    "boina_negra": ("boina_roja", "#2b2530", "hue"),
+    "gorra_blanca": ("gorra_rosa", "#f7f4ef", "hue"),
+    "aros_plateados": ("aros_dorados", "#d9d6e6", "hue"),
+    "gargantilla_negra": ("gargantilla_dorada", "#2b2530", "hue"),
+    "bolso_dorado": ("bolso_rosa", "#e7b84a", "hue"),
+    "bolso_verde": ("bolso_rosa", "#2fbf71", "hue"),
+    "bolso_cafe": ("bolso_paja", "#8a5a3c", "hue"),
+    "reloj_plateado": ("reloj_dorado", "#d9d6e6", "hue"),
+    "cinturon_negro": ("cinturon_dorado", "#2b2530", "hue"),
+    "cinturon_blanco": ("cinturon_dorado", "#f7f4ef", "hue"),
 }
+
 # el pelo largo en otros colores (las dos capas: atrás y adelante)
 for _color_name, _hex in (
     ("negro", "#2a1f1c"),
