@@ -1,6 +1,7 @@
 # Instrucciones para IAs que trabajen en este proyecto
 
 Lee primero `GUIA_IA.md` (la idea, los límites y cómo está hecho) y `PENDIENTES.md` (qué falta).
+Si eres una IA para tareas cortas, toma una de `TAREAS_OTRA_IA.md` (una por worktree).
 
 ## graphify: mirar el grafo antes de leer archivos (ahorra tokens)
 
