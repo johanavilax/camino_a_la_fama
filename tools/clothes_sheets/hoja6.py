@@ -32,10 +32,13 @@ def pair(cl, cr, name, h=22, ears=((194, 128), (269, 128))):
 # cabeza: lentes a la altura de los ojos (y 110), sombreros sobre la frente
 for c, name in ((5, 'gafas_rosas'), (6, 'gafas_gato_blancas'), (7, 'gafas_redondas')):
     put(c, center(c), (232, 110), width_k(c, 84), name)
-put(1, bottom_center(1), (236, 90), width_k(1, 220), 'sombrero_playa')
-put(2, bottom_center(2), (240, 70), width_k(2, 150), 'gorra_rosa')
-put(4, bottom_center(4), (236, 64), width_k(4, 150), 'boina_roja')
-put(3, bottom_center(3), (232, 60), width_k(3, 84), 'tiara')
+# Los sombreros se guardan HAT_LIFT px más abajo (LayeredFigure los sube al dibujar),
+# así la copa cabe aunque pase por arriba de la imagen.
+HAT_LIFT = 120
+put(1, bottom_center(1), (234, 96 + HAT_LIFT), width_k(1, 240), 'sombrero_playa')
+put(2, bottom_center(2), (240, 90 + HAT_LIFT), width_k(2, 178), 'gorra_rosa')
+put(4, bottom_center(4), (234, 66 + HAT_LIFT), width_k(4, 160), 'boina_roja')
+put(3, bottom_center(3), (232, 60 + HAT_LIFT), width_k(3, 84), 'tiara')
 # orejas
 pair(14, 15, 'aretes_perla')
 pair(10, 11, 'aros_dorados', 26)
