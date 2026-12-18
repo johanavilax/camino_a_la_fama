@@ -7,7 +7,6 @@ extends Screen
 var shop := false
 var slot := "top"
 var _doll: DollView
-var _city: Control   ## cómo se verá en las escenas (su dibujo del estilo que domina)
 
 
 func _init(is_shop: bool, start_slot: String = "top") -> void:
@@ -33,7 +32,6 @@ func build() -> void:
 	left.add_child(frame)
 	_doll = DollView.create(GameState.look(), 330, 693, true)
 	frame.add_child(_doll)
-	_show_city_look({})
 	_style_summary(left)
 
 	var right := UI.vbox(row, 20)
@@ -109,21 +107,6 @@ func _equip(id: String) -> void:
 
 func _try_on(it: ClothingItem) -> void:
 	_doll.set_look(GameState.look({it.slot: it.id}))
-	_show_city_look({it.slot: it.id})
-
-
-## Esquina del cuadro: el dibujo con el que saldrá en la ciudad con esta ropa.
-func _show_city_look(override: Dictionary) -> void:
-	if is_instance_valid(_city):
-		_city.queue_free()
-	_city = VBoxContainer.new()
-	_city.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	_city.add_child(PersonArt.full(GameState.art_id(override), GameState.look(override), 120, 230))
-	var l := UI.label(UI.t("UI_CITY_LOOK"), 18, UI.GOLD, HORIZONTAL_ALIGNMENT_CENTER)
-	l.custom_minimum_size = Vector2(130, 0)
-	_city.add_child(l)
-	_city.position = Vector2(205, 410)
-	_doll.add_child(_city)
 
 
 func _ask_buy(it: ClothingItem) -> void:

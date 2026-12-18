@@ -401,7 +401,7 @@ ITEM_HAIR_PONY_BLONDE_NAME,Coleta rubia
 ITEM_HAIR_BUN_BLACK_NAME,Moño elegante
 ITEM_HAIR_CURLY_RED_NAME,Rizos pelirrojos
 ITEM_HAIR_LONG_PINK_NAME,Largo rosa
-ITEM_TOP_TSHIRT_WHITE_NAME,Camiseta blanca
+ITEM_TOP_TSHIRT_WHITE_NAME,Camiseta blanca con estrella
 ITEM_TOP_TSHIRT_SPORT_NAME,Camiseta deportiva
 ITEM_TOP_TANK_CORAL_NAME,Top coral
 ITEM_TOP_CROP_BLACK_NAME,Crop top negro
@@ -411,7 +411,7 @@ ITEM_DRESS_BEACH_NAME,Vestido de playa
 ITEM_DRESS_RED_NAME,Vestido rojo de cóctel
 ITEM_GOWN_BLACK_NAME,Vestido de gala negro
 ITEM_GOWN_GOLD_NAME,Vestido de gala dorado
-ITEM_BOTTOM_JEANS_BLUE_NAME,Jeans azules
+ITEM_BOTTOM_JEANS_BLUE_NAME,Jeans turquesa
 ITEM_BOTTOM_LEGGINGS_NAME,Leggings negros
 ITEM_BOTTOM_SHORTS_DENIM_NAME,Shorts de mezclilla
 ITEM_BOTTOM_SKIRT_WHITE_NAME,Falda blanca
@@ -440,6 +440,8 @@ ITEM_TOP_TSHIRT_NEON_NAME,Camiseta neón
 ITEM_DRESS_TROPICAL_NAME,Vestido tropical
 ITEM_DRESS_SILVER_NAME,Vestido plateado
 ITEM_DRESS_NAVY_NAME,Vestido azul noche
+ITEM_DRESS_SEQUIN_PINK_NAME,Vestido rosa de lentejuelas
+ITEM_GOWN_RED_GOLD_NAME,Vestido rojo y oro
 ITEM_GOWN_EMERALD_NAME,Gala esmeralda
 ITEM_GOWN_ROSE_NAME,Gala rosa de alta costura
 ITEM_GOWN_WHITE_NAME,Vestido de novia de pasarela
@@ -525,6 +527,11 @@ STYLE_ELEGANTE,Elegante
 STYLE_FIESTA,Fiesta
 STYLE_PLAYA,Playa
 STYLE_DEPORTIVO,Deportivo
+POSE_FRONT_NAME,De frente
+POSE_TIPTOE_NAME,De puntitas
+POSE_HIP_NAME,Mano en la cadera
+POSE_RUNWAY_NAME,Pasarela
+POSE_GLAM_NAME,Glam de lado
 SLOT_HAIR,Peinado
 SLOT_TOP,Parte de arriba
 SLOT_BOTTOM,Parte de abajo

@@ -1,7 +1,8 @@
 class_name DollView
 extends Control
 ## Muestra a una persona (Look) estilo ilustración de moda. Este nodo solo elige quién dibuja:
-##   FemaleFigure (cuerpo, cara, cabello) + Clothes (ropa)  ó  MaleFigure.
+##   LayeredFigure (Laura por piezas, capas PNG) si todo lo que lleva tiene dibujo;
+##   si no, FemaleFigure (cuerpo, cara, cabello) + Clothes (ropa)  ó  MaleFigure.
 ## Todos heredan de FigurePainter (scripts/ui/doll/), que tiene las ayudas de dibujo.
 
 var look: Look = Look.new()
@@ -50,7 +51,13 @@ static func create_portrait(l: Look, w: float, h: float) -> DollView:
 
 
 func _draw() -> void:
-	var painter: FigurePainter = MaleFigure.new() if look.male else FemaleFigure.new()
+	var painter: FigurePainter
+	if LayeredFigure.can_draw(look):
+		painter = LayeredFigure.new()
+	elif look.male:
+		painter = MaleFigure.new()
+	else:
+		painter = FemaleFigure.new()
 	painter.begin(self, look, size, portrait)
 	if not portrait:
 		painter.paint_stage(spotlight)

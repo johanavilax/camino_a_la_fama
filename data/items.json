@@ -8,7 +8,8 @@
   "currency": "money",
   "garment": {
    "shape": "long",
-   "color": "#5b3a29"
+   "color": "#5b3a29",
+   "art": "pelo_largo"
   }
  },
  {
@@ -20,7 +21,8 @@
   "currency": "money",
   "garment": {
    "shape": "long",
-   "color": "#1d1514"
+   "color": "#1d1514",
+   "art": "pelo_largo_negro"
   }
  },
  {
@@ -92,7 +94,8 @@
   "currency": "stars",
   "garment": {
    "shape": "long",
-   "color": "#ff7eb6"
+   "color": "#ff7eb6",
+   "art": "pelo_largo_rosa"
   }
  },
  {
@@ -104,7 +107,9 @@
   "currency": "money",
   "garment": {
    "shape": "tshirt",
-   "color": "#f5f5f5"
+   "color": "#f5f5f5",
+   "art": "camiseta_estrella",
+   "accent": "#e8b730"
   }
  },
  {
@@ -116,7 +121,8 @@
   "currency": "money",
   "garment": {
    "shape": "tshirt",
-   "color": "#3fa7ff"
+   "color": "#3fa7ff",
+   "art": "top_deportivo"
   }
  },
  {
@@ -128,7 +134,8 @@
   "currency": "money",
   "garment": {
    "shape": "tank",
-   "color": "#ff7f6e"
+   "color": "#ff7f6e",
+   "art": "top_tirantes_coral"
   }
  },
  {
@@ -140,7 +147,8 @@
   "currency": "money",
   "garment": {
    "shape": "crop",
-   "color": "#26222b"
+   "color": "#26222b",
+   "art": "top_crop_negro"
   }
  },
  {
@@ -152,7 +160,8 @@
   "currency": "money",
   "garment": {
    "shape": "blouse",
-   "color": "#f3e5d0"
+   "color": "#f3e5d0",
+   "art": "top_blusa_seda"
   }
  },
  {
@@ -176,7 +185,8 @@
   "currency": "money",
   "garment": {
    "shape": "dress",
-   "color": "#8fe3ff"
+   "color": "#8fe3ff",
+   "art": "vestido_playa_flores"
   }
  },
  {
@@ -188,7 +198,8 @@
   "currency": "money",
   "garment": {
    "shape": "dress",
-   "color": "#d7263d"
+   "color": "#d7263d",
+   "art": "vestido_coctel_rojo"
   }
  },
  {
@@ -200,7 +211,8 @@
   "currency": "money",
   "garment": {
    "shape": "gown",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "vestido_gala_negro"
   }
  },
  {
@@ -224,7 +236,8 @@
   "currency": "money",
   "garment": {
    "shape": "jeans",
-   "color": "#3c5a99"
+   "color": "#1f8a8c",
+   "art": "jeans_turquesa"
   }
  },
  {
@@ -236,7 +249,8 @@
   "currency": "money",
   "garment": {
    "shape": "leggings",
-   "color": "#2a2a2a"
+   "color": "#2a2a2a",
+   "art": "leggings_negros"
   }
  },
  {
@@ -248,7 +262,8 @@
   "currency": "money",
   "garment": {
    "shape": "shorts",
-   "color": "#6d8fc9"
+   "color": "#6d8fc9",
+   "art": "shorts_mezclilla"
   }
  },
  {
@@ -260,7 +275,8 @@
   "currency": "money",
   "garment": {
    "shape": "skirt",
-   "color": "#fafafa"
+   "color": "#fafafa",
+   "art": "falda_blanca"
   }
  },
  {
@@ -272,7 +288,8 @@
   "currency": "money",
   "garment": {
    "shape": "mini",
-   "color": "#9b8cff"
+   "color": "#9b8cff",
+   "art": "mini_lentejuelas"
   }
  },
  {
@@ -284,7 +301,8 @@
   "currency": "money",
   "garment": {
    "shape": "sneakers",
-   "color": "#ffffff"
+   "color": "#ffffff",
+   "art": "tenis_blancos"
   }
  },
  {
@@ -308,7 +326,8 @@
   "currency": "money",
   "garment": {
    "shape": "sandals",
-   "color": "#c98a5a"
+   "color": "#c98a5a",
+   "art": "sandalias"
   }
  },
  {
@@ -320,7 +339,8 @@
   "currency": "money",
   "garment": {
    "shape": "heels",
-   "color": "#16131a"
+   "color": "#16131a",
+   "art": "tacones_negros"
   }
  },
  {
@@ -332,7 +352,8 @@
   "currency": "money",
   "garment": {
    "shape": "heels",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "tacones_dorados"
   }
  },
  {
@@ -416,7 +437,8 @@
   "currency": "money",
   "garment": {
    "shape": "long",
-   "color": "#a8652e"
+   "color": "#a8652e",
+   "art": "pelo_largo_caramelo"
   }
  },
  {
@@ -476,7 +498,8 @@
   "currency": "money",
   "garment": {
    "shape": "tank",
-   "color": "#1fc4c9"
+   "color": "#1fc4c9",
+   "art": "top_tirantes_turquesa"
   }
  },
  {
@@ -560,7 +583,36 @@
   "currency": "money",
   "garment": {
    "shape": "dress",
-   "color": "#24306e"
+   "color": "#24306e",
+   "art": "vestido_azul"
+  }
+ },
+ {
+  "id": "dress_sequin_pink",
+  "slot": "dress",
+  "name": "ITEM_DRESS_SEQUIN_PINK_NAME",
+  "style": "fiesta",
+  "price": 45000,
+  "currency": "money",
+  "garment": {
+   "shape": "dress",
+   "color": "#f2a7b8",
+   "accent": "#e8b730",
+   "art": "vestido_rosa"
+  }
+ },
+ {
+  "id": "gown_red_gold",
+  "slot": "dress",
+  "name": "ITEM_GOWN_RED_GOLD_NAME",
+  "style": "elegante",
+  "price": 5,
+  "currency": "stars",
+  "garment": {
+   "shape": "gown",
+   "color": "#c4161c",
+   "accent": "#e8b730",
+   "art": "vestido_rojo"
   }
  },
  {
@@ -608,7 +660,8 @@
   "currency": "money",
   "garment": {
    "shape": "jeans",
-   "color": "#f2f2f2"
+   "color": "#f2f2f2",
+   "art": "jeans_blancos"
   }
  },
  {
@@ -620,7 +673,8 @@
   "currency": "money",
   "garment": {
    "shape": "skirt",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "falda_negra"
   }
  },
  {
@@ -632,7 +686,8 @@
   "currency": "money",
   "garment": {
    "shape": "mini",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "mini_dorada"
   }
  },
  {
@@ -644,7 +699,8 @@
   "currency": "money",
   "garment": {
    "shape": "shorts",
-   "color": "#f7f4ef"
+   "color": "#f7f4ef",
+   "art": "shorts_blancos"
   }
  },
  {
@@ -668,7 +724,8 @@
   "currency": "money",
   "garment": {
    "shape": "heels",
-   "color": "#d7263d"
+   "color": "#d7263d",
+   "art": "tacones_rojos"
   }
  },
  {
@@ -680,7 +737,8 @@
   "currency": "money",
   "garment": {
    "shape": "heels",
-   "color": "#c9c6d6"
+   "color": "#c9c6d6",
+   "art": "tacones_plateados"
   }
  },
  {
@@ -704,7 +762,8 @@
   "currency": "money",
   "garment": {
    "shape": "sandals",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "sandalias_doradas"
   }
  },
  {
@@ -776,7 +835,8 @@
   "currency": "money",
   "garment": {
    "shape": "offshoulder",
-   "color": "#fbf6ef"
+   "color": "#fbf6ef",
+   "art": "top_hombros_blanco"
   }
  },
  {
@@ -788,7 +848,8 @@
   "currency": "money",
   "garment": {
    "shape": "offshoulder",
-   "color": "#d7263d"
+   "color": "#d7263d",
+   "art": "top_hombros_rojo"
   }
  },
  {
@@ -800,7 +861,8 @@
   "currency": "money",
   "garment": {
    "shape": "corset",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "top_corset_negro"
   }
  },
  {
@@ -824,7 +886,8 @@
   "currency": "money",
   "garment": {
    "shape": "sweater",
-   "color": "#efe3cf"
+   "color": "#efe3cf",
+   "art": "top_sueter_crema"
   }
  },
  {
@@ -836,7 +899,8 @@
   "currency": "money",
   "garment": {
    "shape": "sweater",
-   "color": "#c7b2ff"
+   "color": "#c7b2ff",
+   "art": "top_sueter_lila"
   }
  },
  {
@@ -848,7 +912,8 @@
   "currency": "money",
   "garment": {
    "shape": "halter",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "top_halter_dorado"
   }
  },
  {
@@ -860,7 +925,8 @@
   "currency": "money",
   "garment": {
    "shape": "halter",
-   "color": "#1fc4c9"
+   "color": "#1fc4c9",
+   "art": "top_halter_turquesa"
   }
  },
  {
@@ -872,7 +938,8 @@
   "currency": "money",
   "garment": {
    "shape": "tank",
-   "color": "#2fbf71"
+   "color": "#2fbf71",
+   "art": "top_tirantes_verde"
   }
  },
  {
@@ -884,7 +951,8 @@
   "currency": "money",
   "garment": {
    "shape": "wide",
-   "color": "#f5f1ea"
+   "color": "#f5f1ea",
+   "art": "palazzo_blanco"
   }
  },
  {
@@ -896,7 +964,8 @@
   "currency": "money",
   "garment": {
    "shape": "wide",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "palazzo_negro"
   }
  },
  {
@@ -908,7 +977,8 @@
   "currency": "money",
   "garment": {
    "shape": "pencil",
-   "color": "#26222b"
+   "color": "#26222b",
+   "art": "falda_lapiz_negra"
   }
  },
  {
@@ -932,7 +1002,8 @@
   "currency": "money",
   "garment": {
    "shape": "pleated",
-   "color": "#ff9ec7"
+   "color": "#ff9ec7",
+   "art": "falda_plisada_rosa"
   }
  },
  {
@@ -944,7 +1015,8 @@
   "currency": "money",
   "garment": {
    "shape": "pleated",
-   "color": "#8a5a8f"
+   "color": "#8a5a8f",
+   "art": "falda_plisada_lila"
   }
  },
  {
@@ -956,7 +1028,8 @@
   "currency": "money",
   "garment": {
    "shape": "cargo",
-   "color": "#6b6a3f"
+   "color": "#6b6a3f",
+   "art": "cargo_oliva"
   }
  },
  {
@@ -968,7 +1041,8 @@
   "currency": "money",
   "garment": {
    "shape": "cargo",
-   "color": "#cdb48a"
+   "color": "#cdb48a",
+   "art": "cargo_arena"
   }
  },
  {
@@ -980,7 +1054,8 @@
   "currency": "money",
   "garment": {
    "shape": "slip",
-   "color": "#ecd3b0"
+   "color": "#ecd3b0",
+   "art": "vestido_satin_champan"
   }
  },
  {
@@ -992,7 +1067,8 @@
   "currency": "money",
   "garment": {
    "shape": "slip",
-   "color": "#b79cff"
+   "color": "#b79cff",
+   "art": "vestido_satin_lila"
   }
  },
  {
@@ -1004,7 +1080,8 @@
   "currency": "money",
   "garment": {
    "shape": "bodycon",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "vestido_ajustado_negro"
   }
  },
  {
@@ -1016,7 +1093,8 @@
   "currency": "money",
   "garment": {
    "shape": "bodycon",
-   "color": "#ff3d8b"
+   "color": "#ff3d8b",
+   "art": "vestido_ajustado_fucsia"
   }
  },
  {
@@ -1028,7 +1106,8 @@
   "currency": "money",
   "garment": {
    "shape": "bodycon",
-   "color": "#fbfbff"
+   "color": "#fbfbff",
+   "art": "vestido_ajustado_blanco"
   }
  },
  {
@@ -1052,7 +1131,8 @@
   "currency": "stars",
   "garment": {
    "shape": "mermaid",
-   "color": "#d9d6e6"
+   "color": "#d9d6e6",
+   "art": "vestido_sirena_plata"
   }
  },
  {
@@ -1232,7 +1312,8 @@
   "currency": "money",
   "garment": {
    "shape": "strappy",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "sandalias_tacon_doradas"
   }
  },
  {
@@ -1244,7 +1325,8 @@
   "currency": "money",
   "garment": {
    "shape": "strappy",
-   "color": "#d9d6e6"
+   "color": "#d9d6e6",
+   "art": "sandalias_tacon_plateadas"
   }
  },
  {
@@ -1256,7 +1338,8 @@
   "currency": "money",
   "garment": {
    "shape": "kneeboots",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "botas_negras"
   }
  },
  {

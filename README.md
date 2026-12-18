@@ -47,7 +47,7 @@ scripts/
 				   StoryDirector (intro, misiones, avisos de premios y rangos)
 	doll/          La muñeca: DollView (el nodo) elige quién dibuja; FigurePainter (base con
 				   las ayudas de dibujo), FemaleFigure (cuerpo, cara, cabello),
-				   Clothes (ropa), MaleFigure (chicos)
+				   Clothes (ropa), MaleFigure (chicos), LayeredFigure (Laura por piezas)
   screens/         Una clase por pantalla (heredan de Screen): TitleScreen (inicio), SlotsScreen
 				   (partidas), CreatorScreen (crear a la protagonista), MapScreen, LocationScreen,
 				   JobScreen, WardrobeScreen, DatesScreen, TravelScreen, StoryScreen,
@@ -65,6 +65,17 @@ art/  fonts/  scenes/  tests/  tools/
 - **Otro idioma:** agrega una columna al CSV (por ejemplo `en`) y Godot la usa según el idioma.
 - **Una prenda:** una entrada en `data/items.json` (con su `slot`) + su nombre en `i18n/content.csv`.
   Las formas que se saben dibujar están en `scripts/ui/doll/clothes.gd`, una función por hueco.
+- **Laura por piezas (capas PNG):** cada pose tiene su carpeta `art/doll/<pose>/` (ver
+  `data/poses.json`) con capas de 460 x 960 que se ponen una encima de otra: `base`, el peinado
+  en dos capas (`<art>_atras` y `<art>_adelante`) y una por prenda. Para que una prenda use su
+  dibujo, pon `"art": "<nombre del png>"` en su `garment`. Si algo de lo que lleva puesto no tiene
+  dibujo, la muñeca vuelve a la versión dibujada a mano (`LayeredFigure.can_draw`).
+  Herramientas: `tools/fit_clothes_sheet.py` acomoda una hoja de ropa de IA (fondo verde) al
+  cuerpo, con los puntos de cada hoja en `tools/clothes_sheets/`; `tools/recolor_layers.py` saca
+  colores nuevos sin IA; `tools/make_front_heels.py` dibuja los tacones de frente.
+  Prueba con capturas: `tests/armario_test.tscn`.
+- **Escenarios:** `art/bg/<lugar>.png` (1920 x 1080). Los 22 actuales salen de una hoja de IA,
+  agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`).
 - **Huecos de ropa** (`data/config.json` → `slots`, agrupados en `slot_groups` para las pestañas):
   Peinado · Ropa (parte de arriba, parte de abajo, vestidos, chaquetas) · Zapatos ·
   Accesorios (aretes, collares, lentes, sombreros, bolsos, pulseras, cinturones).

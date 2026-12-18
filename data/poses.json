@@ -1,0 +1,7 @@
+[
+ {"id": "front", "name": "POSE_FRONT_NAME", "feet": "flat", "fits": ["casual", "deportivo", "playa"], "contest_bonus": 0, "ready": true},
+ {"id": "tiptoe", "name": "POSE_TIPTOE_NAME", "feet": "tiptoe", "fits": ["casual", "fiesta"], "contest_bonus": 2, "ready": false},
+ {"id": "hip", "name": "POSE_HIP_NAME", "feet": "tiptoe", "fits": ["fiesta", "elegante"], "contest_bonus": 4, "ready": false},
+ {"id": "runway", "name": "POSE_RUNWAY_NAME", "feet": "tiptoe", "fits": ["elegante", "fiesta"], "contest_bonus": 6, "ready": false},
+ {"id": "glam", "name": "POSE_GLAM_NAME", "feet": "tiptoe", "fits": ["elegante"], "contest_bonus": 8, "ready": false}
+]

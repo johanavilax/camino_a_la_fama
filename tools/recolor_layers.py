@@ -1,0 +1,66 @@
+"""Variantes de color de las capas de Laura sin dibujar de nuevo (no gasta créditos de IA).
+Cambia solo la tela: el contorno oscuro y los detalles de otro color (botones, estrella) se quedan.
+Uso: python3 tools/recolor_layers.py art/doll/front"""
+import colorsys, sys
+import numpy as np
+from PIL import Image
+
+# salida: (capa original, color nuevo, cómo encontrar la tela: "hue" = mismo tono, "light" = tela clara)
+VARIANTS = {
+    "jeans_blancos": ("jeans_turquesa", "#eeeef0", "hue"),
+    "shorts_blancos": ("shorts_mezclilla", "#f4f1ea", "hue"),
+    "top_tirantes_turquesa": ("top_tirantes_coral", "#1fc4c9", "hue"),
+    "top_tirantes_verde": ("top_tirantes_coral", "#2fbf71", "hue"),
+    "top_sueter_lila": ("top_sueter_crema", "#c7b2ff", "light"),
+    "top_hombros_rojo": ("top_hombros_blanco", "#d7263d", "light"),
+    "cargo_arena": ("cargo_oliva", "#cdb48a", "hue"),
+    "falda_plisada_lila": ("falda_plisada_rosa", "#9a72b8", "hue"),
+    "falda_negra": ("falda_blanca", "#26222b", "light"),
+    "tacones_dorados": ("tacones_rojos", "#e7b84a", "hue"),
+    "tacones_plateados": ("tacones_rojos", "#c9c6d6", "hue"),
+    "sandalias_doradas": ("sandalias", "#e2ad3c", "hue"),
+    "palazzo_negro": ("palazzo_blanco", "#26222b", "light"),
+    "top_halter_turquesa": ("top_halter_dorado", "#1fc4c9", "hue"),
+    "sandalias_tacon_plateadas": ("sandalias_tacon_doradas", "#c9c6d6", "hue"),
+    "vestido_satin_lila": ("vestido_satin_champan", "#b79cff", "hue"),
+    "vestido_ajustado_negro": ("vestido_ajustado_fucsia", "#26222b", "hue"),
+    "vestido_ajustado_blanco": ("vestido_ajustado_fucsia", "#f6f4f8", "hue"),
+    "mini_dorada": ("mini_lentejuelas", "#e7b84a", "hue"),
+}
+# el pelo largo en otros colores (las dos capas: atrás y adelante)
+for _color_name, _hex in (("negro", "#2a1f1c"), ("caramelo", "#a8652e"), ("rosa", "#ff7eb6")):
+    for _side in ("atras", "adelante"):
+        VARIANTS[f"pelo_largo_{_color_name}_{_side}"] = (f"pelo_largo_{_side}", _hex, "hue")
+
+
+def recolor(src: Image.Image, hex_color: str, mode: str) -> Image.Image:
+    a = np.asarray(src.convert("RGBA")).astype(np.float32) / 255
+    rgb, alpha = a[..., :3], a[..., 3]
+    L = rgb @ np.array([0.299, 0.587, 0.114])
+    mx, mn = rgb.max(-1), rgb.min(-1)
+    sat = (mx - mn) / np.maximum(mx, 1e-4)
+    hue = np.vectorize(lambda r, g, b: colorsys.rgb_to_hsv(r, g, b)[0])(*[rgb[..., i] for i in range(3)]) if mode == "hue" else None
+    solid = alpha > 0.5
+    if mode == "hue":
+        cloth0 = solid & (sat > 0.18) & (L > 0.12)
+        h0 = np.median(hue[cloth0])
+        dh = np.abs(((hue - h0) + 0.5) % 1.0 - 0.5)
+        cloth = solid & (dh < 0.07) & (sat > 0.12) & (L > 0.1)
+    else:
+        cloth = solid & (L > 0.38) & (sat < 0.35)
+    med = np.median(L[cloth])
+    target = np.array([int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5)])
+    tl = target @ np.array([0.299, 0.587, 0.114])
+    k = 0.9 if tl > 0.25 else 0.55
+    shaded = np.clip(target[None, None, :] + (L - med)[..., None] * k, 0, 1)
+    # borde suave entre tela y contorno
+    w = cloth.astype(np.float32)
+    out = rgb * (1 - w[..., None]) + shaded * w[..., None]
+    return Image.fromarray((np.dstack([out, alpha]) * 255).astype(np.uint8), "RGBA")
+
+
+if __name__ == "__main__":
+    folder = sys.argv[1].rstrip("/") + "/"
+    for name, (src, color, mode) in VARIANTS.items():
+        recolor(Image.open(folder + src + ".png"), color, mode).save(folder + name + ".png")
+        print(name)

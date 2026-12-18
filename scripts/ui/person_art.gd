@@ -18,7 +18,7 @@ static func has_art(id: String) -> bool:
 
 ## La persona de cuerpo entero, parada sobre el borde de abajo del cuadro w x h.
 static func full(id: String, look: Look, w: float, h: float, spotlight := false) -> Control:
-	if not has_art(id):
+	if not has_art(id) or LayeredFigure.can_draw(look):   # la Laura por piezas gana al dibujo viejo
 		return DollView.create(look, w, h, spotlight)
 	var tex: Texture2D = load(path_for(id))
 	var box := Control.new()
@@ -54,7 +54,7 @@ static func full(id: String, look: Look, w: float, h: float, spotlight := false)
 
 ## Retrato: la cabeza y los hombros, recortados de arriba del dibujo.
 static func portrait(id: String, look: Look, w: float, h: float) -> Control:
-	if not has_art(id):
+	if not has_art(id) or LayeredFigure.can_draw(look):
 		return DollView.create_portrait(look, w, h)
 	var tex: Texture2D = load(path_for(id))
 	var at := AtlasTexture.new()

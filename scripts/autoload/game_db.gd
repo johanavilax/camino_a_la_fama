@@ -22,6 +22,7 @@ var intro: Array[DialogueLine] = []
 var rank_events := {}            # rango (int) -> Array[DialogueLine]
 var style_keys := {}             # "casual" -> "STYLE_CASUAL"
 var slots: Array[SlotData] = []
+var poses: Array[PoseData] = []   ## poses de la Laura por piezas (data/poses.json)
 var faces: Array[FaceData] = []
 var creator := {}   # opciones al crear la protagonista: slot -> [ids de prendas]
 var slot_groups: Array[Dictionary] = []   # [{"id": "acc", "name": "GROUP_ACC"}]
@@ -68,6 +69,8 @@ func load_all() -> void:
 		dates.append(_index("job", JobData.from_dict(d)))
 	for d in _read("items.json"):
 		items.append(_index("item", ClothingItem.from_dict(d)))
+	for d in _read("poses.json"):
+		poses.append(_index("pose", PoseData.from_dict(d)))
 	for d in _read("characters.json"):
 		characters.append(_index("character", CharacterData.from_dict(d)))
 	for d in _read("side_stories.json"):
@@ -172,6 +175,20 @@ func date_for(character_id: String) -> JobData:
 
 func item(id: String) -> ClothingItem:
 	return _by_id.get("item:" + id, null)
+
+
+func pose(id: String) -> PoseData:
+	return _by_id.get("pose:" + id, null)
+
+
+## La pose con la que se muestra un look: la lista que ya tiene ropa y a la que más le queda
+## el estilo que domina. Por ahora solo "front" está lista.
+func pose_for(style: String) -> PoseData:
+	var best: PoseData = null
+	for p in poses:
+		if p.ready and (best == null or (style in p.fits and not style in best.fits)):
+			best = p
+	return best
 
 
 func slot(id: String) -> SlotData:
