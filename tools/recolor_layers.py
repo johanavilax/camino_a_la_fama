@@ -26,9 +26,26 @@ VARIANTS = {
     "vestido_ajustado_negro": ("vestido_ajustado_fucsia", "#26222b", "hue"),
     "vestido_ajustado_blanco": ("vestido_ajustado_fucsia", "#f6f4f8", "hue"),
     "mini_dorada": ("mini_lentejuelas", "#e7b84a", "hue"),
+    "camiseta_neon": ("camiseta_estrella", "#c6ff3d", "light"),
+    "blusa_negra": ("top_blusa_seda", "#1f1a24", "light"),
+    "vestido_plateado": ("vestido_ajustado_fucsia", "#c9c6d6", "hue"),
+    "vestido_tropical_naranja": ("vestido_playa_flores", "#ff8a3d", "hue"),
+    "vestido_gala_verde": ("vestido_rojo", "#1f9d6b", "hue"),
+    "vestido_gala_rosa": ("vestido_rojo", "#ff8fbf", "hue"),
+    "vestido_gala_blanco": ("vestido_rojo", "#fbfbff", "hue"),
+    "vestido_gala_dorado": ("vestido_rojo", "#e7b84a", "hue"),
+    "tenis_rosa": ("tenis_blancos", "#ff5c8a", "light"),
+    "tenis_plataforma_lila": ("tenis_blancos", "#c7b2ff", "light"),
 }
 # el pelo largo en otros colores (las dos capas: atrás y adelante)
-for _color_name, _hex in (("negro", "#2a1f1c"), ("caramelo", "#a8652e"), ("rosa", "#ff7eb6")):
+for _color_name, _hex in (
+    ("negro", "#2a1f1c"),
+    ("caramelo", "#a8652e"),
+    ("rosa", "#ff7eb6"),
+    ("rubio", "#e9c67a"),
+    ("rojo", "#a8322a"),
+    ("azul", "#3a6fd8"),
+):
     for _side in ("atras", "adelante"):
         VARIANTS[f"pelo_largo_{_color_name}_{_side}"] = (f"pelo_largo_{_side}", _hex, "hue")
 

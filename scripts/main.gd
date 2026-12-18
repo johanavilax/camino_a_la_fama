@@ -225,6 +225,7 @@ func _show_pending_energy_notice() -> void:
 
 ## Abre una partida guardada y entra al mapa.
 func play_slot(n: int) -> void:
+	_energy_notice_pending = false
 	GameState.open_slot(n)
 	overlays.clear()
 	go(MapScreen.new())
@@ -234,6 +235,7 @@ func play_slot(n: int) -> void:
 
 ## Empieza una partida nueva en un espacio: primero se crea a la protagonista.
 func new_game(n: int) -> void:
+	_energy_notice_pending = false
 	GameState.new_game_in_slot(n)
 	overlays.clear()
 	go(CreatorScreen.new())
@@ -241,6 +243,7 @@ func new_game(n: int) -> void:
 
 ## Guarda y vuelve a la pantalla de inicio.
 func main_menu() -> void:
+	_energy_notice_pending = false
 	GameState.close_slot()
 	overlays.clear()
 	go(TitleScreen.new())

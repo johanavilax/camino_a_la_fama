@@ -6,7 +6,7 @@ const ROUNDS := 3
 const ROUND_BEATS := 7.0
 const AREAS := ["MINI_MAKEUP_AREA_EYES", "MINI_MAKEUP_AREA_LIPS", "MINI_MAKEUP_AREA_CHEEKS"]
 const SHADE_KEYS := ["MINI_MAKEUP_SHADE_ROSE", "MINI_MAKEUP_SHADE_CORAL", "MINI_MAKEUP_SHADE_BERRY"]
-const SHADES := [Color("#a83e70"), Color("#c84c62"), Color("#704064")]
+const SHADES := [Color("#e84393"), Color("#f47b4b"), Color("#8338a8")]
 
 var correct := 0
 var round_index := 0

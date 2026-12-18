@@ -224,7 +224,8 @@
   "currency": "stars",
   "garment": {
    "shape": "gown",
-   "color": "#e7b84a"
+   "color": "#e7b84a",
+   "art": "vestido_gala_dorado"
   }
  },
  {
@@ -314,7 +315,8 @@
   "currency": "money",
   "garment": {
    "shape": "sneakers",
-   "color": "#ff5c8a"
+   "color": "#ff5c8a",
+   "art": "tenis_rosa"
   }
  },
  {
@@ -442,6 +444,45 @@
   }
  },
  {
+  "id": "hair_long_blonde",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_BLONDE_NAME",
+  "style": "elegante",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#e9c67a",
+   "art": "pelo_largo_rubio"
+  }
+ },
+ {
+  "id": "hair_long_red",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_RED_NAME",
+  "style": "fiesta",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#a8322a",
+   "art": "pelo_largo_rojo"
+  }
+ },
+ {
+  "id": "hair_long_blue",
+  "slot": "hair",
+  "name": "ITEM_HAIR_LONG_BLUE_NAME",
+  "style": "fiesta",
+  "price": 3000,
+  "currency": "money",
+  "garment": {
+   "shape": "long",
+   "color": "#3a6fd8",
+   "art": "pelo_largo_azul"
+  }
+ },
+ {
   "id": "hair_curly_black",
   "slot": "hair",
   "name": "ITEM_HAIR_CURLY_BLACK_NAME",
@@ -523,7 +564,8 @@
   "currency": "money",
   "garment": {
    "shape": "blouse",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "blusa_negra"
   }
  },
  {
@@ -547,7 +589,8 @@
   "currency": "money",
   "garment": {
    "shape": "tshirt",
-   "color": "#c6ff3d"
+   "color": "#c6ff3d",
+   "art": "camiseta_neon"
   }
  },
  {
@@ -559,7 +602,8 @@
   "currency": "money",
   "garment": {
    "shape": "dress",
-   "color": "#ff8a3d"
+   "color": "#ff8a3d",
+   "art": "vestido_tropical_naranja"
   }
  },
  {
@@ -571,7 +615,8 @@
   "currency": "money",
   "garment": {
    "shape": "dress",
-   "color": "#c9c6d6"
+   "color": "#c9c6d6",
+   "art": "vestido_plateado"
   }
  },
  {
@@ -624,7 +669,8 @@
   "currency": "money",
   "garment": {
    "shape": "gown",
-   "color": "#1f9d6b"
+   "color": "#1f9d6b",
+   "art": "vestido_gala_verde"
   }
  },
  {
@@ -636,7 +682,8 @@
   "currency": "money",
   "garment": {
    "shape": "gown",
-   "color": "#ff8fbf"
+   "color": "#ff8fbf",
+   "art": "vestido_gala_rosa"
   }
  },
  {
@@ -648,7 +695,8 @@
   "currency": "stars",
   "garment": {
    "shape": "gown",
-   "color": "#fbfbff"
+   "color": "#fbfbff",
+   "art": "vestido_gala_blanco"
   }
  },
  {
@@ -1363,7 +1411,8 @@
   "currency": "money",
   "garment": {
    "shape": "sneakers",
-   "color": "#c7b2ff"
+   "color": "#c7b2ff",
+   "art": "tenis_plataforma_lila"
   }
  },
  {
