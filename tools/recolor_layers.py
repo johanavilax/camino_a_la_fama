@@ -81,7 +81,7 @@ for _shape, _color_name, _hex in (
     ("cola", "rubio", "#e9c67a"), ("cola", "lila", "#b79cff"),
     ("mono", "negro", "#2a1f1c"), ("mono", "rubio", "#e9c67a"),
     ("rizos", "rojo", "#a8322a"), ("rizos", "negro", "#2a1f1c"),
-    ("afro", "negro", "#2a1f1c"), ("colitas", "rosa", "#ff7eb6"),
+    ("colitas", "rosa", "#ff7eb6"),
     ("colmena", "rubio", "#e9c67a"), ("ondas", "caramelo", "#a8652e"),
 ):
     for _side in ("atras", "adelante"):

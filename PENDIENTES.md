@@ -6,7 +6,7 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 ## Falta
 
 1. **Laura por piezas: terminar el armario.** Ya funciona en Armario, Tienda, Creador, lugares y
-   escenas con 11 peinados (22 en total con sus colores), toda la ropa, chaquetas y zapatos de la tienda, y 40 de los
+   escenas con 10 peinados (21 en total con sus colores), toda la ropa, chaquetas y zapatos de la tienda, y 40 de los
    46 accesorios, mezclables en tiempo real (ver README, "Laura por piezas"). Falta:
    - accesorios sin dibujo (no se ven al ponérselos): collar de diamantes, aretes rosa, pulsera de cuentas y reloj deportivo; y el clutch dorado del evento;
    - una blusa negra dibujada de verdad (la actual es recoloreada y tiene manchitas blancas);
