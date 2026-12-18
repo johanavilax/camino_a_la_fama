@@ -33,7 +33,7 @@ func _ready() -> void:
 	v.size = SIZE
 	v.add_theme_constant_override("separation", 14)
 	add_child(v)
-	_ask = UI.label("", 30, UI.DARK, HORIZONTAL_ALIGNMENT_CENTER)
+	_ask = UI.label("", 30, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER)   # se lee sobre el fondo oscuro
 	v.add_child(_ask)
 	_bar = UI.bar(UI.GOLD, 16)
 	v.add_child(_bar)
@@ -103,8 +103,11 @@ func _draw() -> void:
 		draw_line(eye + Vector2(-10, 0), eye + Vector2(10, 0), Color("#382438"), 4, true)
 		draw_circle(eye + Vector2(0, 2), 3, Color("#382438"))
 	var lip_color := Color("#c75e79") if _applied_area != 1 else _applied_shade
+	# labio de arriba y de abajo por separado (un solo polígono que pasa dos veces por el centro no se puede rellenar)
 	draw_colored_polygon(PackedVector2Array([
-		center + Vector2(-17, 30), center + Vector2(-8, 26), center,
-		center + Vector2(8, 26), center + Vector2(17, 30), center + Vector2(8, 37),
-		center, center + Vector2(-8, 37)
+		center + Vector2(-17, 30), center + Vector2(-8, 26), center + Vector2(0, 28),
+		center + Vector2(8, 26), center + Vector2(17, 30)
+	]), lip_color)
+	draw_colored_polygon(PackedVector2Array([
+		center + Vector2(-17, 30), center + Vector2(17, 30), center + Vector2(8, 37), center + Vector2(-8, 37)
 	]), lip_color)
