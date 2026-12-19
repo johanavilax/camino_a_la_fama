@@ -24,7 +24,9 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 6. **Escenas por zona** (`art/bg/<lugar>_1..3`): las tienen Café Luna, Estudio, Playa y Club.
    Los 22 fondos principales ya son nuevos; faltan escenas por zona de los otros 18 lugares.
 7. **Más minijuegos**: más variedad de poses de pasarela.
-8. **Parpadeo** de los personajes (la respiración ya está).
+8. **Parpadeo** de los personajes (ya respiran, se balancean, mecen el pelo, saltan al tocarlas y dan
+   una vuelta al cambiar de ropa; para parpadear falta una capa de ojos cerrados por cara). Ajustar reglas
+   de los elementos visuales (pendiente de Johan).
 9. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
 10. **Detalles de mascotas**: el conejo tiene un borde oscuro y el loro una rama suelta.
 11. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).

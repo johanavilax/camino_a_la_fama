@@ -4,6 +4,8 @@ extends StatePart
 ## El rasgo propio de la protagonista: su broche de estrella dorada (se ve en todas sus fotos).
 const SIGNATURE := "star_clip"
 const BRIDE_ITEM := "dress_wedding_white"   ## con este vestido sale su dibujo de novia
+
+signal item_added(id: String)   ## conseguiste una prenda nueva
 ## La ropa que tiene la protagonista y lo que lleva puesto, y cuánto encaja con un estilo.
 
 
@@ -138,6 +140,7 @@ func add(id: String) -> void:
 	if not owned.has(id):
 		owned.append(id)
 		changed.emit()
+		item_added.emit(id)
 
 
 func save_into(d: Dictionary) -> void:

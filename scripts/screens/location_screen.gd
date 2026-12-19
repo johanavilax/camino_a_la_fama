@@ -74,6 +74,7 @@ func build() -> void:
 	if n > 1:
 		row.add_child(_arrow("<", (zone - 1 + n) % n))
 	var me := PersonArt.full(GameState.art_id(), GameState.look(), 320, 690)
+	me.add_to_group(Fx.PLAYER_GROUP)
 	me.size_flags_vertical = Control.SIZE_SHRINK_END
 	row.add_child(me)
 	var mid := UI.vbox(row, 0)

@@ -6,6 +6,9 @@ extends CanvasLayer
 const SPARKLE := preload("res://art/ui/sparkle.png")
 const STAR := preload("res://art/ui/star.png")
 
+## Grupo de los dibujos de Laura en pantalla (para que salten al conseguir algo).
+const PLAYER_GROUP := "player_figure"
+
 var _ramp: Gradient
 
 
@@ -16,6 +19,7 @@ func _ready() -> void:
 	_ramp.set_color(0, Color(1, 0.95, 0.7, 1))
 	_ramp.set_color(1, Color(1, 0.75, 0.9, 0))   # termina transparente (salida suave)
 	_ramp.add_point(0.6, Color(1, 0.85, 0.4, 0.9))
+	GameState.got_something.connect(cheer_player)
 
 
 ## Estallido de estrellitas doradas en una posición de pantalla.
@@ -67,6 +71,32 @@ func pop_in(c: Control) -> void:
 	# El tamaño real se conoce un cuadro después: centra el pivote entonces.
 	c.resized.connect(func() -> void: c.pivot_offset = c.size / 2.0, CONNECT_ONE_SHOT)
 	c.pivot_offset = c.size / 2.0
+
+
+## Saltito de alegría (sube y cae con rebote). Repetirlo mientras salta no hace nada.
+func hop(c: Control, height_part := 0.05) -> void:
+	if not is_instance_valid(c) or not c.is_inside_tree():
+		return
+	if c.has_meta("hop_tween") and (c.get_meta("hop_tween") as Tween).is_running():
+		return
+	var y := c.position.y
+	var tw := c.create_tween()
+	tw.tween_property(c, "position:y", y - c.size.y * height_part, 0.28).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+	tw.tween_property(c, "position:y", y, 0.42).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
+	c.set_meta("hop_tween", tw)
+	star_burst(c.get_global_rect().get_center() - Vector2(0, c.size.y * 0.2), 10)
+
+
+## Laura salta cuando consigues algo (dinero, fans, estrellas o una prenda): a la que esté
+## en pantalla (grupo PLAYER_GROUP). Espera un poquito por si la pantalla se está rearmando.
+func cheer_player() -> void:
+	await get_tree().create_timer(0.15).timeout
+	for n in get_tree().get_nodes_in_group(PLAYER_GROUP):
+		if n is Control and (n as Control).is_visible_in_tree():
+			if n.has_method("cheer"):
+				n.cheer()   # la muñeca por capas además levanta los brazos
+			else:
+				hop(n)
 
 
 func _kill(c: Control) -> void:
