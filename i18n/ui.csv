@@ -221,7 +221,7 @@ UI_OVERWRITE_BODY,"Este espacio tiene la partida de %s. Si empiezas aquí, se bo
 UI_OVERWRITE_YES,"Sí, empezar de nuevo"
 UI_SLOTS_FULL,No hay espacios libres: elige uno para empezar de nuevo.
 UI_CREATOR_TITLE,"¡Aquí está tu súper star, %s!"
-UI_CREATOR_HINT,"Elige su cara, su peinado y su primer look. Después podrás comprar mucho más."
+UI_CREATOR_HINT,"Elige tu cara, tu peinado y tu primer look. Después podrás comprar mucho más."
 UI_CREATOR_FACE,Cara
 UI_CREATOR_START,¡Empezar mi historia!
 UI_TUTORIAL_MAP_TITLE,Tu camino empieza en el mapa
@@ -231,7 +231,7 @@ UI_TUTORIAL_WORK_BODY,Cada trabajo usa energía y mejora tu fama. La energía se
 UI_TUTORIAL_STYLE_TITLE,Tu estilo cuenta
 UI_TUTORIAL_STYLE_BODY,Equipa ropa en el Armario y visita la Tienda para conseguir nuevos looks.
 UI_TUTORIAL_DONE,¡Lista para brillar!
-UI_YOUR_NAME,Su nombre
+UI_YOUR_NAME,Tu nombre
 UI_MAIN_MENU,Menú principal
 UI_SETTINGS,Ajustes
 UI_NAV_LIFE,Mi vida
@@ -307,10 +307,12 @@ UI_PET_NEW_BODY,%s ya es parte de la familia. Te dará +%d%% de fans en cada tra
 UI_PET_PLAYED,%s está feliz. +1 estrella
 UI_FEED_SUB,@%s  ·  %s seguidores
 UI_FEED_TREND,Moda de hoy: %s
-UI_FEED_TREND_HINT,Llevas %d puntos de ese estilo. Tu selfie daría %s fans.
+UI_FEED_TREND_HINT,Llevas %d puntos de ese estilo. Tu selfie atraerá poco a poco a %s fans.
 UI_FEED_SELFIE,Publicar selfie  (-%d energía)
 UI_FEED_EMPTY,Todavía no publicas nada. ¡Sube tu primera selfie!
-UI_FEED_POSTED,¡Publicada! +%s fans
+UI_FEED_POSTED,¡Publicada! Tus fans irán llegando poco a poco.
+UI_FEED_GROWING,Faltan %s fans por llegar. Nueva selfie en %s.
+UI_FEED_WAITING,Esperando a que lleguen los fans
 UI_FEED_NOW,ahora
 UI_FEED_AGO,hace %s
 UI_ROMANCE_MARRIED,Casados para siempre

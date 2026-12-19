@@ -14,12 +14,14 @@ extends Node
 
 signal changed      ## algo de la partida cambió (la interfaz se redibuja)
 signal tick         ## pasa un segundo (para relojes de energía)
+signal passive_fans_added(rank_before: int)
 signal got_something   ## ganaste algo (dinero, fans, estrellas o una prenda): Laura da un saltito
 
 var slot := 0                 ## espacio de partida abierto (0 = ninguno, en el menú)
 var save_path := ""            ## "" = no se guarda (todavía no se eligió partida)
 const COFFEE_ENERGY := 25
 const COFFEE_STARS := 1
+const SELFIE_POST_IN_PROGRESS := -2
 const DATE_BASE_AFFECTION := 12
 const DATE_AFFECTION_PER_STYLE := 2
 
@@ -49,6 +51,8 @@ var feed := Feed.new()
 
 var _save_queued := false
 var _loading := false
+var _quiet := false   ## premios que no hacen saltar a Laura (los fans que llegan de a poco)
+var _application_paused := false
 
 
 func _ready() -> void:
@@ -68,8 +72,16 @@ func _ready() -> void:
 	timer.timeout.connect(_on_tick)
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_APPLICATION_PAUSED:
+		_application_paused = true
+		save_game()
+	elif what == NOTIFICATION_APPLICATION_RESUMED:
+		_application_paused = false
+
+
 func _on_got_something() -> void:
-	if not _loading:
+	if not _loading and not _quiet:
 		got_something.emit()
 
 
@@ -90,6 +102,17 @@ func _new_game() -> void:
 
 func _on_tick() -> void:
 	energy.regen()
+	if slot != 0 and not _application_paused:
+		var rank_before := fame.rank
+		var growing := not feed.can_post_selfie()
+		var gained := feed.advance_fan_growth()
+		if gained > 0:
+			_quiet = true   # los fans van llegando de a poco: Laura no salta cada segundo
+			fame.add_rewards(0, gained)
+			_quiet = false
+			passive_fans_added.emit(rank_before)
+		if growing and feed.can_post_selfie():
+			got_something.emit()   # ya llegaron todos los fans de la selfie
 	tick.emit()
 
 
@@ -526,12 +549,16 @@ func selfie_fans() -> int:
 	return base * (100 + 20 * wardrobe.style_matches(Feed.trend_style())) / 100
 
 
-## Publica una selfie con el look de ahora. Devuelve los fans ganados (-1 = sin energía).
+## Publica una selfie con el look de ahora. Devuelve los fans que irán llegando.
 func post_selfie() -> int:
+	if not feed.can_post_selfie():
+		return SELFIE_POST_IN_PROGRESS
 	if not energy.spend(int(Db.feed.get("selfie_energy", 3))):
 		return -1
 	var gained := selfie_fans()
-	fame.add_rewards(0, gained)
+	var started := feed.start_fan_growth(gained)   # no va dentro de assert(): en el juego exportado se borraría
+	if not started:
+		push_warning("La selfie no pudo empezar a sumar fans.")
 	record_event("selfie", {"style": Feed.trend_style()})
 	return gained
 
