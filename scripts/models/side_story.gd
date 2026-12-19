@@ -6,6 +6,7 @@ extends Resource
 @export var title_key := ""
 @export var desc_key := ""
 @export var min_rank := 0
+@export var min_mission := ""   # misión de la historia desde la que se puede empezar ("" = cuando sea)
 @export var steps: Array[SideStep] = []
 @export var reward_money := 0
 @export var reward_fans := 0
@@ -19,6 +20,7 @@ static func from_dict(d: Dictionary) -> SideStory:
 	s.title_key = str(d["title"])
 	s.desc_key = str(d["desc"])
 	s.min_rank = int(d.get("min_rank", 0))
+	s.min_mission = str(d.get("min_mission", ""))
 	for st in d.get("steps", []):
 		s.steps.append(SideStep.from_dict(st))
 	var r: Dictionary = d.get("reward", {})

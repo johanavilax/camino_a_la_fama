@@ -3,6 +3,7 @@ extends StatePart
 ## Dinero, estrellas, fans y rango. Avisa cuando se sube de rango.
 
 signal rank_reached(rank: int)
+signal rewarded   ## ganaste dinero, fans o estrellas
 
 const RANK_UP_STARS := 3
 
@@ -31,6 +32,8 @@ func add_rewards(add_money: int, add_fans: int, add_stars: int = 0) -> int:
 		stars += RANK_UP_STARS
 		rank_reached.emit(rank)
 	changed.emit()
+	if add_money > 0 or add_fans > 0 or add_stars > 0:
+		rewarded.emit()
 	return gained
 
 

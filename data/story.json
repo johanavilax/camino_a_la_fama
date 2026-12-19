@@ -1033,20 +1033,22 @@
    "title": "MISSION_M37_TITLE",
    "desc": "MISSION_M37_DESC",
    "goal": {
-    "type": "affection_any",
-    "chars": [
-     "mateo",
-     "rafael"
-    ],
-    "value": 75
+    "type": "date",
+    "char": "johan",
+    "count": 1
    },
    "reward": {
-    "stars": 3
+    "stars": 3,
+    "fans": 15000
    },
    "start": [
     {
      "who": "SPEAKER_VALENTINA_ROUX",
      "text": "MISSION_M37_START_1"
+    },
+    {
+     "who": "CHAR_JOHAN_NAME",
+     "text": "MISSION_M37_START_2"
     }
    ],
    "end": [

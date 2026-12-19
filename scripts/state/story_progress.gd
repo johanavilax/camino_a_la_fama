@@ -22,6 +22,14 @@ func current() -> MissionData:
 	return Db.missions[mission_index] if mission_index < Db.missions.size() else null
 
 
+## Si la historia ya llegó a esta misión (la estás jugando o ya pasó). "" = siempre.
+func reached(mission_id: String) -> bool:
+	if mission_id == "":
+		return true
+	var i := Db.mission_index(mission_id)
+	return i < 0 or mission_index >= i
+
+
 func finished() -> bool:
 	return current() == null
 

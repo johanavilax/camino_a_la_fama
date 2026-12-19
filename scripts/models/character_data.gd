@@ -11,6 +11,7 @@ extends Resource
 @export var line_keys: Array[String] = []   # chicos: una frase por nivel de relación; elenco: una por momento del día
 @export var dateable := true
 @export var schedule := {}                   # "morning"/"afternoon"/"night" -> id de lugar
+@export var appears_at := ""                 # misión de la historia desde la que aparece ("" = desde el inicio)
 @export var look: Look
 
 
@@ -25,6 +26,7 @@ static func from_dict(d: Dictionary) -> CharacterData:
 		c.line_keys.append(str(k))
 	c.dateable = bool(d.get("dateable", true))
 	c.schedule = d.get("schedule", {})
+	c.appears_at = str(d.get("appears_at", ""))
 	c.look = Look.from_dict(d.get("look", {"male": true}))
 	return c
 

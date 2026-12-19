@@ -46,7 +46,8 @@
    "afternoon": "estudio",
    "night": "playa"
   },
-  "dateable": true
+  "dateable": true,
+  "appears_at": "m37"
  },
  {
   "id": "marco",

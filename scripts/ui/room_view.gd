@@ -32,6 +32,7 @@ static func create(home: HomeData, placed: Dictionary, placed_pos: Dictionary, l
 			v._put_movable(UI.texture(it.texture_path()), pos, slot)
 	if look:
 		var me := PersonArt.full(GameState.art_id(), look, ME_SPOT[2] * h * 200.0 / 440.0, ME_SPOT[2] * h)
+		me.add_to_group(Fx.PLAYER_GROUP)
 		me.position = Vector2(ME_SPOT[0] * w - me.custom_minimum_size.x / 2, ME_SPOT[1] * h - me.custom_minimum_size.y)
 		me.size = me.custom_minimum_size
 		v.add_child(me)
