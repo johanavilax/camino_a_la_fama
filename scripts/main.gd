@@ -108,15 +108,15 @@ func zoom_bg(name: String, t: float, high: bool) -> void:
 	_bg.texture = at
 
 
-## Usa una escena numerada si existe: <lugar>_1, _2, _3.
-## Sirve para que un lugar tenga ambientes distintos según la zona.
+## Usa una escena numerada si existe: <lugar>_1, _2, _3, y la muestra entera (ya es la vista de esa zona).
+## Si no hay, acerca una parte del fondo del lugar para que cada zona se vea distinta.
 func zoom_location_bg(base_name: String, scene: int, t: float, high: bool) -> void:
-	var name := base_name
 	if scene > 0:
 		var scene_name := "%s_%d" % [base_name, scene]
 		if ResourceLoader.exists("res://art/bg/%s.png" % scene_name):
-			name = scene_name
-	zoom_bg(name, t, high)
+			_set_bg(scene_name)
+			return
+	zoom_bg(base_name, t, high)
 
 
 # ---------- Marco ----------

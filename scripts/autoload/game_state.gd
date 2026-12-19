@@ -427,10 +427,18 @@ func complete_mission() -> MissionData:
 ## Quién está ahora en un lugar (según la hora del día).
 func people_at(location_id: String) -> Array[CharacterData]:
 	var out: Array[CharacterData] = []
-	for c in Db.characters_at(location_id, Clock.period()):
-		if has_appeared(c):
+	for c in Db.characters:
+		if character_location_id(c) == location_id and has_appeared(c):
 			out.append(c)
 	return out
+
+
+func character_location_id(c: CharacterData, period: String = Clock.period()) -> String:
+	var city_route: Dictionary = c.city_schedules.get(current_city, {})
+	if city_route.is_empty() or not story.reached(str(city_route.get("from_mission", ""))):
+		return c.location_at(period)
+	var route_schedule: Dictionary = city_route.get("schedule", {})
+	return str(route_schedule.get(period, c.location_at(period)))
 
 
 ## Si esta persona ya salió en la historia (algunos llegan a mitad, como Johan).
@@ -441,7 +449,7 @@ func has_appeared(c: CharacterData) -> bool:
 
 ## Dónde está ahora una persona.
 func whereabouts(c: CharacterData) -> LocationData:
-	return Db.location(c.location_at(Clock.period()))
+	return Db.location(character_location_id(c))
 
 
 func side_story_for(character_id: String) -> SideStory:

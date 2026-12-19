@@ -306,50 +306,58 @@
    "id": "pet_zeus",
    "art": "zeus",
    "price": 2500,
-   "bonus": 7
+   "bonus": 7,
+   "min_rank": 9
   },
   {
    "id": "pet_panelita",
    "art": "panelita",
    "price": 1200,
-   "bonus": 5
+   "bonus": 5,
+   "min_rank": 9
   },
   {
    "id": "pet_madrigal",
    "art": "madrigal",
    "price": 1800,
-   "bonus": 6
+   "bonus": 6,
+   "min_rank": 8
   },
   {
    "id": "pet_sara",
    "art": "sara",
    "price": 2200,
-   "bonus": 6
+   "bonus": 6,
+   "min_rank": 9
   },
   {
    "id": "pet_cat",
    "art": "cat",
    "price": 1500,
-   "bonus": 5
+   "bonus": 5,
+   "min_rank": 5
   },
   {
    "id": "pet_bunny",
    "art": "bunny",
    "price": 3000,
-   "bonus": 6
+   "bonus": 6,
+   "min_rank": 0
   },
   {
    "id": "pet_dog",
    "art": "dog",
    "price": 6000,
-   "bonus": 8
+   "bonus": 8,
+   "min_rank": 1
   },
   {
    "id": "pet_parrot",
    "art": "parrot",
    "price": 12,
    "currency": "stars",
-   "bonus": 10
+   "bonus": 10,
+   "min_rank": 2
   },
   {
    "id": "pet_pig",
@@ -568,7 +576,25 @@
   "engaged_stars": 5,
   "wedding_fans": 40000,
   "wedding_stars": 15,
-  "the_one": "johan"
+  "the_one": "johan",
+  "groom_suits": [
+   {
+    "art": "johan_boda_1",
+    "name": "SUIT_TUX"
+   },
+   {
+    "art": "johan_boda_2",
+    "name": "SUIT_NAVY"
+   },
+   {
+    "art": "johan_boda_3",
+    "name": "SUIT_GREY"
+   },
+   {
+    "art": "johan_boda_4",
+    "name": "SUIT_CREAM"
+   }
+  ]
  },
  "feed": {
   "selfie_energy": 3,

@@ -82,13 +82,23 @@ art/  fonts/  scenes/  tests/  tools/
   Prueba con capturas: `tests/armario_test.tscn`.
 - **Salón en la Laura por capas:** `Look.salon` dice qué se cambió; `LayeredFigure` pinta labios,
   sombra y rubor con las máscaras de `tools/make_face_masks.py` y tiñe el pelo (`_dye`). Prueba: `tests/salon_test.tscn`.
+- **Pelucas:** `tools/clear_wig_faces.py` borra el pelo de las pelucas que tapaba la cara.
+- **Tono de piel y cara:** cada cara de `config.json` → `faces` puede tener `art` = un cuerpo entero
+  (`base_piel_1..6`, hoja 12 de IA, acomodados a la base con `tools/fit_skin_sheet.py`). `FaceData`
+  lo pasa a `Look.body_art` y `LayeredFigure` lo dibuja en lugar de `base`; la ropa, los brazos y el
+  maquillaje usan las mismas máscaras porque el cuerpo cae en el mismo lugar. Prueba: `tests/faces_test.tscn`.
+- **Traje de Johan en la boda:** `life.json` → `romance.groom_suits` (dibujos `art/people/johan_boda_N`,
+  cortados con `tools/cut_people_sheet.py`); Citas pide elegirlo antes de la boda y se guarda en
+  `Relationships.groom_suit`. Prueba: `tests/boda_test.tscn`.
 - **Animaciones (solo código):** `DollView` respira, se balancea y, en la muñeca grande
   (`hair_moves`), mece el pelo por capas (`LayeredFigure.hair_sway`). `cheer()` = saltito al tocarla
   (`make_tappable()`) o al conseguir algo (`GameState.got_something`), con los brazos arriba: `LayeredFigure`
   corta los brazos con las máscaras de `tools/make_arm_masks.py` y los gira desde el hombro.
   `twirl()` = vuelta con estrellas al cambiar de ropa. Cuadros: `tests/anim_test.tscn`.
 - **Escenarios:** `art/bg/<lugar>.png` (1920 x 1080). Los 22 actuales salen de una hoja de IA,
-  agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`).
+  agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`). Cada lugar tiene además
+  `<lugar>_1..3`, una escena por zona, que se muestra entera; las de una hoja por ciudad
+  (`tools/scene_sheets/`, filas = lugares, columnas = zonas) se cortan con `tools/cut_zone_scenes.py`.
 - **Huecos de ropa** (`data/config.json` → `slots`, agrupados en `slot_groups` para las pestañas):
   Peinado · Ropa (parte de arriba, parte de abajo, vestidos, chaquetas) · Zapatos ·
   Accesorios (aretes, collares, lentes, sombreros, bolsos, pulseras, cinturones).

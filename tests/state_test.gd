@@ -14,7 +14,10 @@ func _ready() -> void:
 	_test_rank_up_refills_energy()
 	_test_rank_progression_balance()
 	_test_side_story()
+	_test_story_mission_changes()
+	_test_characters_follow_story()
 	_test_daily()
+	_test_pet_unlock_progression()
 	_test_home_and_pets()
 	_test_salon()
 	_test_feed_and_event()
@@ -26,6 +29,8 @@ func _ready() -> void:
 	_test_coffee_limit()
 	_test_met()
 	_test_salon_marks()
+	_test_groom_suit()
+	_test_face_bodies()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -141,6 +146,32 @@ func _test_wardrobe_layer_art() -> void:
 				"existe la capa %s para %s" % [layer_name, item.id])
 
 
+func _test_groom_suit() -> void:
+	var r := GameState.relationships
+	var before := {}
+	r.save_into(before)
+	r.groom_suit = "johan_boda_3"
+	var d := {}
+	r.save_into(d)
+	r.reset()
+	check(r.groom_suit == "", "reiniciar borra el traje de la boda")
+	r.load_from(d)
+	check(r.groom_suit == "johan_boda_3", "se guarda el traje que eligió para la boda")
+	for suit in Db.romance.get("groom_suits", []):
+		check(PersonArt.has_art(str(suit["art"])), "hay dibujo del traje " + str(suit["art"]))
+	r.reset()
+	r.load_from(before)
+
+
+func _test_face_bodies() -> void:
+	for f in Db.faces:
+		var l := Look.new()
+		f.apply_to(l)
+		check(l.body_art == f.art, "la cara %s pone su cuerpo en el Look" % f.id)
+		if f.art != "":
+			check(FileAccess.file_exists("res://art/doll/front/%s.png" % f.art), "existe el cuerpo " + f.art)
+
+
 func _test_salon_marks() -> void:
 	var l := GameState.look({}, {"lips": "#ff6fa8", "hair": "#e2c27a"})
 	check(l.salon.has("lips") and l.salon.has("hair") and not l.salon.has("blush"),
@@ -226,6 +257,98 @@ func _test_side_story() -> void:
 	Clock.forced_period = ""
 
 
+func _test_story_mission_changes() -> void:
+	var saved_mission_index := GameState.story.mission_index
+	var saved_story_count := GameState.story.count
+	var saved_rank := GameState.fame.rank
+	var saved_affection := GameState.relationships.affection.duplicate(true)
+	GameState.fame.rank = maxi(saved_rank, 8)
+
+	var m43: MissionData = Db.missions[Db.mission_index("m43")]
+	var m52: MissionData = Db.missions[Db.mission_index("m52")]
+	var m54: MissionData = Db.missions[Db.mission_index("m54")]
+	var m58: MissionData = Db.missions[Db.mission_index("m58")]
+	var m67: MissionData = Db.missions[Db.mission_index("m67")]
+	var ethan_story := Db.side_story("ethan_friend")
+	var julien_story := Db.side_story("julien_work")
+	var luca_story := Db.side_story("luca_friend")
+
+	check(m43.matches_event("side_story", {"story": "ethan_friend"}), "la amistad con Ethan avanza m43")
+	check(not m43.matches_event("side_story", {"story": "stadium"}), "m43 solo cuenta su historia de amistad")
+	check(m52.goal_type() == "job" and m52.matches_event("job", {"job": "estadio_himno"}),
+		"m52 cuenta el trabajo con Dante")
+	check(not m52.matches_event("date", {"char": "dante"}), "m52 ya no pide citas con Dante")
+	check(m58.matches_event("side_story", {"story": "julien_work"}), "la colaboración con Julien avanza m58")
+	check(m67.matches_event("side_story", {"story": "luca_friend"}), "la amistad con Luca avanza m67")
+
+	GameState.story.mission_index = Db.mission_index("m42")
+	check(GameState.sides.status(ethan_story, GameState.fame.rank) == SideStories.Status.LOCKED,
+		"la historia de amistad de Ethan espera a m43")
+	GameState.story.mission_index = Db.mission_index("m43")
+	check(GameState.side_story_for("ethan") == ethan_story,
+		"la historia de misión de Ethan tiene prioridad sobre otras historias")
+	GameState.story.count = 0
+	GameState.story.record("side_story", {"story": "stadium"})
+	check(GameState.story.count == 0, "una historia distinta no avanza m43")
+	GameState.story.record("side_story", {"story": "ethan_friend"})
+	check(GameState.mission_done(), "terminar la historia de Ethan completa m43")
+	GameState.story.mission_index = Db.mission_index("m58")
+	check(GameState.side_story_for("julien") == julien_story,
+		"la colaboración de Julien se ofrece durante m58")
+	GameState.story.mission_index = Db.mission_index("m66")
+	check(GameState.sides.status(luca_story, GameState.fame.rank) == SideStories.Status.LOCKED,
+		"la amistad de Luca espera a m67")
+	GameState.story.mission_index = Db.mission_index("m67")
+	check(GameState.side_story_for("luca") == luca_story, "la historia de amistad de Luca se ofrece en m67")
+
+	GameState.relationships.affection["ethan"] = 100
+	GameState.relationships.affection["dante"] = 100
+	GameState.relationships.affection["johan"] = 30
+	check(GameState.mission_progress(m54) == [30, 60], "los celos de m54 solo progresan con el afecto de Johan")
+
+	GameState.story.mission_index = saved_mission_index
+	GameState.story.count = saved_story_count
+	GameState.fame.rank = saved_rank
+	GameState.relationships.affection = saved_affection
+
+
+func _test_characters_follow_story() -> void:
+	var saved_mission_index := GameState.story.mission_index
+	var saved_city := GameState.current_city
+	var saved_period := Clock.forced_period
+	var johan := Db.character("johan")
+	var mafe := Db.character("mafe")
+	Clock.forced_period = "morning"
+
+	GameState.current_city = "esmeralda"
+	GameState.story.mission_index = Db.mission_index("m36")
+	check(GameState.whereabouts(johan).id == "cafe", "Johan no se adelanta a su llegada en la historia")
+	GameState.story.mission_index = Db.mission_index("m37")
+	check(GameState.whereabouts(johan).id == "yate", "Johan sigue a Laura a Costa Esmeralda")
+	check(GameState.people_at("yate").has(johan), "Johan aparece en el lugar asignado de Costa Esmeralda")
+
+	GameState.current_city = "aurora"
+	GameState.story.mission_index = Db.mission_index("m40")
+	check(GameState.people_at("rooftop").has(johan) == false, "Johan no se adelanta a Ciudad Aurora")
+	GameState.story.mission_index = Db.mission_index("m41")
+	check(GameState.whereabouts(johan).id == "rooftop", "Johan acompaña a Laura en Ciudad Aurora")
+	check(GameState.whereabouts(mafe).id == "plaza", "Mafe se suma al llegar a Ciudad Aurora")
+	check(GameState.people_at("plaza").has(mafe), "Mafe aparece en su ubicación de Ciudad Aurora")
+
+	GameState.current_city = "lumiere"
+	GameState.story.mission_index = Db.mission_index("m55")
+	check(GameState.people_at("bistro").has(johan) == false, "Johan no se adelanta a Isla Lumière")
+	GameState.story.mission_index = Db.mission_index("m56")
+	check(GameState.whereabouts(johan).id == "bistro", "Johan sigue a Laura a Isla Lumière")
+	check(GameState.whereabouts(mafe).id == "bistro", "Mafe acompaña a Laura a Isla Lumière")
+	check(GameState.people_at("bistro").has(johan) and GameState.people_at("bistro").has(mafe),
+		"Johan y Mafe están disponibles en Lumière")
+
+	GameState.story.mission_index = saved_mission_index
+	GameState.current_city = saved_city
+	Clock.forced_period = saved_period
+
+
 func _test_daily() -> void:
 	var d := Daily.new()
 	d.reset()
@@ -284,11 +407,42 @@ func _test_home_and_pets() -> void:
 	check(GameState.buy_home("home_penthouse") == GameState.BuyResult.OK and GameState.home.current == "home_loft", "el penthouse pide más rango")
 	var job: JobData = Db.jobs[0]
 	var fans_before := GameState.fans_with_bonus(job)
-	check(GameState.adopt_pet("pet_cat") == GameState.BuyResult.OK, "adoptar gatita")
+	check(GameState.adopt_pet("pet_bunny") == GameState.BuyResult.OK, "adoptar coneja")
 	check(GameState.fans_with_bonus(job) > fans_before or job.fans < 20, "la mascota da más fans")
 	var stars := GameState.fame.stars
 	check(GameState.play_with_pet() and GameState.fame.stars == stars + 1, "jugar con la mascota da una estrella")
 	check(not GameState.play_with_pet(), "jugar otra vez tiene que esperar")
+
+
+func _test_pet_unlock_progression() -> void:
+	var saved_rank := GameState.fame.rank
+	GameState.fame.rank = 0
+	check(GameState._can_buy(Db.pet("pet_bunny")) and not GameState._can_buy(Db.pet("pet_dog")),
+		"la conejita inicia y el pomerania espera al rango Local")
+	GameState.fame.rank = 1
+	check(GameState._can_buy(Db.pet("pet_dog")) and not GameState._can_buy(Db.pet("pet_parrot")),
+		"el pomerania abre en Local y el loro en Promesa")
+	GameState.fame.rank = 2
+	check(GameState._can_buy(Db.pet("pet_parrot")) and not GameState._can_buy(Db.pet("pet_pig")),
+		"el loro abre en Promesa y la cerdita en Famosa")
+	GameState.fame.rank = 3
+	check(GameState._can_buy(Db.pet("pet_pig")) and not GameState._can_buy(Db.pet("pet_cat")),
+		"la cerdita abre en Famosa y Gatita Nube espera a Celebridad")
+	GameState.fame.rank = 5
+	check(GameState._can_buy(Db.pet("pet_cat")) and not GameState._can_buy(Db.pet("pet_panelita")),
+		"Gatita Nube abre en Celebridad y Panelita espera a Mito")
+	GameState.fame.rank = 8
+	check(GameState._can_buy(Db.pet("pet_madrigal"))
+		and not GameState._can_buy(Db.pet("pet_panelita"))
+		and not GameState._can_buy(Db.pet("pet_sara"))
+		and not GameState._can_buy(Db.pet("pet_zeus")),
+		"Madrigal abre en Leyenda mientras Panelita, Sara y Zeus esperan a Mito")
+	GameState.fame.rank = 9
+	check(GameState._can_buy(Db.pet("pet_panelita"))
+		and GameState._can_buy(Db.pet("pet_sara"))
+		and GameState._can_buy(Db.pet("pet_zeus")),
+		"Panelita, Sara y Zeus abren en Mito")
+	GameState.fame.rank = saved_rank
 
 
 func _test_salon() -> void:

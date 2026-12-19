@@ -29,7 +29,7 @@ VARIANTS = {
     "vestido_ajustado_blanco": ("vestido_ajustado_fucsia", "#f6f4f8", "hue"),
     "mini_dorada": ("mini_lentejuelas", "#e7b84a", "hue"),
     "camiseta_neon": ("camiseta_estrella", "#c6ff3d", "light"),
-    "blusa_negra": ("top_blusa_seda", "#2b2530", "hue"),
+    "clutch_negro": ("clutch_dorado", "#2b2530", "hue"),
     "vestido_plateado": ("vestido_ajustado_fucsia", "#c9c6d6", "hue"),
     "vestido_tropical_naranja": ("vestido_playa_flores", "#ff8a3d", "hue"),
     "vestido_gala_verde": ("vestido_rojo", "#1f9d6b", "hue", 0.035),

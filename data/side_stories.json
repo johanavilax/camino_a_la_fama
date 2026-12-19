@@ -1168,5 +1168,82 @@
    }
   ],
   "min_mission": "m37"
+ },
+ {
+  "id": "ethan_friend",
+  "title": "SIDE_ETHAN_FRIEND_TITLE",
+  "desc": "SIDE_ETHAN_FRIEND_DESC",
+  "min_rank": 0,
+  "min_mission": "m43",
+  "reward": {
+   "money": 3000,
+   "fans": 5000
+  },
+  "steps": [
+   {
+    "who": "ethan",
+    "lines": [
+     {
+      "who": "CHAR_ETHAN_NAME",
+      "text": "SIDE_ETHAN_FRIEND_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_ETHAN_FRIEND_1_2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "julien_work",
+  "title": "SIDE_JULIEN_WORK_TITLE",
+  "desc": "SIDE_JULIEN_WORK_DESC",
+  "min_rank": 7,
+  "min_mission": "m58",
+  "reward": {
+   "money": 8000,
+   "fans": 12000
+  },
+  "steps": [
+   {
+    "who": "julien",
+    "lines": [
+     {
+      "who": "CHAR_JULIEN_NAME",
+      "text": "SIDE_JULIEN_WORK_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_JULIEN_WORK_1_2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "luca_friend",
+  "title": "SIDE_LUCA_FRIEND_TITLE",
+  "desc": "SIDE_LUCA_FRIEND_DESC",
+  "min_rank": 7,
+  "min_mission": "m67",
+  "reward": {
+   "fans": 20000
+  },
+  "steps": [
+   {
+    "who": "luca",
+    "lines": [
+     {
+      "who": "CHAR_LUCA_NAME",
+      "text": "SIDE_LUCA_FRIEND_1_1"
+     },
+     {
+      "who": "{name}",
+      "text": "SIDE_LUCA_FRIEND_1_2"
+     }
+    ]
+   }
+  ]
  }
 ]

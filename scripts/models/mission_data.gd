@@ -46,7 +46,7 @@ func goal_type() -> String:
 func matches_event(kind: String, info: Dictionary) -> bool:
 	if goal_type() != kind:
 		return false
-	for key in ["location", "job", "char", "style", "city"]:
+	for key in ["location", "job", "char", "style", "city", "story"]:
 		if goal.has(key) and str(goal[key]) != str(info.get(key, "")):
 			return false
 	return true

@@ -856,7 +856,8 @@
   "currency": "money",
   "garment": {
    "shape": "necklace",
-   "color": "#e8f6ff"
+   "color": "#e8f6ff",
+   "art": "collar_diamantes"
   }
  },
  {
@@ -1505,7 +1506,8 @@
   "currency": "money",
   "garment": {
    "shape": "studs",
-   "color": "#ff6fa8"
+   "color": "#ff6fa8",
+   "art": "aretes_rosa"
   }
  },
  {
@@ -1699,7 +1701,8 @@
   "currency": "money",
   "garment": {
    "shape": "clutch",
-   "color": "#1f1a24"
+   "color": "#1f1a24",
+   "art": "clutch_negro"
   }
  },
  {
@@ -1763,7 +1766,8 @@
   "currency": "money",
   "garment": {
    "shape": "bangles",
-   "color": "#ff8a3d"
+   "color": "#ff8a3d",
+   "art": "pulsera_cuentas"
   }
  },
  {
@@ -1801,7 +1805,8 @@
   "currency": "money",
   "garment": {
    "shape": "watch",
-   "color": "#25202e"
+   "color": "#ff5ca8",
+   "art": "reloj_deportivo"
   }
  },
  {
@@ -2013,7 +2018,8 @@
   "currency": "money",
   "garment": {
    "shape": "clutch",
-   "color": "#e8b84a"
+   "color": "#e8b84a",
+   "art": "clutch_dorado"
   }
  },
  {
