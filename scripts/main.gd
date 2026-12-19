@@ -9,6 +9,7 @@ var story: StoryDirector
 var current: Screen
 
 var _bg: TextureRect
+var _safe_content: Control
 var _scroll: ScrollContainer
 var _holder: MarginContainer
 var _top: TopBar
@@ -21,7 +22,10 @@ var location_zones := {}
 func _ready() -> void:
 	theme = UI.theme()
 	_build_layout()
+	get_viewport().size_changed.connect(_apply_safe_area)
+	_apply_safe_area()
 	story = StoryDirector.new(self)
+	GameState.passive_fans_added.connect(_on_passive_fans_added)
 	GameState.energy.filled.connect(_on_energy_full)
 	go(TitleScreen.new())
 
@@ -140,10 +144,14 @@ func _build_layout() -> void:
 	shade.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	add_child(shade)
 
+	_safe_content = Control.new()
+	_safe_content.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(_safe_content)
+
 	var root := VBoxContainer.new()
 	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.add_theme_constant_override("separation", 0)
-	add_child(root)
+	_safe_content.add_child(root)
 	_top = TopBar.new()
 	root.add_child(_top)
 
@@ -158,16 +166,43 @@ func _build_layout() -> void:
 	_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	_scroll.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	_scroll.scroll_deadzone = 20
+	_scroll.follow_focus = true
 	body.add_child(_scroll)
 	_holder = MarginContainer.new()
 	_holder.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_holder.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	_holder.mouse_filter = Control.MOUSE_FILTER_PASS
 	for side in ["left", "right", "top", "bottom"]:
 		_holder.add_theme_constant_override("margin_" + side, 30)
 	_scroll.add_child(_holder)
 
 	overlays = OverlayLayer.new()
-	add_child(overlays)
+	_safe_content.add_child(overlays)
+
+
+func _apply_safe_area() -> void:
+	if not OS.has_feature("mobile"):
+		_safe_content.offset_left = 0
+		_safe_content.offset_top = 0
+		_safe_content.offset_right = 0
+		_safe_content.offset_bottom = 0
+		return
+
+	var screen_size := DisplayServer.screen_get_size()
+	var safe_area := DisplayServer.get_display_safe_area()
+	if screen_size.x <= 0 or screen_size.y <= 0 or safe_area.size.x <= 0 or safe_area.size.y <= 0:
+		push_warning("No se pudo determinar el área segura de la pantalla.")
+		return
+
+	var viewport_size := get_viewport_rect().size
+	var scale_x := viewport_size.x / screen_size.x
+	var scale_y := viewport_size.y / screen_size.y
+	var safe_end := safe_area.end
+	_safe_content.offset_left = ceilf(maxf(safe_area.position.x, 0) * scale_x)
+	_safe_content.offset_top = ceilf(maxf(safe_area.position.y, 0) * scale_y)
+	_safe_content.offset_right = -ceilf(maxf(screen_size.x - safe_end.x, 0) * scale_x)
+	_safe_content.offset_bottom = -ceilf(maxf(screen_size.y - safe_end.y, 0) * scale_y)
 
 
 func _build_nav() -> Control:
@@ -212,6 +247,11 @@ func _on_energy_full() -> void:
 		_energy_notice_pending = true
 		return
 	overlays.toast(UI.t("UI_ENERGY_FULL"))
+
+
+func _on_passive_fans_added(rank_before: int) -> void:
+	story.ranks_gained(rank_before)
+	story.check_missions()
 
 
 func _show_pending_energy_notice() -> void:

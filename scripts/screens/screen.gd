@@ -5,13 +5,17 @@ extends VBoxContainer
 ##  - dibuja todo en build() (se vuelve a llamar con rebuild() cuando algo cambia),
 ##  - dice qué fondo usar con background().
 
+const SCROLL_GESTURE_CAPTURE_GROUP := "scroll_gesture_capture"
+
 var app: App
+var header_subtitle_label: Label
 
 
 func _init() -> void:
 	add_theme_constant_override("separation", 22)
 	size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	size_flags_vertical = Control.SIZE_EXPAND_FILL
+	mouse_filter = Control.MOUSE_FILTER_PASS
 
 
 ## Pantalla completa, sin la barra de arriba ni el menú (inicio, partidas, crear personaje).
@@ -39,11 +43,23 @@ func rebuild() -> void:
 		remove_child(c)
 		c.queue_free()
 	build()
+	_allow_scroll_passthrough(self)
+
+
+func _allow_scroll_passthrough(control: Control) -> void:
+	if control.is_in_group(SCROLL_GESTURE_CAPTURE_GROUP):
+		return
+	if control.mouse_filter == Control.MOUSE_FILTER_STOP:
+		control.mouse_filter = Control.MOUSE_FILTER_PASS
+	for child in control.get_children():
+		if child is Control:
+			_allow_scroll_passthrough(child)
 
 
 # ---------- Ayudas comunes ----------
 
 func header(title: String, subtitle: String = "", back: Callable = Callable()) -> HBoxContainer:
+	header_subtitle_label = null
 	var row := UI.hbox(self, 24)
 	if back.is_valid():
 		var b := UI.button(UI.t("UI_BACK"), back, 80)
@@ -67,10 +83,10 @@ func header(title: String, subtitle: String = "", back: Callable = Callable()) -
 	title_box.add_child(Sparkles.create(6, 28, title.hash()))
 	row.add_child(title_box)
 	if subtitle != "":
-		var st := UI.label(subtitle, 28, Color.WHITE)
-		st.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
-		st.add_theme_constant_override("shadow_offset_y", 2)
-		add_child(st)
+		header_subtitle_label = UI.label(subtitle, 28, Color.WHITE)
+		header_subtitle_label.add_theme_color_override("font_shadow_color", Color(0, 0, 0, 0.7))
+		header_subtitle_label.add_theme_constant_override("shadow_offset_y", 2)
+		add_child(header_subtitle_label)
 	return row
 
 

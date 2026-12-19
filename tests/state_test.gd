@@ -23,6 +23,7 @@ func _ready() -> void:
 	_test_minigames()
 	_test_location_scenes()
 	_test_wardrobe_layer_art()
+	_test_coffee_limit()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -195,6 +196,27 @@ func _test_daily() -> void:
 	check(GameState.fame.stars == stars + int(r.get("stars", 0)), "suma las estrellas del regalo")
 
 
+func _test_coffee_limit() -> void:
+	GameState.set_player_name("Cafetera")
+	GameState.last_coffee_day = -1
+	GameState.fame.stars = 100
+	GameState.energy.current = 0
+	check(GameState.drink_coffee() and not GameState.drink_coffee(), "solo un café helado por día")
+	Clock.offset = Clock.DAY
+	check(GameState.drink_coffee(), "el café vuelve al día siguiente")
+	Clock.offset = 0
+	GameState.set_player_name("testing")
+	GameState.fame.stars = 0
+	GameState.energy.current = 0
+	check(GameState.drink_coffee() and GameState.drink_coffee(), "testing tiene cafés ilimitados")
+	GameState.reset_game()
+	GameState.relationships.partner = "johan"
+	GameState.relationships.stage = Relationships.Stage.DATING
+	GameState.home.add_home("home_loft")
+	GameState.home.move_to("home_loft")
+	GameState.pets.adopt("pet_cat")
+
+
 func _test_home_and_pets() -> void:
 	GameState.fame.money = 100000
 	GameState.fame.stars = 100
@@ -238,9 +260,43 @@ func _test_feed_and_event() -> void:
 	check(e != null, "hay evento esta semana")
 	var posts := GameState.feed.posts.size()
 	GameState.energy.refill()
-	check(GameState.post_selfie() > 0, "publicar selfie da fans")
+	var saved_slot := GameState.slot
+	GameState.slot = 1
+	var feed_screen := FeedScreen.new()
+	feed_screen.theme = UI.theme()
+	add_child(feed_screen)
+	feed_screen.rebuild()
+	var fans_before := GameState.fame.fans
+	var gained := GameState.post_selfie()
+	check(gained > 0, "publicar selfie atrae fans")
+	check(GameState.fame.fans == fans_before and GameState.feed.pending_fans_remaining() == gained,
+		"los fans de la selfie llegan poco a poco")
+	feed_screen.rebuild()
+	check(feed_screen._selfie_button.disabled and feed_screen._growth_label.visible,
+		"Redes bloquea otra selfie y muestra el progreso")
+	var energy_after_post := GameState.energy.current
+	check(GameState.post_selfie() == GameState.SELFIE_POST_IN_PROGRESS, "no se publica otra selfie mientras llegan fans")
+	check(GameState.energy.current == energy_after_post, "la selfie bloqueada no consume energía")
 	check(GameState.feed.posts.size() == posts + 1 and GameState.feed.posts[0]["kind"] == "selfie", "la selfie sale en redes")
 	check(not GameState.feed.posts[0]["comments"].is_empty(), "la publicación tiene comentarios")
+	var saved_feed := {}
+	GameState.feed.save_into(saved_feed)
+	var restored_feed := Feed.new()
+	restored_feed.load_from(saved_feed)
+	check(restored_feed.pending_fans_remaining() == gained, "el progreso de fans se guarda")
+	GameState._notification(NOTIFICATION_APPLICATION_PAUSED)
+	GameState._on_tick()
+	check(GameState.fame.fans == fans_before and GameState.feed.pending_fans_remaining() == gained,
+		"los fans se pausan al cerrar la app")
+	GameState._notification(NOTIFICATION_APPLICATION_RESUMED)
+	for i in Feed.FAN_GROWTH_SECONDS:
+		GameState._on_tick()
+	check(GameState.fame.fans == fans_before + gained and GameState.feed.can_post_selfie(),
+		"la publicación entrega todos los fans al completar cinco minutos")
+	check(not feed_screen._selfie_button.disabled and feed_screen._followers_label.text.contains(UI.num(GameState.fame.fans)),
+		"Redes actualiza los seguidores y permite otra selfie al terminar")
+	feed_screen.queue_free()
+	GameState.slot = saved_slot
 	for i in e.target():
 		GameState.record_event(e.goal)
 	check(GameState.events.value() == e.target(), "el evento cuenta su meta")

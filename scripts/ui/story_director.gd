@@ -72,6 +72,8 @@ func no_energy() -> void:
 func _drink_coffee() -> void:
 	if GameState.drink_coffee():
 		app.overlays.toast(UI.t("UI_PLUS_ENERGY") % GameState.COFFEE_ENERGY)
+	elif GameState.last_coffee_day == Clock.day() and GameState.player_name.to_lower() != "testing":
+		app.overlays.toast(UI.t("UI_COFFEE_LIMIT"))
 	else:
 		app.overlays.toast(UI.t("UI_NO_STARS_COFFEE"))
 
