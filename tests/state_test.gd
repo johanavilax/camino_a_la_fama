@@ -15,6 +15,7 @@ func _ready() -> void:
 	_test_rank_progression_balance()
 	_test_side_story()
 	_test_daily()
+	_test_pet_unlock_progression()
 	_test_home_and_pets()
 	_test_salon()
 	_test_feed_and_event()
@@ -284,11 +285,42 @@ func _test_home_and_pets() -> void:
 	check(GameState.buy_home("home_penthouse") == GameState.BuyResult.OK and GameState.home.current == "home_loft", "el penthouse pide más rango")
 	var job: JobData = Db.jobs[0]
 	var fans_before := GameState.fans_with_bonus(job)
-	check(GameState.adopt_pet("pet_cat") == GameState.BuyResult.OK, "adoptar gatita")
+	check(GameState.adopt_pet("pet_bunny") == GameState.BuyResult.OK, "adoptar coneja")
 	check(GameState.fans_with_bonus(job) > fans_before or job.fans < 20, "la mascota da más fans")
 	var stars := GameState.fame.stars
 	check(GameState.play_with_pet() and GameState.fame.stars == stars + 1, "jugar con la mascota da una estrella")
 	check(not GameState.play_with_pet(), "jugar otra vez tiene que esperar")
+
+
+func _test_pet_unlock_progression() -> void:
+	var saved_rank := GameState.fame.rank
+	GameState.fame.rank = 0
+	check(GameState._can_buy(Db.pet("pet_bunny")) and not GameState._can_buy(Db.pet("pet_dog")),
+		"la conejita inicia y el pomerania espera al rango Local")
+	GameState.fame.rank = 1
+	check(GameState._can_buy(Db.pet("pet_dog")) and not GameState._can_buy(Db.pet("pet_parrot")),
+		"el pomerania abre en Local y el loro en Promesa")
+	GameState.fame.rank = 2
+	check(GameState._can_buy(Db.pet("pet_parrot")) and not GameState._can_buy(Db.pet("pet_pig")),
+		"el loro abre en Promesa y la cerdita en Famosa")
+	GameState.fame.rank = 3
+	check(GameState._can_buy(Db.pet("pet_pig")) and not GameState._can_buy(Db.pet("pet_cat")),
+		"la cerdita abre en Famosa y Gatita Nube espera a Celebridad")
+	GameState.fame.rank = 5
+	check(GameState._can_buy(Db.pet("pet_cat")) and not GameState._can_buy(Db.pet("pet_panelita")),
+		"Gatita Nube abre en Celebridad y Panelita espera a Mito")
+	GameState.fame.rank = 8
+	check(GameState._can_buy(Db.pet("pet_madrigal"))
+		and not GameState._can_buy(Db.pet("pet_panelita"))
+		and not GameState._can_buy(Db.pet("pet_sara"))
+		and not GameState._can_buy(Db.pet("pet_zeus")),
+		"Madrigal abre en Leyenda mientras Panelita, Sara y Zeus esperan a Mito")
+	GameState.fame.rank = 9
+	check(GameState._can_buy(Db.pet("pet_panelita"))
+		and GameState._can_buy(Db.pet("pet_sara"))
+		and GameState._can_buy(Db.pet("pet_zeus")),
+		"Panelita, Sara y Zeus abren en Mito")
+	GameState.fame.rank = saved_rank
 
 
 func _test_salon() -> void:

@@ -29,7 +29,8 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
    una vuelta al cambiar de ropa; para parpadear falta una capa de ojos cerrados por cara). Ajustar reglas
    de los elementos visuales (pendiente de Johan).
 9. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
-10. **Detalles de mascotas**: el conejo tiene un borde oscuro y el loro una rama suelta.
+10. **Detalles de mascotas**: desbloqueo por rangos ya implementado; el conejo tiene un borde oscuro
+    y el loro una rama suelta.
 11. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).
 
 ## Por confirmar con Johan
