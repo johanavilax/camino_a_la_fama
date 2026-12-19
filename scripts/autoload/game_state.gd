@@ -51,6 +51,7 @@ var feed := Feed.new()
 
 var _save_queued := false
 var _loading := false
+var _quiet := false   ## premios que no hacen saltar a Laura (los fans que llegan de a poco)
 var _application_paused := false
 
 
@@ -80,7 +81,7 @@ func _notification(what: int) -> void:
 
 
 func _on_got_something() -> void:
-	if not _loading:
+	if not _loading and not _quiet:
 		got_something.emit()
 
 
@@ -103,10 +104,15 @@ func _on_tick() -> void:
 	energy.regen()
 	if slot != 0 and not _application_paused:
 		var rank_before := fame.rank
+		var growing := not feed.can_post_selfie()
 		var gained := feed.advance_fan_growth()
 		if gained > 0:
+			_quiet = true   # los fans van llegando de a poco: Laura no salta cada segundo
 			fame.add_rewards(0, gained)
+			_quiet = false
 			passive_fans_added.emit(rank_before)
+		if growing and feed.can_post_selfie():
+			got_something.emit()   # ya llegaron todos los fans de la selfie
 	tick.emit()
 
 
@@ -550,7 +556,9 @@ func post_selfie() -> int:
 	if not energy.spend(int(Db.feed.get("selfie_energy", 3))):
 		return -1
 	var gained := selfie_fans()
-	assert(feed.start_fan_growth(gained))
+	var started := feed.start_fan_growth(gained)   # no va dentro de assert(): en el juego exportado se borraría
+	if not started:
+		push_warning("La selfie no pudo empezar a sumar fans.")
 	record_event("selfie", {"style": Feed.trend_style()})
 	return gained
 
