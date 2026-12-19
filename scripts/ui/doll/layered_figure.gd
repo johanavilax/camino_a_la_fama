@@ -24,6 +24,8 @@ const HAT_LIFT := 120.0
 ## Punto de la cabeza (en la imagen de capas) desde donde se mece el pelo: arriba queda quieto
 ## y las puntas se mueven.
 const HAIR_PIVOT := Vector2(230, 60)
+## Lo que se ve en modo retrato (en px de la capa): la cabeza y los hombros.
+const PORTRAIT_VIEW := Rect2(120, 10, 220, 250)
 
 ## Brazos que se levantan (al celebrar): se cortan de estas capas con las máscaras de
 ## tools/make_arm_masks.py y se giran desde el hombro. El resto (falda, pantalón, pelo...) no se mueve.
@@ -34,6 +36,9 @@ const ARM_UP := 2.35  ## radianes con los brazos arriba del todo (unos 135°)
 static var _cache := {}   # ruta -> Texture2D
 static var _split_cache := {}   # ruta -> [cuerpo, brazo izq, brazo der] (Texture2D)
 static var _masks: Array[Image] = []
+static var _dyed := {}   # "ruta|#color" -> Texture2D (pelo teñido en el salón)
+## Maquillaje del salón sobre la cara (máscaras de tools/make_face_masks.py) y cuánto se nota.
+const MAKEUP := {"shadow": ["sombra", 0.7], "blush": ["rubor", 0.45], "lips": ["labios", 1.0]}
 
 var hair_sway := 0.0   ## inclinación de las puntas del pelo (la pone DollView cada cuadro)
 var arm_raise := 0.0   ## 0 = brazos abajo, 1 = arriba (la pone DollView al celebrar)
@@ -67,11 +72,16 @@ func paint() -> void:
 	layers.append_array(_accessories(ACC_UNDER_HAIR, folder))
 	layers.append(hair + "_adelante")
 	layers.append_array(_accessories(ACC_OVER_HAIR, folder))
-	canvas.draw_set_transform(_origin, 0.0, Vector2(_s, _s))
 	var k := FIGURE_H / LAYER_FIGURE_H
 	var rect := Rect2(FEET - Vector2(LAYER_CENTER_X, LAYER_FEET_Y) * k, LAYER_SIZE * k)
-	var hat := look.garment("hat")
 	var base := Transform2D(0.0, Vector2(_s, _s), 0.0, _origin)
+	if _portrait:   # retrato: la cabeza y los hombros llenan el cuadro
+		k = 1.0
+		rect = Rect2(Vector2.ZERO, LAYER_SIZE)
+		var ps := minf(_area.x / PORTRAIT_VIEW.size.x, _area.y / PORTRAIT_VIEW.size.y)
+		base = Transform2D(0.0, Vector2(ps, ps), 0.0, _area / 2.0 - PORTRAIT_VIEW.get_center() * ps)
+	canvas.draw_set_transform_matrix(base)
+	var hat := look.garment("hat")
 	var swayed := base * _hair_transform(rect.position + HAIR_PIVOT * k)
 	var arms: Array[String] = []
 	if arm_raise > 0.001:
@@ -86,9 +96,52 @@ func paint() -> void:
 		if name == "base" and not arms.is_empty():
 			_draw_arms(base, rect, k, arms, folder)   # bajo el cuerpo: el hombro queda tapado
 		var is_hair := name == hair + "_atras" or name == hair + "_adelante"
+		if is_hair and look.salon.has("hair"):
+			tex = _dye(folder + name + ".png", tex, look.garment("hair").color)
 		canvas.draw_set_transform_matrix(swayed if is_hair else base)
 		canvas.draw_texture_rect(tex, r, false)
+		if name == "base":
+			_makeup(rect)
 	canvas.draw_set_transform_matrix(base)
+
+
+## Labios, sombra y rubor del salón, pintados sobre la cara de la base.
+func _makeup(rect: Rect2) -> void:
+	var colors := {"lips": look.lips, "shadow": look.shadow, "blush": look.blush}
+	for kind in MAKEUP:
+		if look.salon.has(kind):
+			var c: Color = colors[kind]
+			c.a = MAKEUP[kind][1]
+			canvas.draw_texture_rect(_texture("res://art/doll/front/mascaras/%s.png" % MAKEUP[kind][0]), rect, false, c)
+
+
+## Tiñe una capa de pelo: guarda las luces y sombras del dibujo y cambia el color (una vez por color).
+static func _dye(path: String, tex: Texture2D, color: Color) -> Texture2D:
+	var key := path + "|" + color.to_html(false)
+	if _dyed.has(key):
+		return _dyed[key]
+	var img := tex.get_image()
+	img.convert(Image.FORMAT_RGBA8)
+	var data := img.get_data()
+	# brillo promedio del pelo, para que el color elegido quede en los tonos medios
+	var total := 0.0
+	var n := 0
+	for i in range(0, data.size(), 4):
+		if data[i + 3] > 128:
+			total += 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2]
+			n += 1
+	var mid := maxf(total / maxf(n, 1), 1.0)
+	for i in range(0, data.size(), 4):
+		if data[i + 3] == 0:
+			continue
+		var k := (0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2]) / mid
+		var shine := clampf((k - 1.0) * 0.35, 0.0, 0.6)   # las luces se aclaran hacia blanco
+		data[i] = int(clampf(lerpf(color.r * k, 1.0, shine), 0.0, 1.0) * 255.0)
+		data[i + 1] = int(clampf(lerpf(color.g * k, 1.0, shine), 0.0, 1.0) * 255.0)
+		data[i + 2] = int(clampf(lerpf(color.b * k, 1.0, shine), 0.0, 1.0) * 255.0)
+	var out := ImageTexture.create_from_image(Image.create_from_data(img.get_width(), img.get_height(), false, Image.FORMAT_RGBA8, data))
+	_dyed[key] = out
+	return out
 
 
 ## Las capas que tienen brazo o manga (y lo que va en la mano), por nombre de dibujo.

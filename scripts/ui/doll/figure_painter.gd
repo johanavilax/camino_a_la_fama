@@ -32,6 +32,8 @@ var look: Look
 var _s := 1.0
 var _origin := Vector2.ZERO
 var _build := Vector2.ONE
+var _portrait := false
+var _area := Vector2.ZERO
 
 
 ## Prepara el dibujo para un lienzo de un tamaño dado.
@@ -42,6 +44,8 @@ const PORTRAIT := Rect2(46, -30, 108, 128)
 func begin(target: CanvasItem, l: Look, area: Vector2, portrait := false) -> void:
 	canvas = target
 	look = l
+	_portrait = portrait
+	_area = area
 	_build = Vector2(l.width, l.height)
 	var view := PORTRAIT if portrait else Rect2(0, 0, W, H)
 	if portrait:

@@ -80,6 +80,8 @@ art/  fonts/  scenes/  tests/  tools/
   (a la base se le quitó el moño con `tools/remove_base_bun.py`); `tools/fill_shoulder_gaps.py`
   tapa la piel que asomaba en los hombros de la camiseta.
   Prueba con capturas: `tests/armario_test.tscn`.
+- **Salón en la Laura por capas:** `Look.salon` dice qué se cambió; `LayeredFigure` pinta labios,
+  sombra y rubor con las máscaras de `tools/make_face_masks.py` y tiñe el pelo (`_dye`). Prueba: `tests/salon_test.tscn`.
 - **Animaciones (solo código):** `DollView` respira, se balancea y, en la muñeca grande
   (`hair_moves`), mece el pelo por capas (`LayeredFigure.hair_sway`). `cheer()` = saltito al tocarla
   (`make_tappable()`) o al conseguir algo (`GameState.got_something`), con los brazos arriba: `LayeredFigure`
