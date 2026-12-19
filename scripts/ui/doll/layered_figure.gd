@@ -25,9 +25,18 @@ const HAT_LIFT := 120.0
 ## y las puntas se mueven.
 const HAIR_PIVOT := Vector2(230, 60)
 
+## Brazos que se levantan (al celebrar): se cortan de estas capas con las máscaras de
+## tools/make_arm_masks.py y se giran desde el hombro. El resto (falda, pantalón, pelo...) no se mueve.
+const ARM_PIVOT_L := Vector2(165, 212)
+const ARM_PIVOT_R := Vector2(295, 212)
+const ARM_UP := 2.35  ## radianes con los brazos arriba del todo (unos 135°)
+
 static var _cache := {}   # ruta -> Texture2D
+static var _split_cache := {}   # ruta -> [cuerpo, brazo izq, brazo der] (Texture2D)
+static var _masks: Array[Image] = []
 
 var hair_sway := 0.0   ## inclinación de las puntas del pelo (la pone DollView cada cuadro)
+var arm_raise := 0.0   ## 0 = brazos abajo, 1 = arriba (la pone DollView al celebrar)
 
 
 ## ¿Se puede dibujar este look con capas? (todas las piezas que se ven tienen dibujo)
@@ -64,14 +73,70 @@ func paint() -> void:
 	var hat := look.garment("hat")
 	var base := Transform2D(0.0, Vector2(_s, _s), 0.0, _origin)
 	var swayed := base * _hair_transform(rect.position + HAIR_PIVOT * k)
+	var arms: Array[String] = []
+	if arm_raise > 0.001:
+		arms = _arm_layers(folder)
 	for name in layers:
 		var r := rect
 		if hat != null and name == hat.art:
 			r.position.y -= HAT_LIFT * k
+		var tex := _texture(folder + name + ".png")
+		if arms.has(name):
+			tex = _split(folder + name + ".png", tex)[0]   # sin los brazos
+		if name == "base" and not arms.is_empty():
+			_draw_arms(base, rect, k, arms, folder)   # bajo el cuerpo: el hombro queda tapado
 		var is_hair := name == hair + "_atras" or name == hair + "_adelante"
 		canvas.draw_set_transform_matrix(swayed if is_hair else base)
-		canvas.draw_texture_rect(_texture(folder + name + ".png"), r, false)
+		canvas.draw_texture_rect(tex, r, false)
 	canvas.draw_set_transform_matrix(base)
+
+
+## Las capas que tienen brazo o manga (y lo que va en la mano), por nombre de dibujo.
+func _arm_layers(folder: String) -> Array[String]:
+	var out: Array[String] = ["base"]
+	for slot in ["top", "outer"]:
+		var g := look.garment(slot)
+		if g != null:
+			out.append(g.art)
+	out.append_array(_accessories(["wrist", "bag"], folder))
+	return out
+
+
+## Dibuja los dos brazos girados desde el hombro. Las mangas van arriba de la piel.
+func _draw_arms(base: Transform2D, rect: Rect2, k: float, names: Array[String], folder: String) -> void:
+	var left: Array[Texture2D] = []
+	var right: Array[Texture2D] = []
+	for name in names:
+		var parts := _split(folder + name + ".png", _texture(folder + name + ".png"))
+		left.append(parts[1])
+		right.append(parts[2])
+	var a := arm_raise * ARM_UP
+	for side in 2:
+		var pivot := rect.position + (ARM_PIVOT_L if side == 0 else ARM_PIVOT_R) * k
+		var turn := Transform2D(0.0, pivot) * Transform2D(a if side == 0 else -a, Vector2.ZERO) * Transform2D(0.0, -pivot)
+		canvas.draw_set_transform_matrix(base * turn)
+		for t in (left if side == 0 else right):
+			canvas.draw_texture_rect(t, rect, false)
+
+
+## Corta una capa en cuerpo / brazo izquierdo / brazo derecho (una vez por capa).
+static func _split(path: String, tex: Texture2D) -> Array:
+	if _split_cache.has(path):
+		return _split_cache[path]
+	if _masks.is_empty():
+		for m in ["cuerpo", "brazo_izq", "brazo_der"]:
+			var mi: Image = (load("res://art/doll/front/mascaras/%s.png" % m) as Texture2D).get_image()
+			mi.convert(Image.FORMAT_RGBA8)
+			_masks.append(mi)
+	var src := tex.get_image()
+	src.convert(Image.FORMAT_RGBA8)
+	var out := []
+	for mi in _masks:
+		var dst := Image.create_empty(src.get_width(), src.get_height(), false, Image.FORMAT_RGBA8)
+		dst.blit_rect_mask(src, mi, Rect2i(Vector2i.ZERO, src.get_size()), Vector2i.ZERO)
+		out.append(ImageTexture.create_from_image(dst))
+	_split_cache[path] = out
+	return out
 
 
 ## Inclina el pelo como una cortina: el punto de la cabeza queda quieto, las puntas se corren.

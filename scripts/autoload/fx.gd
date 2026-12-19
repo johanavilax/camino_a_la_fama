@@ -93,7 +93,10 @@ func cheer_player() -> void:
 	await get_tree().create_timer(0.15).timeout
 	for n in get_tree().get_nodes_in_group(PLAYER_GROUP):
 		if n is Control and (n as Control).is_visible_in_tree():
-			hop(n)
+			if n.has_method("cheer"):
+				n.cheer()   # la muñeca por capas además levanta los brazos
+			else:
+				hop(n)
 
 
 func _kill(c: Control) -> void:

@@ -14,6 +14,10 @@ var _move_tween: Tween   ## la vuelta (twirl)
 var hair_moves := false   ## el pelo se mece (redibuja cada cuadro: solo para la muñeca grande de cada pantalla)
 var _layered := false     ## la última vez se dibujó con capas
 var _time := 0.0
+var arm_raise := 0.0:   ## 0..1: Laura por capas levanta los brazos (al celebrar)
+	set(v):
+		arm_raise = v
+		queue_redraw()
 
 ## Animación de reposo, toda por código (no necesita dibujos nuevos):
 ## respira (sube y baja un poquito), se balancea apoyada en los pies y, si es Laura por capas,
@@ -49,10 +53,16 @@ func _process(delta: float) -> void:
 		queue_redraw()
 
 
-## Saltito con estrellitas (por ejemplo, al tocarla).
+## Saltito con estrellitas y los brazos arriba (al tocarla o al conseguir algo).
 func cheer() -> void:
-	if not portrait:
-		Fx.hop(self, 0.04)
+	if portrait or not is_inside_tree():
+		return
+	Fx.hop(self, 0.04)
+	if _layered and arm_raise == 0.0:
+		var tw := create_tween()
+		tw.tween_property(self, "arm_raise", 1.0, 0.16).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tw.tween_interval(0.3)
+		tw.tween_property(self, "arm_raise", 0.0, 0.3).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
 ## Da una vuelta (se angosta y vuelve) y brilla: para cuando cambia de ropa.
@@ -118,6 +128,7 @@ func _draw() -> void:
 	_layered = painter is LayeredFigure
 	if _layered:
 		painter.hair_sway = sin(_time * HAIR_SPEED) * HAIR_SWAY if hair_moves and not portrait else 0.0
+		painter.arm_raise = arm_raise
 	painter.begin(self, look, size, portrait)
 	if not portrait:
 		painter.paint_stage(spotlight)

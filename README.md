@@ -82,7 +82,9 @@ art/  fonts/  scenes/  tests/  tools/
   Prueba con capturas: `tests/armario_test.tscn`.
 - **Animaciones (solo código):** `DollView` respira, se balancea y, en la muñeca grande
   (`hair_moves`), mece el pelo por capas (`LayeredFigure.hair_sway`). `cheer()` = saltito al tocarla
-  (`make_tappable()`), `twirl()` = vuelta con estrellas al cambiar de ropa. Cuadros: `tests/anim_test.tscn`.
+  (`make_tappable()`) o al conseguir algo (`GameState.got_something`), con los brazos arriba: `LayeredFigure`
+  corta los brazos con las máscaras de `tools/make_arm_masks.py` y los gira desde el hombro.
+  `twirl()` = vuelta con estrellas al cambiar de ropa. Cuadros: `tests/anim_test.tscn`.
 - **Escenarios:** `art/bg/<lugar>.png` (1920 x 1080). Los 22 actuales salen de una hoja de IA,
   agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`).
 - **Huecos de ropa** (`data/config.json` → `slots`, agrupados en `slot_groups` para las pestañas):
