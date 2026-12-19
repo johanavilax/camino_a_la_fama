@@ -53,6 +53,7 @@ var _save_queued := false
 var _loading := false
 var _quiet := false   ## premios que no hacen saltar a Laura (los fans que llegan de a poco)
 var _application_paused := false
+var last_coffee_day := -1
 
 
 func _ready() -> void:
@@ -138,6 +139,8 @@ func set_player_name(new_name: String) -> void:
 		return
 	player_name = new_name
 	_on_part_changed()
+	if player_name.to_lower() == "testing":
+		_apply_testing_profile()
 
 
 func ranking() -> Array[Dictionary]:
@@ -145,10 +148,75 @@ func ranking() -> Array[Dictionary]:
 
 
 func drink_coffee() -> bool:
+	if player_name.to_lower() == "testing":
+		energy.add(COFFEE_ENERGY)
+		return true
+	if last_coffee_day == Clock.day():
+		return false
 	if not fame.spend_stars(COFFEE_STARS):
 		return false
+	last_coffee_day = Clock.day()
 	energy.add(COFFEE_ENERGY)
 	return true
+
+
+func _apply_testing_profile() -> void:
+	_loading = true
+	energy.refill()
+	fame.money = 999999999
+	fame.stars = 999999
+	fame.fans = Db.ranks[-1].fans if not Db.ranks.is_empty() else 8000000
+	fame.rank = Db.ranks.size() - 1 if not Db.ranks.is_empty() else 0
+
+	for it in Db.items:
+		wardrobe.add(it.id)
+	for id in Db.start_outfit:
+		wardrobe.outfit[id] = str(Db.start_outfit[id])
+
+	for h in Db.homes:
+		if not home.owns_home(h.id):
+			home.add_home(h.id)
+	home.current = Db.homes[-1].id if not Db.homes.is_empty() else Home.START_HOME
+
+	for it in Db.decor:
+		if not home.owns_decor(it.id):
+			home.add_decor(it.id)
+
+	for pet in Db.pets:
+		if not pets.owns(pet.id):
+			pets.adopt(pet.id)
+	if not Db.pets.is_empty():
+		pets.choose(Db.pets[-1].id)
+
+	for character in Db.characters:
+		if character.dateable:
+			relationships.affection[character.id] = Relationships.MAX_AFFECTION
+	relationships.partner = "johan"
+	relationships.stage = Relationships.Stage.MARRIED
+
+	story.intro_seen = true
+	story.mission_index = Db.missions.size()
+	story.count = 0
+	for s in Db.side_stories:
+		if not sides.done.has(s.id):
+			sides.done.append(s.id)
+	sides.step.clear()
+
+	for job in Db.jobs:
+		work.completed[job.id] = 999
+	for date in Db.dates:
+		work.completed[date.id] = 999
+
+	contests.entered = 999
+	contests.won = 999
+	events.week = Clock.week()
+	events.progress = 999999
+	events.claimed = 0
+	daily.last_day = -1
+	daily.streak = 0
+	_loading = false
+	save_game()
+	changed.emit()
 
 
 # ---------- Trabajos y citas ----------
@@ -711,6 +779,7 @@ func load_game() -> void:
 func reset_game() -> void:
 	SaveGame.erase(save_path)
 	_new_game()
+	last_coffee_day = -1
 	agenda.refresh(current_city, fame.rank)
 	save_game()
 	changed.emit()
@@ -719,7 +788,7 @@ func reset_game() -> void:
 ## Toda la partida en un diccionario plano (cada parte escribe sus claves).
 func to_save() -> Dictionary:
 	var d := {"version": SaveGame.VERSION, "player_name": player_name, "current_city": current_city,
-		"saved_at": int(Time.get_unix_time_from_system())}
+		"saved_at": int(Time.get_unix_time_from_system()), "last_coffee_day": last_coffee_day}
 	for part in parts():
 		part.save_into(d)
 	return d
@@ -729,6 +798,7 @@ func from_save(d: Dictionary) -> void:
 	_loading = true
 	player_name = str(d.get("player_name", player_name))
 	current_city = str(d.get("current_city", Db.start_city))
+	last_coffee_day = int(d.get("last_coffee_day", -1))
 	if Db.city(current_city) == null:
 		current_city = Db.start_city
 	for part in parts():
@@ -736,3 +806,5 @@ func from_save(d: Dictionary) -> void:
 	if work.active_id != "" and get_job(work.active_id) == null:
 		work.cancel()
 	_loading = false
+	if player_name.to_lower() == "testing":
+		_apply_testing_profile()

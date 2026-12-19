@@ -95,6 +95,7 @@ UI_NO_MONEY_TRAVEL,No te alcanza el dinero para el viaje.
 UI_NO_RANK_TRAVEL,Todavía no tienes el rango para ir.
 UI_NO_STARS,Te faltan estrellas. Se ganan al subir de rango.
 UI_NO_STARS_COFFEE,No tienes estrellas. Sube de rango para ganar más.
+UI_COFFEE_LIMIT,Ya tomaste tu café helado de hoy. Vuelve mañana.
 UI_N_FANS,%s fans
 UI_OFFERS_JOB,Te ofrece un trabajo
 UI_OFFER_DETAILS,+%s fans  ·  %d de energía  ·  Estilo: %s

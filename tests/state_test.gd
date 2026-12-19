@@ -23,6 +23,7 @@ func _ready() -> void:
 	_test_minigames()
 	_test_location_scenes()
 	_test_wardrobe_layer_art()
+	_test_coffee_limit()
 	_test_met()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
@@ -235,6 +236,27 @@ func _test_daily() -> void:
 	var r := GameState.claim_daily()
 	check(not r.is_empty() and GameState.claim_daily().is_empty(), "GameState entrega el regalo una vez")
 	check(GameState.fame.stars == stars + int(r.get("stars", 0)), "suma las estrellas del regalo")
+
+
+func _test_coffee_limit() -> void:
+	GameState.set_player_name("Cafetera")
+	GameState.last_coffee_day = -1
+	GameState.fame.stars = 100
+	GameState.energy.current = 0
+	check(GameState.drink_coffee() and not GameState.drink_coffee(), "solo un café helado por día")
+	Clock.offset = Clock.DAY
+	check(GameState.drink_coffee(), "el café vuelve al día siguiente")
+	Clock.offset = 0
+	GameState.set_player_name("testing")
+	GameState.fame.stars = 0
+	GameState.energy.current = 0
+	check(GameState.drink_coffee() and GameState.drink_coffee(), "testing tiene cafés ilimitados")
+	GameState.reset_game()
+	GameState.relationships.partner = "johan"
+	GameState.relationships.stage = Relationships.Stage.DATING
+	GameState.home.add_home("home_loft")
+	GameState.home.move_to("home_loft")
+	GameState.pets.adopt("pet_cat")
 
 
 func _test_home_and_pets() -> void:
