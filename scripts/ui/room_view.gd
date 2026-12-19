@@ -62,6 +62,7 @@ func _put_movable(tex: Texture2D, spot: Array, slot: String) -> void:
 	r.position = Vector2(float(spot[0]) * _room_w - pw / 2, float(spot[1]) * _room_h - ph)
 	r.size = Vector2(pw, ph)
 	r.mouse_filter = Control.MOUSE_FILTER_STOP
+	r.add_to_group(Screen.SCROLL_GESTURE_CAPTURE_GROUP)
 	r.gui_input.connect(_drag_decor.bind(slot, r))
 	add_child(r)
 
@@ -73,6 +74,18 @@ func _drag_decor(slot: String, decor: TextureRect, event: InputEvent) -> void:
 			_drag_slot = slot if mouse_event.pressed else ""
 			if not mouse_event.pressed:
 				_save_decor_position(slot, decor)
+	elif event is InputEventScreenTouch:
+		var touch_event := event as InputEventScreenTouch
+		_drag_slot = slot if touch_event.pressed else ""
+		if not touch_event.pressed:
+			_save_decor_position(slot, decor)
+	elif event is InputEventScreenDrag and _drag_slot == slot:
+		var drag := event as InputEventScreenDrag
+		decor.position += drag.relative
+		var half_w := decor.size.x / 2.0
+		var bottom := clampf(decor.position.y + decor.size.y, decor.size.y, _room_h)
+		var center_x := clampf(decor.position.x + half_w, half_w, _room_w - half_w)
+		decor.position = Vector2(center_x - half_w, bottom - decor.size.y)
 	elif event is InputEventMouseMotion and _drag_slot == slot:
 		var motion := event as InputEventMouseMotion
 		if not (motion.button_mask & MOUSE_BUTTON_MASK_LEFT):

@@ -3,13 +3,64 @@ extends StatePart
 ## Las redes sociales de la protagonista: sus publicaciones (las más nuevas primero),
 ## con "me gusta" y comentarios de fans. Los textos se guardan como claves (se traducen al mostrar).
 
+const FAN_GROWTH_SECONDS := 300
+
 var posts: Array[Dictionary] = []
 var selfies := 0
+var pending_fans_total := 0
+var pending_fans_awarded := 0
+var pending_fans_elapsed := 0
 
 
 func reset() -> void:
 	posts.clear()
 	selfies = 0
+	_clear_fan_growth()
+
+
+func can_post_selfie() -> bool:
+	return pending_fans_total == 0
+
+
+func pending_fans_remaining() -> int:
+	return maxi(0, pending_fans_total - pending_fans_awarded)
+
+
+func fan_growth_seconds_elapsed() -> int:
+	return pending_fans_elapsed
+
+
+func fan_growth_seconds_remaining() -> int:
+	return maxi(0, FAN_GROWTH_SECONDS - pending_fans_elapsed)
+
+
+func start_fan_growth(amount: int) -> bool:
+	if not can_post_selfie() or amount <= 0:
+		return false
+	pending_fans_total = amount
+	pending_fans_awarded = 0
+	pending_fans_elapsed = 0
+	changed.emit()
+	return true
+
+
+func advance_fan_growth() -> int:
+	if can_post_selfie():
+		return 0
+	pending_fans_elapsed = mini(pending_fans_elapsed + 1, FAN_GROWTH_SECONDS)
+	var earned_total := floori(float(pending_fans_total) * pending_fans_elapsed / FAN_GROWTH_SECONDS)
+	var earned_now := earned_total - pending_fans_awarded
+	pending_fans_awarded = earned_total
+	if pending_fans_elapsed >= FAN_GROWTH_SECONDS:
+		_clear_fan_growth()
+	changed.emit()
+	return earned_now
+
+
+func _clear_fan_growth() -> void:
+	pending_fans_total = 0
+	pending_fans_awarded = 0
+	pending_fans_elapsed = 0
 
 
 ## kind: selfie, job, date, contest, travel, home, pet, romance.
@@ -58,6 +109,9 @@ static func trend_style() -> String:
 func save_into(d: Dictionary) -> void:
 	d["posts"] = posts.duplicate(true)
 	d["selfies"] = selfies
+	d["pending_fans_total"] = pending_fans_total
+	d["pending_fans_awarded"] = pending_fans_awarded
+	d["pending_fans_elapsed"] = pending_fans_elapsed
 
 
 func load_from(d: Dictionary) -> void:
@@ -66,3 +120,8 @@ func load_from(d: Dictionary) -> void:
 		if p is Dictionary:
 			posts.append(p)
 	selfies = int(d.get("selfies", 0))
+	pending_fans_total = maxi(0, int(d.get("pending_fans_total", 0)))
+	pending_fans_awarded = clampi(int(d.get("pending_fans_awarded", 0)), 0, pending_fans_total)
+	pending_fans_elapsed = clampi(int(d.get("pending_fans_elapsed", 0)), 0, FAN_GROWTH_SECONDS)
+	if pending_fans_total == 0 or pending_fans_awarded >= pending_fans_total or pending_fans_elapsed >= FAN_GROWTH_SECONDS:
+		_clear_fan_growth()
