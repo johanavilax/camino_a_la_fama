@@ -14,6 +14,7 @@ var affection := {}   # id de personaje -> 0..100
 var met: Array[String] = []   # chicos que ya conociste (los demás salen en negro en Citas)
 var partner := ""     # id de la pareja oficial ("" = soltera)
 var stage := Stage.NONE
+var groom_suit := ""   ## dibujo del traje que eligió para la boda (art/people/johan_boda_N), "" = ninguno
 
 
 func reset() -> void:
@@ -21,6 +22,7 @@ func reset() -> void:
 	met.clear()
 	partner = ""
 	stage = Stage.NONE
+	groom_suit = ""
 
 
 func of(id: String) -> int:
@@ -82,6 +84,7 @@ func save_into(d: Dictionary) -> void:
 	d["met"] = met.duplicate()
 	d["partner"] = partner
 	d["stage"] = stage
+	d["groom_suit"] = groom_suit
 
 
 func load_from(d: Dictionary) -> void:
@@ -93,6 +96,7 @@ func load_from(d: Dictionary) -> void:
 			met.append(str(id))
 	partner = str(d.get("partner", ""))
 	stage = clampi(int(d.get("stage", 0)), 0, Stage.MARRIED) as Stage
+	groom_suit = str(d.get("groom_suit", ""))
 	if Db.character(partner) == null:
 		partner = ""
 		stage = Stage.NONE

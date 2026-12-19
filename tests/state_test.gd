@@ -26,6 +26,7 @@ func _ready() -> void:
 	_test_coffee_limit()
 	_test_met()
 	_test_salon_marks()
+	_test_groom_suit()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -139,6 +140,23 @@ func _test_wardrobe_layer_art() -> void:
 		for layer_name in layer_names:
 			check(FileAccess.file_exists("res://art/doll/front/%s.png" % layer_name),
 				"existe la capa %s para %s" % [layer_name, item.id])
+
+
+func _test_groom_suit() -> void:
+	var r := GameState.relationships
+	var before := {}
+	r.save_into(before)
+	r.groom_suit = "johan_boda_3"
+	var d := {}
+	r.save_into(d)
+	r.reset()
+	check(r.groom_suit == "", "reiniciar borra el traje de la boda")
+	r.load_from(d)
+	check(r.groom_suit == "johan_boda_3", "se guarda el traje que eligió para la boda")
+	for suit in Db.romance.get("groom_suits", []):
+		check(PersonArt.has_art(str(suit["art"])), "hay dibujo del traje " + str(suit["art"]))
+	r.reset()
+	r.load_from(before)
 
 
 func _test_salon_marks() -> void:

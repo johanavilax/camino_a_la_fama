@@ -92,6 +92,39 @@ func _romance_button(v: VBoxContainer, c: CharacterData) -> void:
 
 
 func _advance(id: String) -> void:
+	# antes de la boda con Johan se elige su traje
+	var next := GameState.romance_next(id)
+	if not next.is_empty() and int(next["stage"]) == Relationships.Stage.MARRIED and id == str(Db.romance.get("the_one", "")) \
+			and not Db.romance.get("groom_suits", []).is_empty():
+		_choose_suit(id)
+		return
+	_do_advance(id)
+
+
+## Tarjetas con los trajes de Johan: al tocar uno se guarda y sigue la boda.
+func _choose_suit(id: String) -> void:
+	app.overlays.custom(func(dim: ColorRect) -> void:
+		var panel := PanelContainer.new()
+		panel.add_theme_stylebox_override("panel", UI.card_box(UI.CARD, 40, 30))
+		panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
+		panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
+		panel.grow_vertical = Control.GROW_DIRECTION_BOTH
+		dim.add_child(panel)
+		var v := UI.vbox(panel, 14)
+		v.add_child(UI.title(UI.t("UI_GROOM_TITLE"), 48, UI.PINK))
+		v.add_child(UI.label(UI.t("UI_GROOM_HINT"), 26, UI.MUTED))
+		var row := UI.hbox(v, 18)
+		for suit in Db.romance["groom_suits"]:
+			var art := str(suit["art"])
+			var card := UI.vbox(row, 6)
+			card.add_child(PersonArt.full(art, Db.character(id).look, 190, 560))
+			card.add_child(UI.button(UI.t(str(suit["name"])), func() -> void:
+				GameState.relationships.groom_suit = art
+				app.overlays.close(dim, _do_advance.bind(id)), 74, UI.GOLD))
+		Fx.pop_in(panel))
+
+
+func _do_advance(id: String) -> void:
 	if GameState.advance_romance(id) == GameState.RomanceResult.OK:
 		app.story.romance(Db.character(id))
 		rebuild()

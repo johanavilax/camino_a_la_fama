@@ -34,30 +34,38 @@ class Net(nn.Module):
         f = s.l(s.conv_up2(F.interpolate(f, scale_factor=2, mode='nearest')))
         return s.conv_last(s.l(s.conv_hr(f)))
 
-net = Net(); sd = torch.load(sys.argv[1], map_location='cpu'); net.load_state_dict(sd.get('params_ema', sd.get('params', sd))); net.eval()
-torch.set_num_threads(4)
+net = None
+
+
+def load(path):
+    global net
+    net = Net(); sd = torch.load(path, map_location='cpu'); net.load_state_dict(sd.get('params_ema', sd.get('params', sd))); net.eval()
+    torch.set_num_threads(4)
+
 
 def up(img):
     x = torch.from_numpy(np.asarray(img.convert('RGB')).astype(np.float32) / 255).permute(2, 0, 1)[None]
     with torch.no_grad(): y = net(x).clamp(0, 1)[0].permute(1, 2, 0).numpy()
     return Image.fromarray((y * 255).round().astype(np.uint8))
 
-sheet = Image.open(sys.argv[2]).convert('RGB'); out = sys.argv[3]
-xs6 = [(2, 275), (282, 554), (561, 833), (840, 1113), (1121, 1391), (1398, 1671)]
-rows = [(2, 232), (239, 467), (473, 699)]
-xs4 = [(2, 367), (374, 753), (759, 1157), (1164, 1671)]
-ids = ["cafe", "estudio", "playa", "club", "boutique", "tv", "hotel", "yate", "resort", "mercado", "faro", "festival",
-       "plaza", "rooftop", "estadio", "museo", "cine", "pasarela", "castillo", "bistro", "galeria", "cinemar"]
-boxes = [(x0, y0, x1, y1) for (y0, y1) in rows for (x0, x1) in xs6] + [(x0, 706, x1, 934) for (x0, x1) in xs4]
-only = sys.argv[4:] or ids
-for i, b in zip(ids, boxes):
-    if i not in only: continue
-    t = sheet.crop((b[0] + 2, b[1] + 2, b[2] - 2, b[3] - 2))
-    w, h = t.size  # recorte 16:9 dejando el piso
-    if w / h < 16 / 9:
-        nh = int(w * 9 / 16); top = int((h - nh) * 0.45); t = t.crop((0, top, w, top + nh))
-    else:
-        nw = int(h * 16 / 9); left = (w - nw) // 2; t = t.crop((left, 0, left + nw, h))
-    u = up(t)
-    u.resize((1920, 1080), Image.LANCZOS).save(f"{out}/{i}.png")
-    print(i, t.size, flush=True)
+if __name__ == '__main__':
+    load(sys.argv[1])
+    sheet = Image.open(sys.argv[2]).convert('RGB'); out = sys.argv[3]
+    xs6 = [(2, 275), (282, 554), (561, 833), (840, 1113), (1121, 1391), (1398, 1671)]
+    rows = [(2, 232), (239, 467), (473, 699)]
+    xs4 = [(2, 367), (374, 753), (759, 1157), (1164, 1671)]
+    ids = ["cafe", "estudio", "playa", "club", "boutique", "tv", "hotel", "yate", "resort", "mercado", "faro", "festival",
+           "plaza", "rooftop", "estadio", "museo", "cine", "pasarela", "castillo", "bistro", "galeria", "cinemar"]
+    boxes = [(x0, y0, x1, y1) for (y0, y1) in rows for (x0, x1) in xs6] + [(x0, 706, x1, 934) for (x0, x1) in xs4]
+    only = sys.argv[4:] or ids
+    for i, b in zip(ids, boxes):
+        if i not in only: continue
+        t = sheet.crop((b[0] + 2, b[1] + 2, b[2] - 2, b[3] - 2))
+        w, h = t.size  # recorte 16:9 dejando el piso
+        if w / h < 16 / 9:
+            nh = int(w * 9 / 16); top = int((h - nh) * 0.45); t = t.crop((0, top, w, top + nh))
+        else:
+            nw = int(h * 16 / 9); left = (w - nw) // 2; t = t.crop((left, 0, left + nw, h))
+        u = up(t)
+        u.resize((1920, 1080), Image.LANCZOS).save(f"{out}/{i}.png")
+        print(i, t.size, flush=True)

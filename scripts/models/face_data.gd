@@ -13,6 +13,7 @@ extends Resource
 @export var eye_tilt := 0.0
 @export var freckles := false
 @export var mole := false
+@export var art := ""   ## capa de cara para la Laura por piezas (art/doll/front/cara_N.png)
 
 
 static func from_dict(d: Dictionary) -> FaceData:
@@ -28,6 +29,7 @@ static func from_dict(d: Dictionary) -> FaceData:
 	f.eye_tilt = float(d.get("eye_tilt", 0.0))
 	f.freckles = bool(d.get("freckles", false))
 	f.mole = bool(d.get("mole", false))
+	f.art = str(d.get("art", ""))
 	return f
 
 
@@ -46,3 +48,4 @@ func apply_to(l: Look) -> void:
 	l.eye_tilt = eye_tilt
 	l.freckles = freckles
 	l.mole = mole
+	l.face_art = art

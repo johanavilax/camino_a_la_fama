@@ -23,6 +23,7 @@ const LEGACY_ACCESSORY := {"sunglasses": "glasses", "hat": "hat", "earrings": "e
 ## Lo que se cambió en el salón ("lips", "shadow", "blush", "hair" -> true). La Laura por capas
 ## tiene el maquillaje pintado en su dibujo: solo le pone encima lo que diga acá.
 @export var salon := {}
+@export var face_art := ""   ## capa de cara de la Laura por piezas (cara_N); "" = la de la base
 @export var brows := Color("#4a2c1c")
 @export var freckles := false
 @export var mole := false

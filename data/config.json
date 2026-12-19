@@ -152,7 +152,8 @@
    "eye_scale": 1.42,
    "eye_tilt": 0,
    "freckles": true,
-   "mole": false
+   "mole": false,
+   "art": "cara_1"
   },
   {
    "id": "felina",
@@ -165,7 +166,8 @@
    "eye_scale": 1.24,
    "eye_tilt": 2.6,
    "freckles": false,
-   "mole": false
+   "mole": false,
+   "art": "cara_6"
   },
   {
    "id": "soleada",
@@ -178,7 +180,8 @@
    "eye_scale": 1.36,
    "eye_tilt": 0.6,
    "freckles": true,
-   "mole": false
+   "mole": false,
+   "art": "cara_3"
   },
   {
    "id": "glam",
@@ -191,7 +194,8 @@
    "eye_scale": 1.3,
    "eye_tilt": 1.4,
    "freckles": false,
-   "mole": true
+   "mole": true,
+   "art": "cara_8"
   },
   {
    "id": "luna",
@@ -204,7 +208,8 @@
    "eye_scale": 1.38,
    "eye_tilt": 0.8,
    "freckles": false,
-   "mole": false
+   "mole": false,
+   "art": "cara_2"
   },
   {
    "id": "porcelana",
@@ -217,7 +222,8 @@
    "eye_scale": 1.4,
    "eye_tilt": 0.4,
    "freckles": false,
-   "mole": true
+   "mole": true,
+   "art": "cara_7"
   },
   {
    "id": "canela",
@@ -230,7 +236,22 @@
    "eye_scale": 1.3,
    "eye_tilt": 1.8,
    "freckles": false,
-   "mole": false
+   "mole": false,
+   "art": "cara_4"
+  },
+  {
+   "id": "modelo",
+   "name": "FACE_MODELO",
+   "skin": "#d9a07a",
+   "eyes": "#5a3a22",
+   "lips": "#b5442e",
+   "shadow": "#d89a4a80",
+   "brows": "#3a2418",
+   "eye_scale": 1.3,
+   "eye_tilt": 0.05,
+   "freckles": false,
+   "mole": false,
+   "art": "cara_5"
   }
  ],
  "creator": {
