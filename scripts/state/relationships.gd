@@ -11,18 +11,31 @@ const PER_LEVEL := 25
 const MAX_AFFECTION := 100
 
 var affection := {}   # id de personaje -> 0..100
+var met: Array[String] = []   # chicos que ya conociste (los demás salen en negro en Citas)
 var partner := ""     # id de la pareja oficial ("" = soltera)
 var stage := Stage.NONE
 
 
 func reset() -> void:
 	affection.clear()
+	met.clear()
 	partner = ""
 	stage = Stage.NONE
 
 
 func of(id: String) -> int:
 	return int(affection.get(id, 0))
+
+
+## ¿Ya lo conoces? (lo viste en un lugar o ya tienen afecto, para partidas viejas)
+func knows(id: String) -> bool:
+	return met.has(id) or of(id) > 0
+
+
+func meet(id: String) -> void:
+	if not knows(id):
+		met.append(id)
+		changed.emit()
 
 
 func best() -> int:
@@ -66,6 +79,7 @@ func advance(id: String) -> void:
 
 func save_into(d: Dictionary) -> void:
 	d["affection"] = affection.duplicate()
+	d["met"] = met.duplicate()
 	d["partner"] = partner
 	d["stage"] = stage
 
@@ -74,6 +88,9 @@ func load_from(d: Dictionary) -> void:
 	var saved: Dictionary = d.get("affection", {})
 	for k in saved:
 		affection[k] = int(saved[k])
+	for id in d.get("met", []):
+		if not met.has(str(id)):
+			met.append(str(id))
 	partner = str(d.get("partner", ""))
 	stage = clampi(int(d.get("stage", 0)), 0, Stage.MARRIED) as Stage
 	if Db.character(partner) == null:

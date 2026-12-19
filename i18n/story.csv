@@ -78,10 +78,10 @@ MISSION_M3_TITLE,Un look propio
 MISSION_M3_DESC,Compra una prenda nueva en la Tienda.
 MISSION_M3_START_1,Una estrella necesita su propio estilo. Ve a la Tienda y elige algo que diga {name}.
 MISSION_M3_END_1,Mucho mejor. La ropa habla antes que tú.
-MISSION_M4_TITLE,El chef del café
-MISSION_M4_DESC,Ten una cita con Marco en el Café Luna.
-MISSION_M4_START_1,Oye... ¿te gustaría cenar algo cuando cierre el café? Invito yo.
-MISSION_M4_END_1,Qué noche tan bonita. Creo que me va a gustar esta ciudad.
+MISSION_M4_TITLE,El chico de las gafas
+MISSION_M4_DESC,Ten una cita con Johan (en el Café Luna por la mañana).
+MISSION_M4_START_1,"Ho... hola. Perdón, ¿te tapé la luz? Soy Johan. ¿Te... te gustaría tomar un café conmigo cuando salgas? Invito yo."
+MISSION_M4_END_1,Qué chico tan tierno. Creo que me va a gustar esta ciudad.
 MISSION_M5_TITLE,Ya te conocen
 MISSION_M5_DESC,Llega al rango Local.
 MISSION_M5_START_1,Cuando llegues a 500 fans vas a ser oficialmente conocida en Brillo Bay.

@@ -23,6 +23,7 @@ func _ready() -> void:
 	_test_minigames()
 	_test_location_scenes()
 	_test_wardrobe_layer_art()
+	_test_met()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -136,6 +137,28 @@ func _test_wardrobe_layer_art() -> void:
 		for layer_name in layer_names:
 			check(FileAccess.file_exists("res://art/doll/front/%s.png" % layer_name),
 				"existe la capa %s para %s" % [layer_name, item.id])
+
+
+func _test_met() -> void:
+	var r := GameState.relationships
+	var before := {}
+	r.save_into(before)   # las otras pruebas siguen con la pareja de antes
+	r.reset()
+	check(not r.knows("julien"), "al empezar no conoces a nadie")
+	r.meet("julien")
+	check(r.knows("julien"), "conocerlo en un lugar lo desbloquea en Citas")
+	var d := {}
+	r.save_into(d)
+	r.reset()
+	r.load_from(d)
+	check(r.knows("julien"), "se guarda a quién conociste")
+	r.reset()
+	r.add("marco", 5)
+	check(r.knows("marco"), "con afecto ya lo conoces (partidas viejas)")
+	r.reset()
+	r.load_from(before)
+	var m4 = Db.missions.filter(func(m): return m.id == "m4")
+	check(m4.size() == 1 and str(m4[0].goal.get("char", "")) == "johan", "Johan aparece en el capítulo 1")
 
 
 func _test_save_round_trip() -> void:
