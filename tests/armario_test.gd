@@ -71,7 +71,8 @@ func _ready() -> void:
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png("/tmp/shots/armario_8_ciudad.png")
 	GameState.relationships.reset()
-	GameState.relationships.meet("johan")
+	GameState.relationships.meet("marco")
+	GameState.story.mission_index = 0
 	app.go(DatesScreen.new())
 	await _wait(5)
 	_close_all()

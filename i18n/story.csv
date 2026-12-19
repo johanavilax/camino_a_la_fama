@@ -78,10 +78,10 @@ MISSION_M3_TITLE,Un look propio
 MISSION_M3_DESC,Compra una prenda nueva en la Tienda.
 MISSION_M3_START_1,Una estrella necesita su propio estilo. Ve a la Tienda y elige algo que diga {name}.
 MISSION_M3_END_1,Mucho mejor. La ropa habla antes que tú.
-MISSION_M4_TITLE,El chico de las gafas
-MISSION_M4_DESC,Ten una cita con Johan (en el Café Luna por la mañana).
-MISSION_M4_START_1,"Ho... hola. Perdón, ¿te tapé la luz? Soy Johan. ¿Te... te gustaría tomar un café conmigo cuando salgas? Invito yo."
-MISSION_M4_END_1,Qué chico tan tierno. Creo que me va a gustar esta ciudad.
+MISSION_M4_TITLE,El chef del café
+MISSION_M4_DESC,Ten una cita con Marco en el Café Luna.
+MISSION_M4_START_1,Oye... ¿te gustaría cenar algo cuando cierre el café? Invito yo.
+MISSION_M4_END_1,Qué noche tan bonita. Creo que me va a gustar esta ciudad.
 MISSION_M5_TITLE,Ya te conocen
 MISSION_M5_DESC,Llega al rango Local.
 MISSION_M5_START_1,Cuando llegues a 500 fans vas a ser oficialmente conocida en Brillo Bay.
@@ -212,10 +212,11 @@ MISSION_M36_TITLE,Video musical
 MISSION_M36_DESC,Graba el Video musical romántico en el faro.
 MISSION_M36_START_1,Quiero que seas la protagonista de mi video. Nadie más.
 MISSION_M36_END_1,Ya tiene diez millones de vistas. Y todos preguntan por ti.
-MISSION_M37_TITLE,Corazón dividido
-MISSION_M37_DESC,Llega a 'Saliendo' con Mateo o Rafael.
-MISSION_M37_START_1,Te veo sonreír mucho últimamente. ¿Mateo o Rafael?
-MISSION_M37_END_1,Creo que ya sé lo que siente mi corazón.
+MISSION_M37_TITLE,El chico de las gafas
+MISSION_M37_DESC,Vuelve a Brillo y ten una cita con Johan (en el Café Luna por la mañana).
+MISSION_M37_START_1,"Te veo cansada de tanto brillo. Hay un chico en el Café Luna que hizo un videojuego sobre ti. Dicen que te espera cada mañana."
+MISSION_M37_START_2,"Ho... hola. Perdón, ¿te tapé la luz? Soy Johan. ¿Te... te gustaría tomar un café conmigo? Invito yo."
+MISSION_M37_END_1,"Qué chico tan tierno. Con él no tengo que ser famosa, solo yo."
 MISSION_M38_TITLE,Backstage
 MISSION_M38_DESC,Completa 2 veces Contenido detrás de cámaras.
 MISSION_M38_START_1,Los fans quieren ver lo que pasa detrás del escenario.

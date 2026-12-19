@@ -27,7 +27,7 @@ func _character_card(grid: GridContainer, c: CharacterData) -> void:
 	row.add_child(face)
 	var info := UI.vbox(row, 6)
 	if not GameState.relationships.knows(c.id):
-		_unknown(v, info, face, loc)
+		_unknown(v, info, face, loc, GameState.has_appeared(c))
 		return
 	info.add_child(UI.label("%s  ·  %s" % [c.display_name(), GameState.relationships.level_name(c.id)], 36, UI.DARK))
 	info.add_child(UI.label(c.description(), 24, UI.MUTED))
@@ -42,10 +42,14 @@ func _character_card(grid: GridContainer, c: CharacterData) -> void:
 
 
 ## Todavía no lo conoces: silueta negra, sin nombre, y dónde encontrarlo.
-func _unknown(v: VBoxContainer, info: VBoxContainer, face: Control, loc: LocationData) -> void:
+## Si la historia aún no lo trae (appears_at), solo dice que llegará más adelante.
+func _unknown(v: VBoxContainer, info: VBoxContainer, face: Control, loc: LocationData, appeared: bool) -> void:
 	face.modulate = Color(0, 0, 0, 0.9)
 	info.add_child(UI.label(UI.t("UI_DATES_UNKNOWN_NAME"), 36, UI.DARK))
 	info.add_child(UI.label(UI.t("UI_DATES_UNKNOWN"), 24, UI.MUTED))
+	if not appeared:
+		info.add_child(UI.label(UI.t("UI_DATES_LATER"), 24, UI.DARK))
+		return
 	info.add_child(UI.label(UI.t("UI_DATES_MEET_AT") % loc.display_name(), 24, UI.DARK))
 	_go_button(v, loc)
 
@@ -75,8 +79,10 @@ func _romance_button(v: VBoxContainer, c: CharacterData) -> void:
 			return
 		GameState.RomanceResult.NOT_THE_ONE:
 			var one := Db.character(str(Db.romance.get("the_one", "")))
-			if one:
+			if one and GameState.has_appeared(one):
 				v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_FRIENDS") % one.display_name()))
+			elif one:
+				v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_WAITING")))
 		GameState.RomanceResult.LOW_AFFECTION:
 			v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_NEED_AFFECTION") % int(next["affection"])))
 		GameState.RomanceResult.NO_MONEY:

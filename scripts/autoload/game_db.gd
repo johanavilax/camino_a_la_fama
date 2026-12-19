@@ -266,6 +266,14 @@ func chapter_title(index: int) -> String:
 	return tr(chapter_keys[index]) if index < chapter_keys.size() else ""
 
 
+## Posición de una misión en la historia (-1 si no existe).
+func mission_index(id: String) -> int:
+	for i in missions.size():
+		if missions[i].id == id:
+			return i
+	return -1
+
+
 func is_first_of_chapter(m: MissionData) -> bool:
 	for other in missions:
 		if other.chapter == m.chapter:
