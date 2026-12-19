@@ -21,7 +21,13 @@ const ACC_OVER_HAIR := ["wrist", "bag", "earrings", "glasses", "hat"]
 ## por encima de la cabeza (ver tools/clothes_sheets/hoja6.py).
 const HAT_LIFT := 120.0
 
+## Punto de la cabeza (en la imagen de capas) desde donde se mece el pelo: arriba queda quieto
+## y las puntas se mueven.
+const HAIR_PIVOT := Vector2(230, 60)
+
 static var _cache := {}   # ruta -> Texture2D
+
+var hair_sway := 0.0   ## inclinación de las puntas del pelo (la pone DollView cada cuadro)
 
 
 ## ¿Se puede dibujar este look con capas? (todas las piezas que se ven tienen dibujo)
@@ -56,11 +62,22 @@ func paint() -> void:
 	var k := FIGURE_H / LAYER_FIGURE_H
 	var rect := Rect2(FEET - Vector2(LAYER_CENTER_X, LAYER_FEET_Y) * k, LAYER_SIZE * k)
 	var hat := look.garment("hat")
+	var base := Transform2D(0.0, Vector2(_s, _s), 0.0, _origin)
+	var swayed := base * _hair_transform(rect.position + HAIR_PIVOT * k)
 	for name in layers:
 		var r := rect
 		if hat != null and name == hat.art:
 			r.position.y -= HAT_LIFT * k
+		var is_hair := name == hair + "_atras" or name == hair + "_adelante"
+		canvas.draw_set_transform_matrix(swayed if is_hair else base)
 		canvas.draw_texture_rect(_texture(folder + name + ".png"), r, false)
+	canvas.draw_set_transform_matrix(base)
+
+
+## Inclina el pelo como una cortina: el punto de la cabeza queda quieto, las puntas se corren.
+func _hair_transform(pivot: Vector2) -> Transform2D:
+	var shear := Transform2D(Vector2(1, 0), Vector2(tan(hair_sway), 1), Vector2.ZERO)
+	return Transform2D(0.0, pivot) * shear * Transform2D(0.0, -pivot)
 
 
 func _accessories(slots: Array, folder: String) -> Array[String]:

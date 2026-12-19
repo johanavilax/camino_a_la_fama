@@ -80,6 +80,9 @@ art/  fonts/  scenes/  tests/  tools/
   (a la base se le quitó el moño con `tools/remove_base_bun.py`); `tools/fill_shoulder_gaps.py`
   tapa la piel que asomaba en los hombros de la camiseta.
   Prueba con capturas: `tests/armario_test.tscn`.
+- **Animaciones (solo código):** `DollView` respira, se balancea y, en la muñeca grande
+  (`hair_moves`), mece el pelo por capas (`LayeredFigure.hair_sway`). `cheer()` = saltito al tocarla
+  (`make_tappable()`), `twirl()` = vuelta con estrellas al cambiar de ropa. Cuadros: `tests/anim_test.tscn`.
 - **Escenarios:** `art/bg/<lugar>.png` (1920 x 1080). Los 22 actuales salen de una hoja de IA,
   agrandados 4x con Real-ESRGAN anime (`tools/upscale_scenes.py`).
 - **Huecos de ropa** (`data/config.json` → `slots`, agrupados en `slot_groups` para las pestañas):

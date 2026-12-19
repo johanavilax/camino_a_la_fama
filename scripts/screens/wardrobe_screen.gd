@@ -31,6 +31,7 @@ func build() -> void:
 	frame.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
 	left.add_child(frame)
 	_doll = DollView.create(GameState.look(), 330, 693, true)
+	_doll.make_tappable()
 	frame.add_child(_doll)
 	_style_summary(left)
 
@@ -102,11 +103,13 @@ func _set_slot(s: String) -> void:
 func _equip(id: String) -> void:
 	GameState.wardrobe.equip(id)
 	rebuild()
+	_doll.twirl.call_deferred()
 	app.story.check_missions()
 
 
 func _try_on(it: ClothingItem) -> void:
 	_doll.set_look(GameState.look({it.slot: it.id}))
+	_doll.twirl()
 
 
 func _ask_buy(it: ClothingItem) -> void:

@@ -42,6 +42,7 @@ func build() -> void:
 	frame.add_theme_stylebox_override("panel", UI.card_box(Color(0.22, 0.08, 0.3, 0.75), 30, 10))
 	left.add_child(frame)
 	_doll = DollView.create(_preview(), 340, 690, true)
+	_doll.make_tappable()
 	frame.add_child(_doll)
 	left.add_child(UI.button(UI.t("UI_CREATOR_START"), _start, 100, UI.GREEN))
 
