@@ -1,7 +1,7 @@
 """Quita del pelo de adelante lo que tapa las mejillas y la mandíbula (de los ojos para abajo).
 En las hojas de pelucas, por el hueco de la cara se veía el pelo de adentro; al ponerlo
-adelante quedaban manchas oscuras sobre la cara, peor con las caras nuevas (cara_N.png).
-La zona es la piel de la base y de todas las caras, rellena (labios incluidos).
+adelante quedaban manchas oscuras sobre la cara.
+La zona es la piel de la base y de las caras cara_*.png si hay, rellena (labios incluidos).
 Uso: python3 tools/clear_wig_faces.py art/doll/front"""
 import glob
 import sys

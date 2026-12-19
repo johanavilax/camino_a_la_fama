@@ -36,11 +36,6 @@ const ARM_UP := 2.35  ## radianes con los brazos arriba del todo (unos 135°)
 static var _cache := {}   # ruta -> Texture2D
 static var _split_cache := {}   # ruta -> [cuerpo, brazo izq, brazo der] (Texture2D)
 static var _masks: Array[Image] = []
-## Piel: el color de la base (Clásica) y las capas en gris que se tiñen para otros tonos.
-const BASE_SKIN := Color("#e8b08b")
-const SKIN_GRAY := 0.75   ## el mismo GRAY de tools/make_skin_masks.py
-const SKIN_PREFIX := "mascaras/piel_"
-
 static var _dyed := {}   # "ruta|#color" -> Texture2D (pelo teñido en el salón)
 ## Maquillaje del salón sobre la cara (máscaras de tools/make_face_masks.py) y cuánto se nota.
 const MAKEUP := {"shadow": ["sombra", 0.7], "blush": ["rubor", 0.45], "lips": ["labios", 1.0]}
@@ -69,10 +64,7 @@ static func can_draw(l: Look) -> bool:
 func paint() -> void:
 	var folder := Db.pose_for("").folder()
 	var hair := look.garment("hair").art
-	var skin := _skin_tint()
-	var body := _body_layers(skin)
-	var layers: Array[String] = [hair + "_atras"]
-	layers.append_array(body)
+	var layers: Array[String] = [hair + "_atras", "base"]
 	for slot in CLOTHES_ORDER:
 		var g := look.garment(slot)
 		if g != null:
@@ -102,37 +94,15 @@ func paint() -> void:
 		if arms.has(name):
 			tex = _split(folder + name + ".png", tex)[0]   # sin los brazos
 		if name == "base" and not arms.is_empty():
-			_draw_arms(base, rect, k, arms, folder, skin)   # bajo el cuerpo: el hombro queda tapado
+			_draw_arms(base, rect, k, arms, folder)   # bajo el cuerpo: el hombro queda tapado
 		var is_hair := name == hair + "_atras" or name == hair + "_adelante"
 		if is_hair and look.salon.has("hair"):
 			tex = _dye(folder + name + ".png", tex, look.garment("hair").color)
 		canvas.draw_set_transform_matrix(swayed if is_hair else base)
-		canvas.draw_texture_rect(tex, r, false, skin if name.begins_with(SKIN_PREFIX) else Color.WHITE)
-		if name == body[-1]:
+		canvas.draw_texture_rect(tex, r, false)
+		if name == "base":
 			_makeup(rect)
 	canvas.draw_set_transform_matrix(base)
-
-
-## Cuerpo y cara: la base, la cara elegida (cara_N, encima de la de la base) y, si el tono de piel
-## no es el del dibujo, las capas de piel en gris teñidas (tools/make_skin_masks.py).
-func _body_layers(skin: Color) -> Array[String]:
-	var tinted := skin != Color.WHITE
-	var out: Array[String] = ["base"]
-	if tinted:
-		out.append(SKIN_PREFIX + "base")
-	if look.face_art != "":
-		out.append(look.face_art)
-		if tinted:
-			out.append(SKIN_PREFIX + look.face_art)
-	return out
-
-
-## Color con que se tiñen las capas de piel en gris (blanco = la piel del dibujo, no se tiñe).
-func _skin_tint() -> Color:
-	var d := Vector3(look.skin.r - BASE_SKIN.r, look.skin.g - BASE_SKIN.g, look.skin.b - BASE_SKIN.b)
-	if d.length() < 0.03:
-		return Color.WHITE
-	return Color(look.skin.r / SKIN_GRAY, look.skin.g / SKIN_GRAY, look.skin.b / SKIN_GRAY)
 
 
 ## Labios, sombra y rubor del salón, pintados sobre la cara de la base.
@@ -177,8 +147,6 @@ static func _dye(path: String, tex: Texture2D, color: Color) -> Texture2D:
 ## Las capas que tienen brazo o manga (y lo que va en la mano), por nombre de dibujo.
 func _arm_layers(folder: String) -> Array[String]:
 	var out: Array[String] = ["base"]
-	if _skin_tint() != Color.WHITE:
-		out.append(SKIN_PREFIX + "base")
 	for slot in ["top", "outer"]:
 		var g := look.garment(slot)
 		if g != null:
@@ -188,23 +156,20 @@ func _arm_layers(folder: String) -> Array[String]:
 
 
 ## Dibuja los dos brazos girados desde el hombro. Las mangas van arriba de la piel.
-func _draw_arms(base: Transform2D, rect: Rect2, k: float, names: Array[String], folder: String, skin: Color) -> void:
+func _draw_arms(base: Transform2D, rect: Rect2, k: float, names: Array[String], folder: String) -> void:
 	var left: Array[Texture2D] = []
 	var right: Array[Texture2D] = []
-	var tints: Array[Color] = []
 	for name in names:
 		var parts := _split(folder + name + ".png", _texture(folder + name + ".png"))
 		left.append(parts[1])
 		right.append(parts[2])
-		tints.append(skin if name.begins_with(SKIN_PREFIX) else Color.WHITE)
 	var a := arm_raise * ARM_UP
 	for side in 2:
 		var pivot := rect.position + (ARM_PIVOT_L if side == 0 else ARM_PIVOT_R) * k
 		var turn := Transform2D(0.0, pivot) * Transform2D(a if side == 0 else -a, Vector2.ZERO) * Transform2D(0.0, -pivot)
 		canvas.draw_set_transform_matrix(base * turn)
-		var pieces := left if side == 0 else right
-		for i in pieces.size():
-			canvas.draw_texture_rect(pieces[i], rect, false, tints[i])
+		for t in (left if side == 0 else right):
+			canvas.draw_texture_rect(t, rect, false)
 
 
 ## Corta una capa en cuerpo / brazo izquierdo / brazo derecho (una vez por capa).

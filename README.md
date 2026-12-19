@@ -82,11 +82,7 @@ art/  fonts/  scenes/  tests/  tools/
   Prueba con capturas: `tests/armario_test.tscn`.
 - **Salón en la Laura por capas:** `Look.salon` dice qué se cambió; `LayeredFigure` pinta labios,
   sombra y rubor con las máscaras de `tools/make_face_masks.py` y tiñe el pelo (`_dye`). Prueba: `tests/salon_test.tscn`.
-- **Caras y tono de piel:** cada cara de `config.json` → `faces` tiene `art` (`cara_1..8`, de
-  `tools/make_faces.py`, que alinea las cabezas de la hoja 9 con los ojos de la base). El tono se pinta
-  por código: `tools/make_skin_masks.py` deja la piel en gris (`mascaras/piel_*`) y `LayeredFigure`
-  la tiñe con `skin`. Después de rehacer caras, corre `tools/clear_wig_faces.py` (borra pelo de
-  pelucas que tapaba la cara). Prueba: `tests/faces_test.tscn`.
+- **Pelucas:** `tools/clear_wig_faces.py` borra el pelo de las pelucas que tapaba la cara.
 - **Traje de Johan en la boda:** `life.json` → `romance.groom_suits` (dibujos `art/people/johan_boda_N`,
   cortados con `tools/cut_people_sheet.py`); Citas pide elegirlo antes de la boda y se guarda en
   `Relationships.groom_suit`. Prueba: `tests/boda_test.tscn`.
