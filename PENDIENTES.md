@@ -25,9 +25,10 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 7. **Parpadeo** de los personajes (ya respiran, se balancean, mecen el pelo, saltan al tocarlas y dan
    una vuelta al cambiar de ropa; para parpadear falta una capa de ojos cerrados por cara). Ajustar reglas
    de los elementos visuales (pendiente de Johan).
-8. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
-9. **Detalles de mascotas**: el conejo tiene un borde oscuro y el loro una rama suelta.
-10. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).
+9. **Aviso de energía llena con la app cerrada** (notificación del sistema: necesita plugins nativos).
+10. **Detalles de mascotas**: desbloqueo por rangos ya implementado; el conejo tiene un borde oscuro
+    y el loro una rama suelta.
+11. **Instalarlo en el iPhone de ella** (con cuenta gratis la app dura 7 días).
 
 ## Por confirmar con Johan
 
