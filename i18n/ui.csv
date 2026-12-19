@@ -28,6 +28,11 @@ UI_CONTEST_WON,Ganados: %d de %d duelos
 UI_CONTINUE,Continuar
 UI_CONTINUE_DATE,Continuar cita
 UI_DATES_HINT,Conoce gente en la ciudad. Cada cita sube el afecto; vestirte con el estilo de la cita da más.
+UI_DATES_UNKNOWN_NAME,???
+UI_DATES_UNKNOWN,Todavía no lo conoces.
+UI_DATES_MEET_AT,Lo puedes conocer en %s
+UI_ROMANCE_WAITING,Tu corazón espera a alguien especial
+UI_DATES_LATER,Aparecerá más adelante en tu historia.
 UI_DATE_DETAILS,Cita: %s  ·  Estilo: %s  ·  %d de energía
 UI_DATE_DONE,¡Qué buena cita!
 UI_DATE_DONE_BODY,"%s con %s

@@ -23,6 +23,7 @@ func _ready() -> void:
 	_test_minigames()
 	_test_location_scenes()
 	_test_wardrobe_layer_art()
+	_test_met()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -136,6 +137,47 @@ func _test_wardrobe_layer_art() -> void:
 		for layer_name in layer_names:
 			check(FileAccess.file_exists("res://art/doll/front/%s.png" % layer_name),
 				"existe la capa %s para %s" % [layer_name, item.id])
+
+
+func _test_met() -> void:
+	var r := GameState.relationships
+	var before := {}
+	r.save_into(before)   # las otras pruebas siguen con la pareja de antes
+	r.reset()
+	check(not r.knows("julien"), "al empezar no conoces a nadie")
+	r.meet("julien")
+	check(r.knows("julien"), "conocerlo en un lugar lo desbloquea en Citas")
+	var d := {}
+	r.save_into(d)
+	r.reset()
+	r.load_from(d)
+	check(r.knows("julien"), "se guarda a quién conociste")
+	r.reset()
+	r.add("marco", 5)
+	check(r.knows("marco"), "con afecto ya lo conoces (partidas viejas)")
+	# Johan llega a mitad de la historia (misión m37), no antes.
+	var st := GameState.story
+	var saved_index := st.mission_index
+	var johan := Db.character("johan")
+	var mid := Db.mission_index("m37")
+	check(mid > 0 and str(Db.missions[mid].goal.get("char", "")) == "johan", "la misión m37 es la cita con Johan")
+	check(absi(mid - Db.missions.size() / 2) <= 3, "Johan aparece más o menos a la mitad de la historia")
+	r.reset()
+	st.mission_index = 0
+	check(not GameState.has_appeared(johan), "al empezar Johan todavía no sale")
+	var where := johan.location_at("morning")
+	check(not Db.characters_at(where, "morning").filter(func(c): return c.id == "johan").is_empty(), "Johan tiene su lugar por la mañana")
+	check(not GameState.side_story_for("johan") and GameState.sides.status(Db.side_story("cupid"), 9) == SideStories.Status.LOCKED,
+		"la historia de Mafe con Johan espera a la mitad")
+	st.mission_index = mid
+	check(GameState.has_appeared(johan), "en la misión m37 Johan ya sale")
+	check(GameState.sides.status(Db.side_story("cupid"), 9) == SideStories.Status.AVAILABLE, "y la historia de Mafe se abre")
+	st.mission_index = 0
+	r.add("johan", 5)
+	check(GameState.has_appeared(johan), "en partidas viejas con afecto Johan sigue saliendo")
+	st.mission_index = saved_index
+	r.reset()
+	r.load_from(before)
 
 
 func _test_save_round_trip() -> void:

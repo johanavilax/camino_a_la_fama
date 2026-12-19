@@ -26,6 +26,9 @@ func _character_card(grid: GridContainer, c: CharacterData) -> void:
 	var face := PersonArt.full(c.id, c.look, 120, 200)
 	row.add_child(face)
 	var info := UI.vbox(row, 6)
+	if not GameState.relationships.knows(c.id):
+		_unknown(v, info, face, loc, GameState.has_appeared(c))
+		return
 	info.add_child(UI.label("%s  ·  %s" % [c.display_name(), GameState.relationships.level_name(c.id)], 36, UI.DARK))
 	info.add_child(UI.label(c.description(), 24, UI.MUTED))
 	var bar := UI.bar(UI.PINK, 22)
@@ -35,6 +38,23 @@ func _character_card(grid: GridContainer, c: CharacterData) -> void:
 	info.add_child(UI.label(UI.t("UI_AFFECTION_AT") % [GameState.relationships.of(c.id), loc.display_name()], 24, UI.DARK))
 	info.add_child(UI.label(StoryDirector.where_text(c).get_slice("\n", 1), 20, UI.MUTED))
 	_romance_button(v, c)
+	_go_button(v, loc)
+
+
+## Todavía no lo conoces: silueta negra, sin nombre, y dónde encontrarlo.
+## Si la historia aún no lo trae (appears_at), solo dice que llegará más adelante.
+func _unknown(v: VBoxContainer, info: VBoxContainer, face: Control, loc: LocationData, appeared: bool) -> void:
+	face.modulate = Color(0, 0, 0, 0.9)
+	info.add_child(UI.label(UI.t("UI_DATES_UNKNOWN_NAME"), 36, UI.DARK))
+	info.add_child(UI.label(UI.t("UI_DATES_UNKNOWN"), 24, UI.MUTED))
+	if not appeared:
+		info.add_child(UI.label(UI.t("UI_DATES_LATER"), 24, UI.DARK))
+		return
+	info.add_child(UI.label(UI.t("UI_DATES_MEET_AT") % loc.display_name(), 24, UI.DARK))
+	_go_button(v, loc)
+
+
+func _go_button(v: VBoxContainer, loc: LocationData) -> void:
 	if not GameState.is_location_open(loc):
 		v.add_child(UI.disabled_button(UI.t("UI_OPENS_AT_RANK") % GameState.fame.rank_name(loc.min_rank)))
 	elif loc.city_id != GameState.current_city:
@@ -59,8 +79,10 @@ func _romance_button(v: VBoxContainer, c: CharacterData) -> void:
 			return
 		GameState.RomanceResult.NOT_THE_ONE:
 			var one := Db.character(str(Db.romance.get("the_one", "")))
-			if one:
+			if one and GameState.has_appeared(one):
 				v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_FRIENDS") % one.display_name()))
+			elif one:
+				v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_WAITING")))
 		GameState.RomanceResult.LOW_AFFECTION:
 			v.add_child(UI.disabled_button(UI.t("UI_ROMANCE_NEED_AFFECTION") % int(next["affection"])))
 		GameState.RomanceResult.NO_MONEY:

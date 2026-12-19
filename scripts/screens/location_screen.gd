@@ -63,6 +63,8 @@ func build() -> void:
 	if people.is_empty():
 		return
 	var who := people[zone]
+	if who.character and who.character.dateable:
+		GameState.relationships.meet(who.character.id)
 	app.zoom_location_bg(location.bg, (zone % 3) + 1, 0.5 if people.size() <= 1 else float(zone) / float(people.size() - 1), zone % 2 == 0)
 	_zone_title(people)
 

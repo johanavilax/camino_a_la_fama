@@ -51,6 +51,7 @@ var _loading := false
 
 
 func _ready() -> void:
+	sides.progress = story
 	for part in parts():
 		part.changed.connect(_on_part_changed)
 	fame.rank_reached.connect(func(_r: int) -> void: energy.refill())
@@ -326,7 +327,17 @@ func complete_mission() -> MissionData:
 
 ## Quién está ahora en un lugar (según la hora del día).
 func people_at(location_id: String) -> Array[CharacterData]:
-	return Db.characters_at(location_id, Clock.period())
+	var out: Array[CharacterData] = []
+	for c in Db.characters_at(location_id, Clock.period()):
+		if has_appeared(c):
+			out.append(c)
+	return out
+
+
+## Si esta persona ya salió en la historia (algunos llegan a mitad, como Johan).
+## En partidas viejas, quien ya tiene afecto cuenta como aparecido.
+func has_appeared(c: CharacterData) -> bool:
+	return story.reached(c.appears_at) or relationships.of(c.id) > 0
 
 
 ## Dónde está ahora una persona.

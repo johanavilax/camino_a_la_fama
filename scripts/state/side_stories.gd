@@ -6,6 +6,7 @@ enum Status { LOCKED, AVAILABLE, ACTIVE, DONE }
 
 var step := {}                 # id de historia -> paso actual (solo las empezadas)
 var done: Array[String] = []
+var progress: StoryProgress   # para las historias que esperan a una misión (min_mission)
 
 
 func reset() -> void:
@@ -18,7 +19,8 @@ func status(s: SideStory, rank: int) -> Status:
 		return Status.DONE
 	if step.has(s.id):
 		return Status.ACTIVE
-	return Status.AVAILABLE if rank >= s.min_rank else Status.LOCKED
+	var story_ok := progress == null or progress.reached(s.min_mission)
+	return Status.AVAILABLE if rank >= s.min_rank and story_ok else Status.LOCKED
 
 
 func step_index(s: SideStory) -> int:

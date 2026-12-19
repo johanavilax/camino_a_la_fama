@@ -70,6 +70,15 @@ func _ready() -> void:
 	await _wait(2)
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png("/tmp/shots/armario_8_ciudad.png")
+	GameState.relationships.reset()
+	GameState.relationships.meet("marco")
+	GameState.story.mission_index = 0
+	app.go(DatesScreen.new())
+	await _wait(5)
+	_close_all()
+	await _wait(2)
+	await RenderingServer.frame_post_draw
+	get_viewport().get_texture().get_image().save_png("/tmp/shots/armario_10_citas.png")
 	print("armario_test: OK")
 	get_tree().quit()
 
