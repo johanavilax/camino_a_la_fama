@@ -12,6 +12,7 @@ const LEGACY_ACCESSORY := {"sunglasses": "glasses", "hat": "hat", "earrings": "e
 
 @export var male := false
 @export var skin := Color("#e8b08b")
+@export var body_art := ""   ## capa del cuerpo de la Laura por piezas (vacío = base)
 @export var eyes := Color("#6b3f22")
 @export var lips := Color("#c8466a")
 @export var garments := {}   # slot -> Garment

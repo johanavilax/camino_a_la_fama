@@ -64,7 +64,8 @@ static func can_draw(l: Look) -> bool:
 func paint() -> void:
 	var folder := Db.pose_for("").folder()
 	var hair := look.garment("hair").art
-	var layers: Array[String] = [hair + "_atras", "base"]
+	var body := _body(folder)
+	var layers: Array[String] = [hair + "_atras", body]
 	for slot in CLOTHES_ORDER:
 		var g := look.garment(slot)
 		if g != null:
@@ -93,14 +94,14 @@ func paint() -> void:
 		var tex := _texture(folder + name + ".png")
 		if arms.has(name):
 			tex = _split(folder + name + ".png", tex)[0]   # sin los brazos
-		if name == "base" and not arms.is_empty():
+		if name == body and not arms.is_empty():
 			_draw_arms(base, rect, k, arms, folder)   # bajo el cuerpo: el hombro queda tapado
 		var is_hair := name == hair + "_atras" or name == hair + "_adelante"
 		if is_hair and look.salon.has("hair"):
 			tex = _dye(folder + name + ".png", tex, look.garment("hair").color)
 		canvas.draw_set_transform_matrix(swayed if is_hair else base)
 		canvas.draw_texture_rect(tex, r, false)
-		if name == "base":
+		if name == body:
 			_makeup(rect)
 	canvas.draw_set_transform_matrix(base)
 
@@ -144,9 +145,16 @@ static func _dye(path: String, tex: Texture2D, color: Color) -> Texture2D:
 	return out
 
 
+## El cuerpo según la cara elegida (base_piel_N, mismo cuerpo con otro tono y otra cara); si no, la base.
+func _body(folder: String) -> String:
+	if look.body_art != "" and ResourceLoader.exists(folder + look.body_art + ".png"):
+		return look.body_art
+	return "base"
+
+
 ## Las capas que tienen brazo o manga (y lo que va en la mano), por nombre de dibujo.
 func _arm_layers(folder: String) -> Array[String]:
-	var out: Array[String] = ["base"]
+	var out: Array[String] = [_body(folder)]
 	for slot in ["top", "outer"]:
 		var g := look.garment(slot)
 		if g != null:

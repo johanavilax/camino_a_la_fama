@@ -576,7 +576,25 @@
   "engaged_stars": 5,
   "wedding_fans": 40000,
   "wedding_stars": 15,
-  "the_one": "johan"
+  "the_one": "johan",
+  "groom_suits": [
+   {
+    "art": "johan_boda_1",
+    "name": "SUIT_TUX"
+   },
+   {
+    "art": "johan_boda_2",
+    "name": "SUIT_NAVY"
+   },
+   {
+    "art": "johan_boda_3",
+    "name": "SUIT_GREY"
+   },
+   {
+    "art": "johan_boda_4",
+    "name": "SUIT_CREAM"
+   }
+  ]
  },
  "feed": {
   "selfie_energy": 3,

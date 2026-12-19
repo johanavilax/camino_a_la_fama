@@ -159,7 +159,9 @@ func romance(c: CharacterData) -> void:
 		row.add_theme_constant_override("separation", -40)
 		v.add_child(row)
 		row.add_child(PersonArt.full(GameState.art_id(), GameState.look(), 260, 540, true))
-		row.add_child(PersonArt.full(c.id, c.look, 260, 540, true))
+		var groom := GameState.relationships.groom_suit
+		var art := groom if stage == Relationships.Stage.MARRIED and groom != "" else c.id
+		row.add_child(PersonArt.full(art, c.look, 260, 540, true))
 		v.add_child(UI.label(UI.with_name(UI.t("UI_ROMANCE_BODY_%d" % stage) % c.display_name()), 30, UI.DARK, HORIZONTAL_ALIGNMENT_CENTER))
 		var b := UI.button(UI.t("UI_ROMANCE_OK"), app.overlays.close.bind(dim, check_missions), 90)
 		v.add_child(b)

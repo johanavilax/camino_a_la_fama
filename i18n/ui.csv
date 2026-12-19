@@ -375,3 +375,9 @@ MINI_MAKEUP_SHADE_BERRY,Vino
 UI_DEDICATION_TITLE,Para Laura
 UI_DEDICATION_OPEN,Leer dedicatoria
 UI_DEDICATION_BODY,"Laura, este juego nació de todo lo que admiro de ti: tu alegría, tu fuerza y la forma en que haces especial hasta un día cualquiera. Ojalá cada estrella te recuerde cuánto te quiero. Con todo mi amor, Johan."
+UI_GROOM_TITLE,¿Qué traje usa Johan en la boda?
+UI_GROOM_HINT,Elige el que más te guste. Así sale en la boda.
+SUIT_TUX,Esmoquin negro
+SUIT_NAVY,Traje azul marino
+SUIT_GREY,Traje gris con rosa
+SUIT_CREAM,Traje crema y dorado
