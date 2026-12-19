@@ -35,6 +35,9 @@ static func price(kind: String, hex: String) -> Array:
 func apply_to(l: Look, preview: Dictionary = {}) -> void:
 	var c := colors.duplicate()
 	c.merge(preview, true)
+	for k in KINDS:
+		if str(c.get(k, "")) != "":
+			l.salon[k] = true
 	if str(c.get("lips", "")) != "":
 		l.lips = Color(str(c["lips"]))
 	if str(c.get("shadow", "")) != "":

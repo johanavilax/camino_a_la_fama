@@ -25,6 +25,7 @@ func _ready() -> void:
 	_test_wardrobe_layer_art()
 	_test_coffee_limit()
 	_test_met()
+	_test_salon_marks()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -138,6 +139,12 @@ func _test_wardrobe_layer_art() -> void:
 		for layer_name in layer_names:
 			check(FileAccess.file_exists("res://art/doll/front/%s.png" % layer_name),
 				"existe la capa %s para %s" % [layer_name, item.id])
+
+
+func _test_salon_marks() -> void:
+	var l := GameState.look({}, {"lips": "#ff6fa8", "hair": "#e2c27a"})
+	check(l.salon.has("lips") and l.salon.has("hair") and not l.salon.has("blush"),
+		"el salón marca en el Look lo que se cambió (la Laura por capas lo pinta encima)")
 
 
 func _test_met() -> void:

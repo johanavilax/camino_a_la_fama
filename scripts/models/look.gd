@@ -20,6 +20,9 @@ const LEGACY_ACCESSORY := {"sunglasses": "glasses", "hat": "hat", "earrings": "e
 @export var eye_tilt := 0.0              # > 0 ojos más rasgados hacia arriba
 @export var shadow := Color(0.78, 0.36, 0.62, 0.45)
 @export var blush := Color(1, 0.4, 0.5)   ## color del rubor (el salón de belleza lo cambia)
+## Lo que se cambió en el salón ("lips", "shadow", "blush", "hair" -> true). La Laura por capas
+## tiene el maquillaje pintado en su dibujo: solo le pone encima lo que diga acá.
+@export var salon := {}
 @export var brows := Color("#4a2c1c")
 @export var freckles := false
 @export var mole := false
