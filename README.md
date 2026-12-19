@@ -83,6 +83,10 @@ art/  fonts/  scenes/  tests/  tools/
 - **Salón en la Laura por capas:** `Look.salon` dice qué se cambió; `LayeredFigure` pinta labios,
   sombra y rubor con las máscaras de `tools/make_face_masks.py` y tiñe el pelo (`_dye`). Prueba: `tests/salon_test.tscn`.
 - **Pelucas:** `tools/clear_wig_faces.py` borra el pelo de las pelucas que tapaba la cara.
+- **Tono de piel y cara:** cada cara de `config.json` → `faces` puede tener `art` = un cuerpo entero
+  (`base_piel_1..6`, hoja 12 de IA, acomodados a la base con `tools/fit_skin_sheet.py`). `FaceData`
+  lo pasa a `Look.body_art` y `LayeredFigure` lo dibuja en lugar de `base`; la ropa, los brazos y el
+  maquillaje usan las mismas máscaras porque el cuerpo cae en el mismo lugar. Prueba: `tests/faces_test.tscn`.
 - **Traje de Johan en la boda:** `life.json` → `romance.groom_suits` (dibujos `art/people/johan_boda_N`,
   cortados con `tools/cut_people_sheet.py`); Citas pide elegirlo antes de la boda y se guarda en
   `Relationships.groom_suit`. Prueba: `tests/boda_test.tscn`.

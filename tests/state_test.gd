@@ -27,6 +27,7 @@ func _ready() -> void:
 	_test_met()
 	_test_salon_marks()
 	_test_groom_suit()
+	_test_face_bodies()
 	_test_save_round_trip()
 	SaveGame.erase(GameState.save_path)
 	print("state_test: ", "OK" if failures == 0 else "%d fallos" % failures)
@@ -157,6 +158,15 @@ func _test_groom_suit() -> void:
 		check(PersonArt.has_art(str(suit["art"])), "hay dibujo del traje " + str(suit["art"]))
 	r.reset()
 	r.load_from(before)
+
+
+func _test_face_bodies() -> void:
+	for f in Db.faces:
+		var l := Look.new()
+		f.apply_to(l)
+		check(l.body_art == f.art, "la cara %s pone su cuerpo en el Look" % f.id)
+		if f.art != "":
+			check(FileAccess.file_exists("res://art/doll/front/%s.png" % f.art), "existe el cuerpo " + f.art)
 
 
 func _test_salon_marks() -> void:
