@@ -60,9 +60,9 @@ func cheer() -> void:
 	Fx.hop(self, 0.04)
 	if _layered and arm_raise == 0.0:
 		var tw := create_tween()
-		tw.tween_property(self, "arm_raise", 1.0, 0.16).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-		tw.tween_interval(0.3)
-		tw.tween_property(self, "arm_raise", 0.0, 0.3).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		tw.tween_property(self, "arm_raise", 1.0, 0.3).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		tw.tween_interval(0.5)
+		tw.tween_property(self, "arm_raise", 0.0, 0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 
 
 ## Da una vuelta (se angosta y vuelve) y brilla: para cuando cambia de ropa.

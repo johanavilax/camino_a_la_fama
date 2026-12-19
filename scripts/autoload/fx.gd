@@ -81,8 +81,8 @@ func hop(c: Control, height_part := 0.05) -> void:
 		return
 	var y := c.position.y
 	var tw := c.create_tween()
-	tw.tween_property(c, "position:y", y - c.size.y * height_part, 0.16).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
-	tw.tween_property(c, "position:y", y, 0.26).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
+	tw.tween_property(c, "position:y", y - c.size.y * height_part, 0.28).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
+	tw.tween_property(c, "position:y", y, 0.42).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
 	c.set_meta("hop_tween", tw)
 	star_burst(c.get_global_rect().get_center() - Vector2(0, c.size.y * 0.2), 10)
 
