@@ -1,4 +1,4 @@
-# Camino a la Fama: pendientes (actualizado 18 dic 2026)
+# Camino a la Fama: pendientes (actualizado 19 dic 2026)
 
 Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió de esta lista
 (queda en la historia de git y en el resumen del final).
@@ -14,8 +14,9 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 2. **Tono de piel y caras de Laura por piezas.** El tono de piel se puede sacar por código (ya
    probado: falta pulir manchitas en el cuello en los tonos oscuros) y conectarlo con la cara que se
    elige al crear. Las formas de cara necesitan una hoja de IA de 4 a 6 cabezas.
-3. **Salón de belleza con la Laura nueva.** Maquillaje (labios, sombra, rubor) y tinte de pelo como
-   cambios de color sobre las capas. El tinte ya se puede: `tools/recolor_layers.py`.
+3. **Historia: los otros chicos después de Johan.** Johan llega en la misión 37 (capítulo 8). Después
+   siguen citas de misión con Ethan (m43), Dante (m52, m54), Julien (m58) y Luca (m67), que chocan con
+   que él es el elegido. Idea: que sean amigos, trabajo o celos de Johan, no citas románticas.
 4. **Personajes con el arte nuevo.** Prompts entregados: amigas + Johan + Sam en una imagen, y las
    rivales del Duelo de Estilo (Sienna Vale, Mía Castell, Ivy Dalloway, Camila Ferré) con 5 looks,
    uno por estilo, para usar en las batallas de outfits. Faltan sus imágenes y meterlas al juego.
@@ -40,7 +41,9 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 
 ## Ya hecho (resumen)
 
-Laura por piezas en el Armario y la ciudad; 10 prendas con nuevas capas y tres colores de pelo largo;
+Laura por piezas en el Armario y la ciudad; salón (maquillaje y tinte) en la Laura por capas;
+Johan a mitad de la historia y chicos sin conocer en negro en Citas; animaciones (saltito con brazos
+arriba al conseguir algo); fans de selfies que llegan de a poco; perfil "testing" para probar todo; 10 prendas con nuevas capas y tres colores de pelo largo;
 prueba de referencias de capas; aviso de energía ya no se hereda entre partidas; 22 fondos nuevos;
 tutorial corto; muebles arrastrables;
 citas con minijuegos románticos; respiración; arte IA de personajes, clientes y mascotas; Johan como
