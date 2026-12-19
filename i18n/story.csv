@@ -233,14 +233,16 @@ MISSION_M41_TITLE,Aterrizaje
 MISSION_M41_DESC,Viaja a Ciudad Aurora.
 MISSION_M41_START_1,Ciudad Aurora. Aquí se hacen o se rompen las carreras. ¿Lista?
 MISSION_M41_END_1,Tantas luces... y ninguna me conoce todavía.
+MISSION_M41_END_2,No importa cuántas ciudades recorramos. Estoy contigo y voy a ayudarte a brillar.
+MISSION_M41_END_3,Yo también voy contigo. Ya estoy armando la lista de contactos; tú solo preocúpate por brillar.
 MISSION_M42_TITLE,Autógrafos
 MISSION_M42_DESC,Completa la Firma de autógrafos en Plaza Aurora.
 MISSION_M42_START_1,Una tienda en Plaza Aurora organizó una firma de autógrafos. Veremos si alguien viene...
 MISSION_M42_END_1,¡Había fila de tres cuadras! Ciudad Aurora ya te conoce.
-MISSION_M43_TITLE,El genio tímido
-MISSION_M43_DESC,Ten una cita con Ethan.
-MISSION_M43_START_1,Hola... ¿cenarías conmigo? Prometo no hablar solo de programación.
-MISSION_M43_END_1,Habló de programación toda la noche. Y me encantó.
+MISSION_M43_TITLE,Amigos entre líneas
+MISSION_M43_DESC,Completa la historia de amistad con Ethan.
+MISSION_M43_START_1,Tengo una app para la carrera benéfica del estadio. ¿Me ayudas a probarla?
+MISSION_M43_END_1,Probamos la app juntos y ahora Ethan y yo somos buenos amigos.
 MISSION_M44_TITLE,Pantallas gigantes
 MISSION_M44_DESC,Aparece en el Anuncio en las pantallas gigantes.
 MISSION_M44_START_1,Glow Cosmetics quiere tu cara en todas las pantallas de Plaza Aurora.
@@ -252,6 +254,7 @@ MISSION_M45_END_1,Ahora sí. Lista para cualquier alfombra.
 MISSION_M46_TITLE,El casting
 MISSION_M46_DESC,Completa el Casting para una película.
 MISSION_M46_START_1,"¡Estudios Horizonte te llamó para un casting! Película de verdad, {name}."
+MISSION_M46_START_2,Repasé tus escenas contigo en el camino. Respira. Sabes hacerlo.
 MISSION_M46_END_1,Me dijeron que hiciste el mejor casting del año. ¿Sabías que yo también estoy en la película?
 MISSION_M47_TITLE,En el set
 MISSION_M47_DESC,Completa el Rodaje de tu primera película.
@@ -273,18 +276,19 @@ MISSION_M51_TITLE,Medio tiempo
 MISSION_M51_DESC,Haz el Show del medio tiempo en el Estadio Aurora.
 MISSION_M51_START_1,¡LA FINAL! Quieren que hagas el show del medio tiempo. Ochenta mil personas.
 MISSION_M51_END_1,Jugué la final y lo único de lo que habla la gente es tu show.
-MISSION_M52_TITLE,El goleador
-MISSION_M52_DESC,Ten 2 citas con Dante.
-MISSION_M52_START_1,"Oye, estrella. ¿Un picnic en el estadio vacío? Solo tú y yo."
-MISSION_M52_END_1,Me enseñó a patear un penal. Lo fallé. Igual fue perfecto.
+MISSION_M52_TITLE,Trabajo en equipo
+MISSION_M52_DESC,Completa 2 veces el trabajo de cantar el himno en el estadio.
+MISSION_M52_START_1,El club necesita una voz para el himno en dos partidos. ¿Te sumas al equipo?
+MISSION_M52_END_1,Dante y yo celebramos dos partidos increíbles. Fue genial trabajar juntos.
 MISSION_M53_TITLE,Año nuevo
 MISSION_M53_DESC,Celebra la Fiesta de año nuevo en las alturas.
 MISSION_M53_START_1,La fiesta de año nuevo más exclusiva de Aurora. Y tú eres la invitada de honor.
 MISSION_M53_END_1,"Feliz año nuevo, Ciudad Aurora. Este va a ser mi año."
-MISSION_M54_TITLE,Amor en la ciudad
-MISSION_M54_DESC,Llega a 'Pareja' con alguien de Aurora (Ethan o Dante).
-MISSION_M54_START_1,"La ciudad es enorme, pero hay alguien que la hace pequeña, ¿verdad?"
-MISSION_M54_END_1,No sabía que el amor se sentía así de bonito.
+MISSION_M54_TITLE,Un poco de celos
+MISSION_M54_DESC,Fortalece tu relación con Johan: alcanza 60 de afecto.
+MISSION_M54_START_1,A veces me da un poco de celos verte tan cerca de Ethan y Dante. Sé que son tus amigos y no quiero decidir por ti.
+MISSION_M54_START_2,No tienes que competir con nadie. Eres mi pareja y te elijo todos los días.
+MISSION_M54_END_1,Gracias por decírmelo. Confío en ti y me encanta verte brillar.
 MISSION_M55_TITLE,Superestrella
 MISSION_M55_DESC,Llega al rango Superestrella.
 MISSION_M55_START_1,"Un millón de fans. Si llegas, te espera Isla Lumière: la capital de la moda."
@@ -293,14 +297,16 @@ MISSION_M56_TITLE,"Bonjour, Lumière"
 MISSION_M56_DESC,Viaja a Isla Lumière.
 MISSION_M56_START_1,Isla Lumière. Yo empecé mi carrera ahí. Ahora te toca a ti.
 MISSION_M56_END_1,"Esto parece un sueño. Calles de piedra, flores y moda en cada esquina."
+MISSION_M56_END_2,Ya encontré un taller donde podremos prepararte para la Semana de la Moda.
+MISSION_M56_END_3,La ciudad es preciosa. Pero lo mejor es recorrerla a tu lado.
 MISSION_M57_TITLE,Café des Artistes
 MISSION_M57_DESC,Da la Entrevista para revista internacional.
 MISSION_M57_START_1,La revista más importante del mundo quiere entrevistarte. En el Café des Artistes.
 MISSION_M57_END_1,"Te dieron doce páginas. A mí me dieron media, hace treinta años."
 MISSION_M58_TITLE,El diseñador
-MISSION_M58_DESC,Ten una cita con Julien.
-MISSION_M58_START_1,Diseñé un vestido pensando en ti. ¿Vienes a mi atelier a probártelo?
-MISSION_M58_END_1,Me quedó perfecto. Como si me conociera desde siempre.
+MISSION_M58_DESC,Completa la colaboración profesional de Julien.
+MISSION_M58_START_1,Quiero que trabajemos juntos en mi nueva colección. Tu estilo es justo lo que necesita.
+MISSION_M58_END_1,La colección de Julien fue un éxito. Y gané un amigo extraordinario.
 MISSION_M59_TITLE,Primera pasarela
 MISSION_M59_DESC,Abre el desfile principal de la Semana de la Moda.
 MISSION_M59_START_1,Maison Céleste quiere que abras su desfile. Camina como te enseñé el primer día.
@@ -332,11 +338,13 @@ MISSION_M65_END_1,Leyenda. Hace tanto tiempo eras la chica del café...
 MISSION_M66_TITLE,El castillo
 MISSION_M66_DESC,Asiste a la Gala real en el castillo.
 MISSION_M66_START_1,La familia Lumière te invitó a su gala. Es la invitación más difícil del mundo.
+MISSION_M66_START_2,Revisé el programa y preparé un plan. Tú disfruta la gala; yo estaré pendiente de todo.
+MISSION_M66_START_3,"Si necesitas tomar aire, estaré esperándote en el jardín."
 MISSION_M66_END_1,"Mi familia no habla de otra cosa. Yo tampoco, si te soy sincero."
 MISSION_M67_TITLE,El heredero
-MISSION_M67_DESC,Ten 2 citas con Luca.
-MISSION_M67_START_1,¿Me concedes un baile en el salón de los espejos?
-MISSION_M67_END_1,Bailamos hasta que salió el sol.
+MISSION_M67_DESC,Completa la historia de amistad con Luca.
+MISSION_M67_START_1,¿Quieres ver el jardín del castillo conmigo? Quiero compartirlo contigo como amigo.
+MISSION_M67_END_1,Ahora tengo un amigo en el castillo. Johan y yo seguimos eligiéndonos.
 MISSION_M68_TITLE,Cuento de hadas
 MISSION_M68_DESC,Completa la Sesión de cuento de hadas.
 MISSION_M68_START_1,Revista Corona quiere una portada de cuento de hadas en los jardines del castillo.
@@ -577,3 +585,15 @@ SIDE_GIRLS_7_2,Primero playa y luego club. ¡Todas juntas!
 SIDE_GIRLS_8_1,"Mírate, juntaste a todas. Por eso eres mi mejor amiga."
 SIDE_GIRLS_8_2,Por eso y porque te presto ropa.
 SIDE_GIRLS_8_3,¡Por la mejor noche de chicas de la historia!
+SIDE_ETHAN_FRIEND_TITLE,Código con causa
+SIDE_ETHAN_FRIEND_DESC,Ethan quiere compartir contigo un proyecto solidario.
+SIDE_ETHAN_FRIEND_1_1,La app para la carrera está lista. ¿Me ayudas a probarla como amiga?
+SIDE_ETHAN_FRIEND_1_2,Me gusta trabajar contigo. Lo mejor de este proyecto es que ahora tengo un gran amigo.
+SIDE_JULIEN_WORK_TITLE,Una colección en equipo
+SIDE_JULIEN_WORK_DESC,Julien quiere que colabores en su nueva colección de moda.
+SIDE_JULIEN_WORK_1_1,Quiero que trabajemos juntos en una colección. Tu estilo me inspira y sé que haremos un gran equipo.
+SIDE_JULIEN_WORK_1_2,Me encanta trabajar contigo y me alegra que seamos amigos.
+SIDE_LUCA_FRIEND_TITLE,Amigos en el castillo
+SIDE_LUCA_FRIEND_DESC,Luca quiere compartir contigo el castillo como amigo.
+SIDE_LUCA_FRIEND_1_1,Lo del baile era una invitación amistosa. Sé que Johan es tu pareja y lo respeto.
+SIDE_LUCA_FRIEND_1_2,Me hace feliz que ya seamos amigos. Johan es la persona que elegí.

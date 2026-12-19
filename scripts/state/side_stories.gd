@@ -37,6 +37,16 @@ func current_step(s: SideStory, rank: int) -> SideStep:
 
 ## La historia que esta persona tiene para ti ahora (primero las empezadas), o null.
 func story_for(character_id: String, rank: int) -> SideStory:
+	if progress != null:
+		var mission := progress.current()
+		if mission != null:
+			for s in Db.side_stories:
+				if s.min_mission != mission.id:
+					continue
+				var current := current_step(s, rank)
+				if current != null and current.who == character_id:
+					return s
+
 	var found: SideStory = null
 	for s in Db.side_stories:
 		var cur := current_step(s, rank)

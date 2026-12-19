@@ -1162,6 +1162,14 @@
     {
      "who": "{name}",
      "text": "MISSION_M41_END_1"
+    },
+    {
+     "who": "CHAR_JOHAN_NAME",
+     "text": "MISSION_M41_END_2"
+    },
+    {
+     "who": "CHAR_MAFE_NAME",
+     "text": "MISSION_M41_END_3"
     }
    ]
   },
@@ -1198,8 +1206,8 @@
    "title": "MISSION_M43_TITLE",
    "desc": "MISSION_M43_DESC",
    "goal": {
-    "type": "date",
-    "char": "ethan",
+    "type": "side_story",
+    "story": "ethan_friend",
     "count": 1
    },
    "reward": {
@@ -1289,6 +1297,10 @@
     {
      "who": "SPEAKER_DEX",
      "text": "MISSION_M46_START_1"
+    },
+    {
+     "who": "CHAR_MAFE_NAME",
+     "text": "MISSION_M46_START_2"
     }
    ],
    "end": [
@@ -1437,8 +1449,8 @@
    "title": "MISSION_M52_TITLE",
    "desc": "MISSION_M52_DESC",
    "goal": {
-    "type": "date",
-    "char": "dante",
+    "type": "job",
+    "job": "estadio_himno",
     "count": 2
    },
    "reward": {
@@ -1492,23 +1504,26 @@
    "goal": {
     "type": "affection_any",
     "chars": [
-     "ethan",
-     "dante"
+     "johan"
     ],
-    "value": 100
+    "value": 60
    },
    "reward": {
     "stars": 5
    },
    "start": [
     {
-     "who": "SPEAKER_VALENTINA_ROUX",
+     "who": "CHAR_JOHAN_NAME",
      "text": "MISSION_M54_START_1"
+    },
+    {
+     "who": "{name}",
+     "text": "MISSION_M54_START_2"
     }
    ],
    "end": [
     {
-     "who": "{name}",
+     "who": "CHAR_JOHAN_NAME",
      "text": "MISSION_M54_END_1"
     }
    ]
@@ -1563,6 +1578,14 @@
     {
      "who": "{name}",
      "text": "MISSION_M56_END_1"
+    },
+    {
+     "who": "CHAR_MAFE_NAME",
+     "text": "MISSION_M56_END_2"
+    },
+    {
+     "who": "CHAR_JOHAN_NAME",
+     "text": "MISSION_M56_END_3"
     }
    ]
   },
@@ -1599,8 +1622,8 @@
    "title": "MISSION_M58_TITLE",
    "desc": "MISSION_M58_DESC",
    "goal": {
-    "type": "date",
-    "char": "julien",
+    "type": "side_story",
+    "story": "julien_work",
     "count": 1
    },
    "reward": {
@@ -1821,6 +1844,14 @@
     {
      "who": "SPEAKER_DEX",
      "text": "MISSION_M66_START_1"
+    },
+    {
+     "who": "CHAR_MAFE_NAME",
+     "text": "MISSION_M66_START_2"
+    },
+    {
+     "who": "CHAR_JOHAN_NAME",
+     "text": "MISSION_M66_START_3"
     }
    ],
    "end": [
@@ -1836,9 +1867,9 @@
    "title": "MISSION_M67_TITLE",
    "desc": "MISSION_M67_DESC",
    "goal": {
-    "type": "date",
-    "char": "luca",
-    "count": 2
+    "type": "side_story",
+    "story": "luca_friend",
+    "count": 1
    },
    "reward": {
     "fans": 300000

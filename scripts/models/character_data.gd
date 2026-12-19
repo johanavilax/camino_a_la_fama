@@ -12,6 +12,7 @@ extends Resource
 @export var dateable := true
 @export var schedule := {}                   # "morning"/"afternoon"/"night" -> id de lugar
 @export var appears_at := ""                 # misión de la historia desde la que aparece ("" = desde el inicio)
+@export var city_schedules := {}             # ubicaciones por ciudad, activadas al llegar a una misión
 @export var look: Look
 
 
@@ -27,6 +28,7 @@ static func from_dict(d: Dictionary) -> CharacterData:
 	c.dateable = bool(d.get("dateable", true))
 	c.schedule = d.get("schedule", {})
 	c.appears_at = str(d.get("appears_at", ""))
+	c.city_schedules = d.get("city_schedules", {})
 	c.look = Look.from_dict(d.get("look", {"male": true}))
 	return c
 

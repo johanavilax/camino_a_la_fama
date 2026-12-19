@@ -47,7 +47,33 @@
    "night": "playa"
   },
   "dateable": true,
-  "appears_at": "m37"
+  "appears_at": "m37",
+  "city_schedules": {
+   "esmeralda": {
+    "from_mission": "m37",
+    "schedule": {
+     "morning": "yate",
+     "afternoon": "resort",
+     "night": "festival"
+    }
+   },
+   "aurora": {
+    "from_mission": "m41",
+    "schedule": {
+     "morning": "rooftop",
+     "afternoon": "estadio",
+     "night": "plaza"
+    }
+   },
+   "lumiere": {
+    "from_mission": "m56",
+    "schedule": {
+     "morning": "bistro",
+     "afternoon": "pasarela",
+     "night": "castillo"
+    }
+   }
+  }
  },
  {
   "id": "marco",
@@ -1063,6 +1089,32 @@
    "morning": "cafe",
    "afternoon": "boutique",
    "night": "club"
+  },
+  "city_schedules": {
+   "esmeralda": {
+    "from_mission": "m42",
+    "schedule": {
+     "morning": "resort",
+     "afternoon": "mercado",
+     "night": "festival"
+    }
+   },
+   "aurora": {
+    "from_mission": "m41",
+    "schedule": {
+     "morning": "plaza",
+     "afternoon": "museo",
+     "night": "rooftop"
+    }
+   },
+   "lumiere": {
+    "from_mission": "m56",
+    "schedule": {
+     "morning": "bistro",
+     "afternoon": "castillo",
+     "night": "pasarela"
+    }
+   }
   },
   "lines": [
    "CHAR_MAFE_HI_1",
