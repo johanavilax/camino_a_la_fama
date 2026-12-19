@@ -14,6 +14,7 @@ extends Node
 
 signal changed      ## algo de la partida cambió (la interfaz se redibuja)
 signal tick         ## pasa un segundo (para relojes de energía)
+signal got_something   ## ganaste algo (dinero, fans, estrellas o una prenda): Laura da un saltito
 
 var slot := 0                 ## espacio de partida abierto (0 = ninguno, en el menú)
 var save_path := ""            ## "" = no se guarda (todavía no se eligió partida)
@@ -52,6 +53,8 @@ var _loading := false
 
 func _ready() -> void:
 	sides.progress = story
+	fame.rewarded.connect(_on_got_something)
+	wardrobe.item_added.connect(func(_id: String) -> void: _on_got_something())
 	for part in parts():
 		part.changed.connect(_on_part_changed)
 	fame.rank_reached.connect(func(_r: int) -> void: energy.refill())
@@ -63,6 +66,11 @@ func _ready() -> void:
 	timer.autostart = true
 	add_child(timer)
 	timer.timeout.connect(_on_tick)
+
+
+func _on_got_something() -> void:
+	if not _loading:
+		got_something.emit()
 
 
 ## Todas las partes, en el orden en que se guardan y se cargan.

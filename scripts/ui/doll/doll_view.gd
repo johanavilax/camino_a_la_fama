@@ -10,7 +10,7 @@ var spotlight := true
 var portrait := false   ## solo la cara y los hombros
 var _breathe_tween: Tween
 var _sway_tween: Tween
-var _move_tween: Tween
+var _move_tween: Tween   ## la vuelta (twirl)
 var hair_moves := false   ## el pelo se mece (redibuja cada cuadro: solo para la muñeca grande de cada pantalla)
 var _layered := false     ## la última vez se dibujó con capas
 var _time := 0.0
@@ -51,15 +51,8 @@ func _process(delta: float) -> void:
 
 ## Saltito con estrellitas (por ejemplo, al tocarla).
 func cheer() -> void:
-	if portrait or not is_inside_tree():
-		return
-	if _move_tween and _move_tween.is_running():
-		return
-	var y := position.y
-	_move_tween = create_tween()
-	_move_tween.tween_property(self, "position:y", y - size.y * 0.04, 0.16).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_OUT)
-	_move_tween.tween_property(self, "position:y", y, 0.22).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
-	Fx.star_burst(get_global_rect().get_center() - Vector2(0, size.y * 0.2), 10)
+	if not portrait:
+		Fx.hop(self, 0.04)
 
 
 ## Da una vuelta (se angosta y vuelve) y brilla: para cuando cambia de ropa.

@@ -76,7 +76,9 @@ func header(title: String, subtitle: String = "", back: Callable = Callable()) -
 
 ## La protagonista de pie, con su dibujo del estilo que lleva (o la muñeca si falta).
 func standing_me(parent: Control, w: float = 300, h: float = 630) -> Control:
-	return standing_person(parent, GameState.art_id(), GameState.look(), w, h)
+	var me := standing_person(parent, GameState.art_id(), GameState.look(), w, h)
+	me.add_to_group(Fx.PLAYER_GROUP)
+	return me
 
 
 ## Otra persona de pie: su dibujo ilustrado si lo tiene (PersonArt), si no la muñeca.

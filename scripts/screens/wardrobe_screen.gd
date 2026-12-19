@@ -32,6 +32,7 @@ func build() -> void:
 	left.add_child(frame)
 	_doll = DollView.create(GameState.look(), 330, 693, true)
 	_doll.make_tappable()
+	_doll.add_to_group(Fx.PLAYER_GROUP)
 	frame.add_child(_doll)
 	_style_summary(left)
 

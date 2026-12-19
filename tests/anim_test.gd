@@ -29,6 +29,12 @@ func _ready() -> void:
 	frame = await _shots(frame, 16)
 	(app.current as WardrobeScreen)._doll.cheer()   # tocarla: saltito
 	frame = await _shots(frame, 14)
+	var heard := [false]
+	GameState.got_something.connect(func() -> void: heard[0] = true, CONNECT_ONE_SHOT)
+	GameState.fame.add_rewards(500, 100)      # conseguir algo: Laura salta sola
+	frame = await _shots(frame, 14)
+	if not heard[0]:
+		push_error("FALLO: ganar premios no avisó got_something")
 	print("anim_test: OK (%d cuadros)" % frame)
 	get_tree().quit()
 

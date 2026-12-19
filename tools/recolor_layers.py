@@ -17,8 +17,9 @@ VARIANTS = {
     "cargo_arena": ("cargo_oliva", "#cdb48a", "hue"),
     "falda_plisada_lila": ("falda_plisada_rosa", "#9a72b8", "hue"),
     "falda_negra": ("falda_blanca", "#26222b", "light"),
-    "tacones_dorados": ("tacones_rojos", "#e7b84a", "hue"),
-    "tacones_plateados": ("tacones_rojos", "#c9c6d6", "hue"),
+    "tacones_rojos": ("tacones_negros", "#b5122b", "dark"),
+    "tacones_dorados": ("tacones_negros", "#d9a63a", "dark"),
+    "tacones_plateados": ("tacones_negros", "#a9a7b8", "dark"),
     "sandalias_doradas": ("sandalias", "#e2ad3c", "hue"),
     "palazzo_negro": ("palazzo_blanco", "#26222b", "light"),
     "top_halter_turquesa": ("top_halter_dorado", "#1fc4c9", "hue"),
@@ -96,6 +97,14 @@ def recolor(src: Image.Image, hex_color: str, mode: str, hue_tol: float = 0.07) 
     sat = (mx - mn) / np.maximum(mx, 1e-4)
     hue = np.vectorize(lambda r, g, b: colorsys.rgb_to_hsv(r, g, b)[0])(*[rgb[..., i] for i in range(3)]) if mode == "hue" else None
     solid = alpha > 0.5
+    if mode == "dark":
+        # fuente negra (charol): el brillo se vuelve el color nuevo, las luces quedan claras
+        cloth = solid & (sat < 0.35) & (L < 0.9)
+        target = np.array([int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5)])
+        shaded = np.clip(target[None, None, :] * (0.35 + 1.9 * L[..., None]) + np.maximum(L - 0.55, 0)[..., None] * 0.9, 0, 1)
+        w = cloth.astype(np.float32)
+        out = rgb * (1 - w[..., None]) + shaded * w[..., None]
+        return Image.fromarray((np.dstack([out, alpha]) * 255).astype(np.uint8), "RGBA")
     if mode == "hue":
         cloth0 = solid & (sat > 0.18) & (L > 0.12)
         h0 = np.median(hue[cloth0])

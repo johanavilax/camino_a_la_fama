@@ -75,7 +75,7 @@ art/  fonts/  scenes/  tests/  tools/
   (`ACC_UNDER_HAIR` / `ACC_OVER_HAIR`).
   Herramientas: `tools/fit_clothes_sheet.py` acomoda una hoja de ropa de IA (fondo verde) al
   cuerpo, con los puntos de cada hoja en `tools/clothes_sheets/`; `tools/recolor_layers.py` saca
-  colores nuevos sin IA; `tools/make_front_heels.py` dibuja los tacones de frente. Los peinados
+  colores nuevos sin IA; los tacones rojos, dorados y plateados salen de `tacones_negros` (modo "dark" de `recolor_layers.py`); `tools/clean_shoe_bottom.py` quita fondo pegado bajo una suela. Los peinados
   (`clothes_sheets/hoja8.py`) se separan solos en atrás/adelante y tapan el pelo pegado de la base
   (a la base se le quitó el moño con `tools/remove_base_bun.py`); `tools/fill_shoulder_gaps.py`
   tapa la piel que asomaba en los hombros de la camiseta.
