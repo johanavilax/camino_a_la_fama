@@ -13,6 +13,8 @@ func _init(owner: App) -> void:
 func start() -> void:
 	if not GameState.story.intro_seen:
 		app.overlays.dialogue(Db.intro, _on_intro_done)
+	else:
+		check_missions()   # al volver: presenta el capítulo que se abrió mientras no jugaba
 
 
 func _on_intro_done() -> void:
@@ -25,6 +27,12 @@ func announce_mission() -> void:
 	var m := GameState.story.current()
 	if m == null:
 		return
+	if GameState.story.locked():   # capítulo todavía cerrado: avisa cuándo llega y lo presenta al abrirse
+		GameState.story.waiting_announce = true
+		app.overlays.popup(UI.t("UI_CHAPTER_N") % (m.chapter + 1),
+			UI.t("UI_CHAPTER_LOCKED") % Clock.span_text(GameState.story.seconds_to_unlock()), [[UI.t("UI_UNDERSTOOD"), Callable()]])
+		return
+	GameState.story.waiting_announce = false
 	if Db.is_first_of_chapter(m):
 		app.overlays.popup(UI.t("UI_CHAPTER_N") % (m.chapter + 1), Db.chapter_title(m.chapter), [[UI.t("UI_START"), Callable()]])
 	app.overlays.dialogue(m.start_lines)
@@ -33,6 +41,8 @@ func announce_mission() -> void:
 
 ## Revisa si la misión actual se cumplió; si sí, da el premio y presenta la siguiente.
 func check_missions() -> void:
+	if GameState.story.waiting_announce and not GameState.story.locked():
+		announce_mission()
 	var guard := 0
 	while GameState.mission_done() and guard < 5:
 		guard += 1
@@ -65,7 +75,7 @@ func ranks_gained(rank_before: int) -> void:
 
 
 func no_energy() -> void:
-	var body := UI.t("UI_NO_ENERGY_BODY") % [Energy.REGEN_SECONDS, GameState.energy.seconds_to_next(), GameState.COFFEE_ENERGY, GameState.COFFEE_STARS]
+	var body := UI.t("UI_NO_ENERGY_BODY") % [Energy.MAX * Energy.REGEN_SECONDS / 3600, Clock.span_text(GameState.energy.seconds_to_next()), GameState.COFFEE_ENERGY, GameState.COFFEE_STARS]
 	app.overlays.popup(UI.t("UI_NO_ENERGY"), body, [[UI.t("UI_COFFEE") % GameState.COFFEE_ENERGY, _drink_coffee], [UI.t("UI_WAIT"), Callable()]])
 
 

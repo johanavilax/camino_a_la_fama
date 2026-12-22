@@ -34,6 +34,10 @@ func _mission_tracker() -> void:
 	var v := UI.card(self, UI.PAPER_GOLD, 18)
 	var row := UI.hbox(v, 20)
 	var info := UI.vbox(row, 6)
+	if GameState.story.locked():   # capítulo cerrado: cuándo llega
+		info.add_child(UI.label(UI.t("UI_CHAPTER_N") % (m.chapter + 1), 30, UI.DARK))
+		info.add_child(UI.label(UI.t("UI_CHAPTER_WAIT") % Clock.span_text(GameState.story.seconds_to_unlock()), 24, UI.MUTED))
+		return
 	info.add_child(UI.label(UI.t("UI_MISSION_TITLE") % m.title(), 30, UI.DARK))
 	info.add_child(UI.label("%s  (%s/%s)" % [UI.with_name(m.description()), UI.num(mini(p[0], p[1])), UI.num(p[1])], 24, UI.MUTED))
 	var bar := UI.bar(UI.PINK, 18)

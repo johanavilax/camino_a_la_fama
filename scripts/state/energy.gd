@@ -6,10 +6,11 @@ signal filled   ## se llenó sola (para el aviso "tu energía está llena")
 
 
 const MAX := 50
-const REGEN_SECONDS := 20
+const REGEN_SECONDS := 288   ## 50 de energía en 4 horas, como en los juegos del género
 
 var current := MAX
 var last_regen := 0
+var unlimited := false   ## perfil "testing": jugar sin gastar energía (no se guarda)
 
 
 func reset() -> void:
@@ -42,6 +43,8 @@ func seconds_to_next() -> int:
 
 
 func spend(amount: int) -> bool:
+	if unlimited:
+		return true
 	if current < amount:
 		return false
 	if current >= MAX:

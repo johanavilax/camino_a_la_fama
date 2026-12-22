@@ -87,7 +87,7 @@ UI_NEW_RANK_BODY,"Energía llena y +%d estrellas.
 Se abrieron nuevos lugares y trabajos."
 UI_NICE,¡Bien!
 UI_NO_ENERGY,Sin energía
-UI_NO_ENERGY_BODY,"Se recarga 1 de energía cada %d segundos (la próxima en %ds).
+UI_NO_ENERGY_BODY,"La energía se recarga sola y se llena en %d horas (la próxima en %s).
 
 Un café helado te da +%d de energía por %d estrella."
 UI_NO_MONEY,No te alcanza el dinero. Haz más trabajos.
@@ -145,7 +145,7 @@ UI_TASK_DONE,¡Listo!
 UI_THANKS,¡Gracias!
 UI_TOP_ENERGY,"ENERGÍA
 %d/%d"
-UI_TOP_ENERGY_NEXT,  (+1 en %ds)
+UI_TOP_ENERGY_NEXT,  (+1 en %s)
 UI_TOP_FANS,%s / %s fans para %s  ·  Puesto #%d
 UI_TOP_FANS_MAX,%s fans  ·  Puesto #%d
 UI_TOP_MONEY,"DINERO
@@ -381,3 +381,6 @@ SUIT_TUX,Esmoquin negro
 SUIT_NAVY,Traje azul marino
 SUIT_GREY,Traje gris con rosa
 SUIT_CREAM,Traje crema y dorado
+UI_CHAPTER_LOCKED,"Este capítulo llega en %s. Mientras tanto, trabaja, ten citas, sigue las historias de tus amigas y prepárate para el Duelo de Estilo."
+UI_CHAPTER_WAIT,"Llega en %s. Mientras tanto: trabajos, citas, amigas y concursos."
+UI_UNDERSTOOD,Entendido

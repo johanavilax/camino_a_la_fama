@@ -38,7 +38,7 @@ func refresh() -> void:
 	var e := UI.t("UI_TOP_ENERGY") % [GameState.energy.current, Energy.MAX]
 	var secs := GameState.energy.seconds_to_next()
 	if secs > 0:
-		e += UI.t("UI_TOP_ENERGY_NEXT") % secs
+		e += UI.t("UI_TOP_ENERGY_NEXT") % ("%d:%02d" % [secs / 60, secs % 60])
 	_energy.text = e
 	_money.text = UI.t("UI_TOP_MONEY") % UI.num(GameState.fame.money)
 	_stars.text = UI.t("UI_TOP_STARS") % GameState.fame.stars

@@ -98,6 +98,8 @@ func _new_game() -> void:
 	current_city = Db.start_city
 	for part in parts():
 		part.reset()
+	energy.unlimited = false
+	story.no_wait = false
 	_loading = false
 
 
@@ -162,6 +164,8 @@ func drink_coffee() -> bool:
 
 func _apply_testing_profile() -> void:
 	_loading = true
+	energy.unlimited = true
+	story.no_wait = true
 	energy.refill()
 	fame.money = 999999999
 	fame.stars = 999999
@@ -406,7 +410,7 @@ func mission_progress(m: MissionData = null) -> Array[int]:
 
 func mission_done() -> bool:
 	var m := story.current()
-	if m == null:
+	if m == null or story.locked():
 		return false
 	var p := mission_progress(m)
 	return p[0] >= p[1]
@@ -814,5 +818,7 @@ func from_save(d: Dictionary) -> void:
 	if work.active_id != "" and get_job(work.active_id) == null:
 		work.cancel()
 	_loading = false
+	energy.unlimited = false
+	story.no_wait = false
 	if player_name.to_lower() == "testing":
 		_apply_testing_profile()
