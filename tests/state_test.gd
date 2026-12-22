@@ -9,6 +9,7 @@ func _ready() -> void:
 	GameState.save_path = "user://test_save.json"   # no tocar la partida de verdad
 	GameState.reset_game()
 	_test_energy()
+	_test_chapter_lock()
 	_test_shop_and_style()
 	_test_job_flow()
 	_test_rank_up_refills_energy()
@@ -146,6 +147,29 @@ func _test_wardrobe_layer_art() -> void:
 				"existe la capa %s para %s" % [layer_name, item.id])
 
 
+func _test_chapter_lock() -> void:
+	GameState.reset_game()
+	var st := GameState.story
+	check(Energy.MAX * Energy.REGEN_SECONDS == 4 * 3600, "la energía se llena en 4 horas")
+	check(not st.locked(), "el capítulo 1 está abierto desde el inicio")
+	var first_ch2 := -1
+	for i in Db.missions.size():
+		if Db.missions[i].chapter == 1:
+			first_ch2 = i
+			break
+	st.mission_index = first_ch2
+	check(st.locked(), "el capítulo 2 espera 2 días")
+	check(not GameState.mission_done(), "una misión de un capítulo cerrado no se completa")
+	check(not st.reached(Db.missions[first_ch2].id), "un capítulo cerrado todavía no cuenta como alcanzado")
+	st.started_at -= StoryProgress.CHAPTER_SECONDS
+	check(not st.locked(), "a los 2 días se abre el capítulo 2")
+	st.started_at += StoryProgress.CHAPTER_SECONDS
+	st.no_wait = true
+	check(not st.locked(), "el perfil testing no espera capítulos")
+	GameState.reset_game()
+	check(not GameState.story.no_wait and not GameState.energy.unlimited, "una partida nueva vuelve a esperar")
+
+
 func _test_groom_suit() -> void:
 	var r := GameState.relationships
 	var before := {}
@@ -179,6 +203,7 @@ func _test_salon_marks() -> void:
 
 
 func _test_met() -> void:
+	GameState.story.no_wait = true   # salta a la misión 37
 	var r := GameState.relationships
 	var before := {}
 	r.save_into(before)   # las otras pruebas siguen con la pareja de antes
@@ -258,6 +283,7 @@ func _test_side_story() -> void:
 
 
 func _test_story_mission_changes() -> void:
+	GameState.story.no_wait = true   # estas pruebas saltan de capítulo
 	var saved_mission_index := GameState.story.mission_index
 	var saved_story_count := GameState.story.count
 	var saved_rank := GameState.fame.rank
@@ -313,6 +339,7 @@ func _test_story_mission_changes() -> void:
 
 
 func _test_characters_follow_story() -> void:
+	GameState.story.no_wait = true   # estas pruebas saltan de capítulo
 	var saved_mission_index := GameState.story.mission_index
 	var saved_city := GameState.current_city
 	var saved_period := Clock.forced_period

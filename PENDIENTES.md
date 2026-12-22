@@ -24,7 +24,8 @@ Lo que Johan pidió y todavía falta. Lo que ya está hecho y confirmado salió 
 
 ## Por confirmar con Johan
 
-- Balance: el último rango bajó de 10 a 8 millones de fans; dinero y tiempos sin cambios.
+- Ritmo de un mes (22 dic): energía llena en 4 h (1 cada 288 s) y un capítulo nuevo cada 2 días
+  (`StoryProgress.CHAPTER_SECONDS`); el perfil "testing" no espera. Ver si se siente bien jugando.
 - Dedicatoria de Johan para ella (se lee desde el Perfil).
 - Revisar los minijuegos «Foto con encuadre» y «Maquillaje rápido»; los tonos de maquillaje ahora
   se distinguen claramente como rosa, coral y baya.
