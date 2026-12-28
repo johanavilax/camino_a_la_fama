@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Camino a la Fama">
+<title>$GODOT_PROJECT_NAME</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: #2a0f33; color: #fff; touch-action: none;
+	font: 600 18px/1.4 -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-user-select: none; user-select: none; }
+#canvas { display: block; outline: none; }
+#carga, #girar { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+	justify-content: center; gap: 18px; padding: 24px; box-sizing: border-box; text-align: center; background: #2a0f33; }
+#carga h1 { margin: 0; font: 700 clamp(28px, 6vw, 56px)/1.1 "Playfair Display", Georgia, serif; color: #ffd98a; }
+#barra { width: min(420px, 80vw); height: 14px; border-radius: 7px; background: #ffffff2e; overflow: hidden; }
+#barra i { display: block; width: 0; height: 100%; background: #ff5fa8; }
+#girar { display: none; z-index: 2; }
+#girar b { font-size: 56px; line-height: 1; color: #ffd98a; }
+@media (orientation: portrait) and (pointer: coarse) { #girar { display: flex; } }
+</style>
+$GODOT_HEAD_INCLUDE
+</head>
+<body>
+<canvas id="canvas" tabindex="0">Tu navegador no puede mostrar el juego.</canvas>
+<div id="carga">
+	<h1>Camino a la Fama</h1>
+	<div id="barra"><i></i></div>
+	<div id="texto" role="status">Cargando…</div>
+</div>
+<div id="girar"><b>↻</b>Gira el teléfono para jugar en horizontal</div>
+
+<script src="$GODOT_URL"></script>
+<script>
+// Página que carga el juego. Los $GODOT_... los llena Godot al exportar.
+const carga = document.getElementById('carga');
+const barra = document.querySelector('#barra i');
+const texto = document.getElementById('texto');
+
+function fallo(mensaje) {
+	console.error(mensaje);
+	texto.textContent = 'No se pudo abrir el juego: ' + (mensaje.message || mensaje);
+}
+
+const faltan = Engine.getMissingFeatures({ threads: $GODOT_THREADS_ENABLED });
+if (faltan.length) {
+	fallo('al navegador le falta ' + faltan.join(', '));
+} else {
+	new Engine($GODOT_CONFIG).startGame({
+		onProgress(listo, total) {
+			if (total > 0) {
+				const p = Math.min(100, Math.round(100 * listo / total));
+				barra.style.width = p + '%';
+				texto.textContent = p < 100 ? 'Cargando… ' + p + '%' : 'Preparando el juego…';
+			}
+		},
+	}).then(() => carga.remove(), fallo);
+}
+</script>
+</body>
+</html>
