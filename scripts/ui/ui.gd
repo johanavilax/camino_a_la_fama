@@ -7,6 +7,9 @@ const FONT_REGULAR := preload("res://fonts/Poppins-Regular.ttf")
 const FONT_SEMI := preload("res://fonts/Poppins-SemiBold.ttf")
 const FONT_BOLD := preload("res://fonts/Poppins-Bold.ttf")
 const FONT_TITLE := preload("res://fonts/PlayfairDisplay.ttf")
+## Solo trae los símbolos que usan los textos (★ ♥ ✓ ✗ 🔒), que las otras fuentes no tienen.
+## Su altura está recortada a propósito, para que no separe las líneas de los demás textos.
+const FONT_SYMBOLS := preload("res://fonts/NotoSansSymbols2-Subset.ttf")
 
 const BG := Color("#2b0f3a")
 const PINK := Color("#ff4f9a")
@@ -74,6 +77,9 @@ static var _shine: ShaderMaterial
 
 static func theme() -> Theme:
 	var th := Theme.new()
+	if OS.has_feature("web"):   # el navegador no presta las fuentes del sistema para los símbolos
+		for font: FontFile in [FONT_REGULAR, FONT_SEMI, FONT_BOLD, FONT_TITLE]:
+			font.fallbacks = [FONT_SYMBOLS]
 	th.default_font = FONT_REGULAR
 	th.default_font_size = 30
 	th.set_font("font", "Button", FONT_SEMI)

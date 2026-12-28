@@ -156,6 +156,17 @@ art/  fonts/  scenes/  tests/  tools/
 - `tests/doll_test.tscn` dibuja varias muñecas en `/tmp/dolls.png`.
 - `tests/cast_test.tscn` hace el "desfile" del elenco (color y silueta) en `/tmp/cast.png` y `/tmp/cast_silhouette.png`.
 
+## Versión para navegador
+
+    tools/export_web.sh        # deja ../juego_web/ y ../camino-a-la-fama.html
+
+- `camino-a-la-fama.html`: todo en un archivo, se abre con doble clic en el computador.
+- `juego_web/`: para subir a un sitio web (por ejemplo itch.io, como .zip). No abre con doble clic.
+- Sin hilos (threads), así que el sitio no necesita cabeceras especiales.
+- La partida queda guardada en ese navegador; no se comparte con la app del iPhone.
+- El navegador no presta las fuentes del sistema: si un texto usa un símbolo nuevo (★, ♥…),
+  hay que agregarlo a `fonts/NotoSansSymbols2-Subset.ttf` o sale como un cuadrito.
+
 ## Estilo glam (botones, efectos y personajes)
 
 - Botones y tarjetas usan texturas 9-patch (`StyleBoxTexture`) creadas una sola vez en `UI` (`button_style`, `card_box`).
