@@ -17,7 +17,7 @@ OUT="$(cd "$OUT" && pwd)"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
-(cd "$SRC" && tar cf - --exclude=.git --exclude=graphify-out --exclude='*.xcodeproj' .) | tar xf - -C "$TMP"
+(cd "$SRC" && tar cf - --exclude=.git --exclude=graphify-out --exclude=./docs --exclude='*.xcodeproj' .) | tar xf - -C "$TMP"
 
 "$GODOT" --headless --path "$TMP" --import >/dev/null 2>&1
 
